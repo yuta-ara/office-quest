@@ -10,6 +10,7 @@
     "simulate": "node scripts/simulate.mjs",
     "audit:full": "node scripts/full-audit.mjs",
     "distinct": "node scripts/distinct.mjs",
-    "generate:all": "npm run generate && npm run distinct && npm run audit:full"
+    "generate:all": "npm run generate && npm run distinct && npm run rank:career && npm run audit:full",
+    "rank:career": "node scripts/rank-career.mjs"
   }
 }
