@@ -1,0 +1,2727 @@
+{
+  "method": "Randomized and one-step greedy baselines; 10 first retained seeds per mode/tier, 3 deterministic random trials and 1 greedy trial each; not human performance. Some greedy policies are exact for base models.",
+  "cases": 1598,
+  "trials": 6392,
+  "rows": [
+    {
+      "mode": 1,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 21,
+        "optimal": 0,
+        "absoluteGapSum": 197
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 1,
+      "level": 2,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 24,
+        "optimal": 2,
+        "absoluteGapSum": 154
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 1,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 16,
+        "optimal": 1,
+        "absoluteGapSum": 115
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 7,
+        "absoluteGapSum": 11
+      }
+    },
+    {
+      "mode": 1,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 20,
+        "optimal": 1,
+        "absoluteGapSum": 164
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 5
+      }
+    },
+    {
+      "mode": 1,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 13,
+        "optimal": 0,
+        "absoluteGapSum": 184
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 2
+      }
+    },
+    {
+      "mode": 1,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 10,
+        "optimal": 0,
+        "absoluteGapSum": 150
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 1,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 6,
+        "optimal": 0,
+        "absoluteGapSum": 89
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 7,
+        "absoluteGapSum": 12
+      }
+    },
+    {
+      "mode": 1,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 4,
+        "optimal": 0,
+        "absoluteGapSum": 42
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 1,
+        "absoluteGapSum": 33
+      }
+    },
+    {
+      "mode": 1,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 1,
+        "optimal": 0,
+        "absoluteGapSum": 20
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 9,
+        "optimal": 0,
+        "absoluteGapSum": 40
+      }
+    },
+    {
+      "mode": 1,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 3,
+        "optimal": 0,
+        "absoluteGapSum": 51
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 1,
+        "absoluteGapSum": 55
+      }
+    },
+    {
+      "mode": 2,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 11,
+        "absoluteGapSum": 23
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 2,
+      "level": 2,
+      "cases": 8,
+      "random": {
+        "trials": 24,
+        "valid": 24,
+        "optimal": 13,
+        "absoluteGapSum": 13
+      },
+      "greedy": {
+        "trials": 8,
+        "valid": 8,
+        "optimal": 8,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 2,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 45
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 2,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 5,
+        "absoluteGapSum": 39
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 2,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 3,
+        "absoluteGapSum": 39
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 2,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 3,
+        "absoluteGapSum": 39
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 2,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 2,
+        "absoluteGapSum": 51
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 2,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 3,
+        "absoluteGapSum": 52
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 2,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 1,
+        "absoluteGapSum": 54
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 2,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 6,
+        "absoluteGapSum": 44
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 9,
+        "absoluteGapSum": 1
+      }
+    },
+    {
+      "mode": 3,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 2,
+        "absoluteGapSum": 305
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 3,
+      "level": 2,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 321
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 3,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 232
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 3,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 237
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 3,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 422
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 4,
+        "absoluteGapSum": 18
+      }
+    },
+    {
+      "mode": 3,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 29,
+        "optimal": 0,
+        "absoluteGapSum": 357
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 6,
+        "absoluteGapSum": 7
+      }
+    },
+    {
+      "mode": 3,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 29,
+        "optimal": 0,
+        "absoluteGapSum": 428
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 7,
+        "absoluteGapSum": 11
+      }
+    },
+    {
+      "mode": 3,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 416
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 11
+      }
+    },
+    {
+      "mode": 3,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 645
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 9,
+        "absoluteGapSum": 1
+      }
+    },
+    {
+      "mode": 3,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 584
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 9,
+        "absoluteGapSum": 2
+      }
+    },
+    {
+      "mode": 4,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 7,
+        "absoluteGapSum": 334
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 7,
+        "absoluteGapSum": 15
+      }
+    },
+    {
+      "mode": 4,
+      "level": 2,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 11,
+        "absoluteGapSum": 341
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 7
+      }
+    },
+    {
+      "mode": 4,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 5,
+        "absoluteGapSum": 384
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 6
+      }
+    },
+    {
+      "mode": 4,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 3,
+        "absoluteGapSum": 375
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 5,
+        "absoluteGapSum": 21
+      }
+    },
+    {
+      "mode": 4,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 527
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 6,
+        "absoluteGapSum": 23
+      }
+    },
+    {
+      "mode": 4,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 561
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 7,
+        "absoluteGapSum": 10
+      }
+    },
+    {
+      "mode": 4,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 3,
+        "absoluteGapSum": 599
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 5,
+        "absoluteGapSum": 18
+      }
+    },
+    {
+      "mode": 4,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 589
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 2
+      }
+    },
+    {
+      "mode": 4,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 2,
+        "absoluteGapSum": 763
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 7,
+        "absoluteGapSum": 29
+      }
+    },
+    {
+      "mode": 4,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 3,
+        "absoluteGapSum": 662
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 2,
+        "absoluteGapSum": 86
+      }
+    },
+    {
+      "mode": 5,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 12,
+        "absoluteGapSum": 47
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 4,
+        "absoluteGapSum": 21
+      }
+    },
+    {
+      "mode": 5,
+      "level": 2,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 12,
+        "absoluteGapSum": 52
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 5,
+        "absoluteGapSum": 18
+      }
+    },
+    {
+      "mode": 5,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 16,
+        "absoluteGapSum": 49
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 5,
+        "absoluteGapSum": 16
+      }
+    },
+    {
+      "mode": 5,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 15,
+        "absoluteGapSum": 39
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 4,
+        "absoluteGapSum": 17
+      }
+    },
+    {
+      "mode": 5,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 3,
+        "absoluteGapSum": 82
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 0,
+        "absoluteGapSum": 38
+      }
+    },
+    {
+      "mode": 5,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 6,
+        "absoluteGapSum": 112
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 3,
+        "absoluteGapSum": 45
+      }
+    },
+    {
+      "mode": 5,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 5,
+        "absoluteGapSum": 115
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 0,
+        "absoluteGapSum": 67
+      }
+    },
+    {
+      "mode": 5,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 3,
+        "absoluteGapSum": 147
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 0,
+        "absoluteGapSum": 44
+      }
+    },
+    {
+      "mode": 5,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 180
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 0,
+        "absoluteGapSum": 76
+      }
+    },
+    {
+      "mode": 5,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 133
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 1,
+        "absoluteGapSum": 62
+      }
+    },
+    {
+      "mode": 6,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 18,
+        "absoluteGapSum": 125
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 8
+      }
+    },
+    {
+      "mode": 6,
+      "level": 2,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 11,
+        "absoluteGapSum": 223
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 9,
+        "absoluteGapSum": 10
+      }
+    },
+    {
+      "mode": 6,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 3,
+        "absoluteGapSum": 367
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 13
+      }
+    },
+    {
+      "mode": 6,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 2,
+        "absoluteGapSum": 511
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 2,
+        "absoluteGapSum": 76
+      }
+    },
+    {
+      "mode": 6,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 5,
+        "absoluteGapSum": 643
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 3,
+        "absoluteGapSum": 94
+      }
+    },
+    {
+      "mode": 6,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 3,
+        "absoluteGapSum": 738
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 1,
+        "absoluteGapSum": 104
+      }
+    },
+    {
+      "mode": 6,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 847
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 2,
+        "absoluteGapSum": 104
+      }
+    },
+    {
+      "mode": 6,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 1126
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 3,
+        "absoluteGapSum": 109
+      }
+    },
+    {
+      "mode": 6,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 1209
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 1,
+        "absoluteGapSum": 135
+      }
+    },
+    {
+      "mode": 6,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 1053
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 1,
+        "absoluteGapSum": 87
+      }
+    },
+    {
+      "mode": 7,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 7,
+      "level": 2,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 5,
+        "optimal": 5,
+        "absoluteGapSum": 0
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 7,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 7,
+        "optimal": 7,
+        "absoluteGapSum": 0
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 7,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 11,
+        "optimal": 11,
+        "absoluteGapSum": 0
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 7,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 5,
+        "optimal": 5,
+        "absoluteGapSum": 0
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 7,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 3,
+        "optimal": 3,
+        "absoluteGapSum": 0
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 7,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 0,
+        "optimal": 0,
+        "absoluteGapSum": 0
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 7,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 3,
+        "optimal": 3,
+        "absoluteGapSum": 0
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 7,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 5,
+        "optimal": 5,
+        "absoluteGapSum": 0
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 7,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 5,
+        "optimal": 5,
+        "absoluteGapSum": 0
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 8,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 402
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 9,
+        "absoluteGapSum": 4
+      }
+    },
+    {
+      "mode": 8,
+      "level": 2,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 440
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 7,
+        "absoluteGapSum": 12
+      }
+    },
+    {
+      "mode": 8,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 8,
+        "absoluteGapSum": 227
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 9,
+        "absoluteGapSum": 1
+      }
+    },
+    {
+      "mode": 8,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 8,
+        "absoluteGapSum": 215
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 9,
+        "absoluteGapSum": 2
+      }
+    },
+    {
+      "mode": 8,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 3,
+        "absoluteGapSum": 508
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 9,
+        "absoluteGapSum": 3
+      }
+    },
+    {
+      "mode": 8,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 427
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 10
+      }
+    },
+    {
+      "mode": 8,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 7,
+        "absoluteGapSum": 332
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 8
+      }
+    },
+    {
+      "mode": 8,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 5,
+        "absoluteGapSum": 730
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 9,
+        "absoluteGapSum": 16
+      }
+    },
+    {
+      "mode": 8,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 601
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 8,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 3,
+        "absoluteGapSum": 472
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 5
+      }
+    },
+    {
+      "mode": 9,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 28,
+        "optimal": 19,
+        "absoluteGapSum": 9
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 9,
+      "level": 2,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 29,
+        "optimal": 18,
+        "absoluteGapSum": 11
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 9,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 28,
+        "optimal": 12,
+        "absoluteGapSum": 16
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 9,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 27,
+        "optimal": 8,
+        "absoluteGapSum": 19
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 9,
+        "absoluteGapSum": 1
+      }
+    },
+    {
+      "mode": 9,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 29,
+        "optimal": 13,
+        "absoluteGapSum": 17
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 9,
+        "absoluteGapSum": 1
+      }
+    },
+    {
+      "mode": 9,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 26,
+        "optimal": 10,
+        "absoluteGapSum": 21
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 9,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 25,
+        "optimal": 13,
+        "absoluteGapSum": 12
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 9,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 21,
+        "optimal": 11,
+        "absoluteGapSum": 11
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 9,
+        "absoluteGapSum": 1
+      }
+    },
+    {
+      "mode": 9,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 21,
+        "optimal": 9,
+        "absoluteGapSum": 12
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 9,
+        "optimal": 9,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 9,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 24,
+        "optimal": 13,
+        "absoluteGapSum": 11
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 10,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 387
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 6,
+        "absoluteGapSum": 41
+      }
+    },
+    {
+      "mode": 10,
+      "level": 2,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 5,
+        "absoluteGapSum": 397
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 5,
+        "absoluteGapSum": 32
+      }
+    },
+    {
+      "mode": 10,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 1,
+        "absoluteGapSum": 562
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 4,
+        "absoluteGapSum": 37
+      }
+    },
+    {
+      "mode": 10,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 24,
+        "optimal": 3,
+        "absoluteGapSum": 376
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 9,
+        "optimal": 4,
+        "absoluteGapSum": 36
+      }
+    },
+    {
+      "mode": 10,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 21,
+        "optimal": 2,
+        "absoluteGapSum": 371
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 8,
+        "optimal": 2,
+        "absoluteGapSum": 37
+      }
+    },
+    {
+      "mode": 10,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 22,
+        "optimal": 1,
+        "absoluteGapSum": 387
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 8,
+        "optimal": 2,
+        "absoluteGapSum": 59
+      }
+    },
+    {
+      "mode": 10,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 24,
+        "optimal": 0,
+        "absoluteGapSum": 754
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 8,
+        "optimal": 1,
+        "absoluteGapSum": 71
+      }
+    },
+    {
+      "mode": 10,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 28,
+        "optimal": 0,
+        "absoluteGapSum": 867
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 1,
+        "absoluteGapSum": 131
+      }
+    },
+    {
+      "mode": 10,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 25,
+        "optimal": 0,
+        "absoluteGapSum": 1032
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 8,
+        "optimal": 0,
+        "absoluteGapSum": 132
+      }
+    },
+    {
+      "mode": 10,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 22,
+        "optimal": 0,
+        "absoluteGapSum": 875
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 7,
+        "optimal": 1,
+        "absoluteGapSum": 54
+      }
+    },
+    {
+      "mode": 11,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 283
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 7,
+        "absoluteGapSum": 7
+      }
+    },
+    {
+      "mode": 11,
+      "level": 2,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 6,
+        "absoluteGapSum": 273
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 4
+      }
+    },
+    {
+      "mode": 11,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 219
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 7,
+        "absoluteGapSum": 8
+      }
+    },
+    {
+      "mode": 11,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 9,
+        "absoluteGapSum": 208
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 6,
+        "absoluteGapSum": 13
+      }
+    },
+    {
+      "mode": 11,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 2,
+        "absoluteGapSum": 365
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 7,
+        "absoluteGapSum": 12
+      }
+    },
+    {
+      "mode": 11,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 1,
+        "absoluteGapSum": 323
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 9,
+        "absoluteGapSum": 5
+      }
+    },
+    {
+      "mode": 11,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 369
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 9
+      }
+    },
+    {
+      "mode": 11,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 7,
+        "absoluteGapSum": 395
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 11,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 1,
+        "absoluteGapSum": 478
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 10
+      }
+    },
+    {
+      "mode": 11,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 430
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 9,
+        "absoluteGapSum": 2
+      }
+    },
+    {
+      "mode": 12,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 10,
+        "absoluteGapSum": 28
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 12,
+      "level": 2,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 15,
+        "absoluteGapSum": 18
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 12,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 40
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 12,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 11,
+        "absoluteGapSum": 30
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 12,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 6,
+        "absoluteGapSum": 33
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 12,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 8,
+        "absoluteGapSum": 33
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 12,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 2,
+        "absoluteGapSum": 45
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 12,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 5,
+        "absoluteGapSum": 43
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 12,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 6,
+        "absoluteGapSum": 36
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 12,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 44
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 13,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 14,
+        "absoluteGapSum": 203
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 6,
+        "absoluteGapSum": 38
+      }
+    },
+    {
+      "mode": 13,
+      "level": 2,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 19,
+        "absoluteGapSum": 187
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 7,
+        "absoluteGapSum": 31
+      }
+    },
+    {
+      "mode": 13,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 379
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 3,
+        "absoluteGapSum": 81
+      }
+    },
+    {
+      "mode": 13,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 10,
+        "absoluteGapSum": 213
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 6,
+        "absoluteGapSum": 17
+      }
+    },
+    {
+      "mode": 13,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 508
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 2,
+        "absoluteGapSum": 116
+      }
+    },
+    {
+      "mode": 13,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 455
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 2,
+        "absoluteGapSum": 81
+      }
+    },
+    {
+      "mode": 13,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 613
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 0,
+        "absoluteGapSum": 121
+      }
+    },
+    {
+      "mode": 13,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 1,
+        "absoluteGapSum": 604
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 1,
+        "absoluteGapSum": 147
+      }
+    },
+    {
+      "mode": 13,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 659
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 0,
+        "absoluteGapSum": 198
+      }
+    },
+    {
+      "mode": 13,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 800
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 0,
+        "absoluteGapSum": 183
+      }
+    },
+    {
+      "mode": 14,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 9,
+        "absoluteGapSum": 279
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 15
+      }
+    },
+    {
+      "mode": 14,
+      "level": 2,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 8,
+        "absoluteGapSum": 260
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 7,
+        "absoluteGapSum": 31
+      }
+    },
+    {
+      "mode": 14,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 362
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 6,
+        "absoluteGapSum": 25
+      }
+    },
+    {
+      "mode": 14,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 7,
+        "absoluteGapSum": 315
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 6,
+        "absoluteGapSum": 26
+      }
+    },
+    {
+      "mode": 14,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 9,
+        "absoluteGapSum": 303
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 6,
+        "absoluteGapSum": 19
+      }
+    },
+    {
+      "mode": 14,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 431
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 3,
+        "absoluteGapSum": 27
+      }
+    },
+    {
+      "mode": 14,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 7,
+        "absoluteGapSum": 399
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 6,
+        "absoluteGapSum": 22
+      }
+    },
+    {
+      "mode": 14,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 410
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 6,
+        "absoluteGapSum": 11
+      }
+    },
+    {
+      "mode": 14,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 528
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 5,
+        "absoluteGapSum": 24
+      }
+    },
+    {
+      "mode": 14,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 1,
+        "absoluteGapSum": 632
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 6,
+        "absoluteGapSum": 36
+      }
+    },
+    {
+      "mode": 15,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 8,
+        "absoluteGapSum": 159
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 15,
+      "level": 2,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 10,
+        "absoluteGapSum": 171
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 15,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 13,
+        "absoluteGapSum": 146
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 15,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 1,
+        "absoluteGapSum": 335
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 15,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 11,
+        "absoluteGapSum": 178
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 15,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 4,
+        "absoluteGapSum": 246
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 15,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 436
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 15,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 1,
+        "absoluteGapSum": 489
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 15,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 2,
+        "absoluteGapSum": 486
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 15,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 0,
+        "absoluteGapSum": 655
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 16,
+      "level": 1,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 30,
+        "absoluteGapSum": 0
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 16,
+      "level": 2,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 30,
+        "absoluteGapSum": 0
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 9,
+        "absoluteGapSum": 2
+      }
+    },
+    {
+      "mode": 16,
+      "level": 3,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 30,
+        "absoluteGapSum": 0
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 16,
+      "level": 4,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 27,
+        "absoluteGapSum": 11
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 7
+      }
+    },
+    {
+      "mode": 16,
+      "level": 5,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 29,
+        "absoluteGapSum": 1
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 10,
+        "absoluteGapSum": 0
+      }
+    },
+    {
+      "mode": 16,
+      "level": 6,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 26,
+        "absoluteGapSum": 10
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 8,
+        "absoluteGapSum": 4
+      }
+    },
+    {
+      "mode": 16,
+      "level": 7,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 22,
+        "absoluteGapSum": 22
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 7,
+        "absoluteGapSum": 11
+      }
+    },
+    {
+      "mode": 16,
+      "level": 8,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 23,
+        "absoluteGapSum": 15
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 6,
+        "absoluteGapSum": 11
+      }
+    },
+    {
+      "mode": 16,
+      "level": 9,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 15,
+        "absoluteGapSum": 36
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 6,
+        "absoluteGapSum": 11
+      }
+    },
+    {
+      "mode": 16,
+      "level": 10,
+      "cases": 10,
+      "random": {
+        "trials": 30,
+        "valid": 30,
+        "optimal": 20,
+        "absoluteGapSum": 35
+      },
+      "greedy": {
+        "trials": 10,
+        "valid": 10,
+        "optimal": 5,
+        "absoluteGapSum": 12
+      }
+    }
+  ]
+}
