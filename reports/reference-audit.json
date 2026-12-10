@@ -1,0 +1,102 @@
+{
+  "rows": [
+    {
+      "mode": 1,
+      "checked": 30,
+      "skipped": 0,
+      "mismatch": 0
+    },
+    {
+      "mode": 2,
+      "checked": 18,
+      "skipped": 12,
+      "mismatch": 0
+    },
+    {
+      "mode": 3,
+      "checked": 12,
+      "skipped": 18,
+      "mismatch": 0
+    },
+    {
+      "mode": 4,
+      "checked": 30,
+      "skipped": 0,
+      "mismatch": 0
+    },
+    {
+      "mode": 5,
+      "checked": 21,
+      "skipped": 9,
+      "mismatch": 0
+    },
+    {
+      "mode": 6,
+      "checked": 30,
+      "skipped": 0,
+      "mismatch": 0
+    },
+    {
+      "mode": 7,
+      "checked": 30,
+      "skipped": 0,
+      "mismatch": 0
+    },
+    {
+      "mode": 8,
+      "checked": 12,
+      "skipped": 18,
+      "mismatch": 0
+    },
+    {
+      "mode": 9,
+      "checked": 30,
+      "skipped": 0,
+      "mismatch": 0
+    },
+    {
+      "mode": 10,
+      "checked": 30,
+      "skipped": 0,
+      "mismatch": 0
+    },
+    {
+      "mode": 11,
+      "checked": 30,
+      "skipped": 0,
+      "mismatch": 0
+    },
+    {
+      "mode": 12,
+      "checked": 12,
+      "skipped": 18,
+      "mismatch": 0
+    },
+    {
+      "mode": 13,
+      "checked": 30,
+      "skipped": 0,
+      "mismatch": 0
+    },
+    {
+      "mode": 14,
+      "checked": 30,
+      "skipped": 0,
+      "mismatch": 0
+    },
+    {
+      "mode": 15,
+      "checked": 30,
+      "skipped": 0,
+      "mismatch": 0
+    },
+    {
+      "mode": 16,
+      "checked": 30,
+      "skipped": 0,
+      "mismatch": 0
+    }
+  ],
+  "failures": [],
+  "method": "Three held-out seeds per tier, skip expensive generic cases; reference algorithms share evaluator except min cut."
+}
