@@ -30,13 +30,13 @@ function placementScene(parent,config){
  const cards=[],targets=[];
  function pick(i){selected=selected===i?-1:i;refresh();}
  function place(j){if(selected<0||!allowed(selected,j))return;onPlace(selected,answer[selected]===j?-1:j);}
- function refresh(){cards.forEach((b,i)=>{b.className="object-token"+(selected===i?" picked":"")+(answer[i]>=0?" assigned":"");b.setAttribute("aria-pressed",String(selected===i));});targets.forEach((b,j)=>{b.className="destination"+(selected>=0?(allowed(selected,j)?" available":" blocked"):"");b.setAttribute("aria-disabled",String(selected<0||!allowed(selected,j)));});}
+ function refresh(){cards.forEach((b,i)=>{b.className="object-token"+(selected===i?" picked":"")+(answer[i]>=0?" assigned":"");b.setAttribute("aria-pressed",String(selected===i));});targets.forEach((b,j)=>{b.className="destination"+(selected>=0?(allowed(selected,j)?" available":" blocked"):"");b.setAttribute("aria-disabled",String(selected<0||!allowed(selected,j)));const info=b.querySelector(".target-detail");if(info)info.textContent=selected>=0&&config.detail?config.detail(selected,j):"";});}
  items.forEach((item,i)=>{let b=make("button","object-token",null,shelf);b.type="button";b.setAttribute("aria-label",item.label);b.dataset.item=String(i);sceneArt(b,item.kind||"person",i);make("strong","object-label",item.label,b);if(item.sub)make("span","object-sub",item.sub,b);if(answer[i]>=0)make("span","assigned-tag","→ "+destinations[answer[i]].label,b);b.onclick=()=>pick(i);cards.push(b);
  // Native mouse drag is optional; tap-to-place remains the reliable mobile path.
  b.draggable=true;b.ondragstart=e=>{drag=i;selected=i;refresh();e.dataTransfer?.setData("text/plain",String(i));};b.ondragend=()=>{drag=null;};
  });
  make("div","place-caption",title,root);root.append(dock);
- destinations.forEach((dest,j)=>{let b=make("button","destination",null,dock);b.type="button";b.dataset.destination=String(j);b.setAttribute("aria-label",dest.label);sceneArt(b,dest.kind||"room",j);make("strong","destination-label",dest.label,b);if(dest.sub)make("span","object-sub",dest.sub,b);let chips=make("div","occupants",null,b);answer.forEach((v,i)=>{if(v===j)make("span","occupant",items[i].short||items[i].label,chips);});b.onclick=()=>place(j);b.ondragover=e=>{if(drag!==null&&allowed(drag,j))e.preventDefault();};b.ondrop=e=>{e.preventDefault();if(drag!==null){selected=drag;place(j);drag=null;}};targets.push(b);});
+ destinations.forEach((dest,j)=>{let b=make("button","destination",null,dock);b.type="button";b.dataset.destination=String(j);b.setAttribute("aria-label",dest.label);sceneArt(b,dest.kind||"room",j);make("strong","destination-label",dest.label,b);if(dest.sub)make("span","object-sub",dest.sub,b);make("span","target-detail","",b);let chips=make("div","occupants",null,b);answer.forEach((v,i)=>{if(v===j)make("span","occupant",items[i].short||items[i].label,chips);});b.onclick=()=>place(j);b.ondragover=e=>{if(drag!==null&&allowed(drag,j))e.preventDefault();};b.ondrop=e=>{e.preventDefault();if(drag!==null){selected=drag;place(j);drag=null;}};targets.push(b);});
  refresh();
 }
 export {sceneArt,placementScene};
