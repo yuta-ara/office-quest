@@ -1,0 +1,10 @@
+{
+  "checks": 48,
+  "nav": 48,
+  "hints": 240,
+  "placement": 97,
+  "quick": true,
+  "fail": [],
+  "clears": 48,
+  "method": "Actual committed JS, simulated DOM, sound disabled; first stage at levels 1,5,10 in all 16 modes. No browser layout, audio playback or human usability verification."
+}
