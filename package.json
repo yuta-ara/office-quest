@@ -8,6 +8,8 @@
     "audit": "node scripts/audit.mjs",
     "generate": "node scripts/generate.mjs",
     "simulate": "node scripts/simulate.mjs",
-    "audit:full": "node scripts/full-audit.mjs"
+    "audit:full": "node scripts/full-audit.mjs",
+    "distinct": "node scripts/distinct.mjs",
+    "generate:all": "npm run generate && npm run distinct && npm run audit:full"
   }
 }
