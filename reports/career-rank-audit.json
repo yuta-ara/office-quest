@@ -1,0 +1,1287 @@
+{
+  "total": 15480,
+  "inversions": 0,
+  "rows": [
+    {
+      "mode": 1,
+      "rank": 1,
+      "count": 100,
+      "min": 27,
+      "max": 35,
+      "mean": 32.91
+    },
+    {
+      "mode": 1,
+      "rank": 2,
+      "count": 100,
+      "min": 35,
+      "max": 38,
+      "mean": 36.77
+    },
+    {
+      "mode": 1,
+      "rank": 3,
+      "count": 100,
+      "min": 38,
+      "max": 40,
+      "mean": 39.02
+    },
+    {
+      "mode": 1,
+      "rank": 4,
+      "count": 100,
+      "min": 40,
+      "max": 43,
+      "mean": 41.42
+    },
+    {
+      "mode": 1,
+      "rank": 5,
+      "count": 100,
+      "min": 43,
+      "max": 49,
+      "mean": 46.45
+    },
+    {
+      "mode": 1,
+      "rank": 6,
+      "count": 100,
+      "min": 49,
+      "max": 55,
+      "mean": 52.01
+    },
+    {
+      "mode": 1,
+      "rank": 7,
+      "count": 100,
+      "min": 55,
+      "max": 66,
+      "mean": 60.33
+    },
+    {
+      "mode": 1,
+      "rank": 8,
+      "count": 100,
+      "min": 66,
+      "max": 74,
+      "mean": 69.78
+    },
+    {
+      "mode": 1,
+      "rank": 9,
+      "count": 100,
+      "min": 74,
+      "max": 78,
+      "mean": 76.45
+    },
+    {
+      "mode": 1,
+      "rank": 10,
+      "count": 100,
+      "min": 78,
+      "max": 88,
+      "mean": 81.1
+    },
+    {
+      "mode": 2,
+      "rank": 1,
+      "count": 59,
+      "min": 32,
+      "max": 38,
+      "mean": 35.91525423728814
+    },
+    {
+      "mode": 2,
+      "rank": 2,
+      "count": 59,
+      "min": 38,
+      "max": 41,
+      "mean": 39.88135593220339
+    },
+    {
+      "mode": 2,
+      "rank": 3,
+      "count": 59,
+      "min": 41,
+      "max": 44,
+      "mean": 42.610169491525426
+    },
+    {
+      "mode": 2,
+      "rank": 4,
+      "count": 59,
+      "min": 44,
+      "max": 47,
+      "mean": 45.6271186440678
+    },
+    {
+      "mode": 2,
+      "rank": 5,
+      "count": 60,
+      "min": 47,
+      "max": 49,
+      "mean": 47.833333333333336
+    },
+    {
+      "mode": 2,
+      "rank": 6,
+      "count": 59,
+      "min": 49,
+      "max": 51,
+      "mean": 49.559322033898304
+    },
+    {
+      "mode": 2,
+      "rank": 7,
+      "count": 59,
+      "min": 51,
+      "max": 52,
+      "mean": 51.32203389830509
+    },
+    {
+      "mode": 2,
+      "rank": 8,
+      "count": 59,
+      "min": 52,
+      "max": 54,
+      "mean": 52.83050847457627
+    },
+    {
+      "mode": 2,
+      "rank": 9,
+      "count": 59,
+      "min": 54,
+      "max": 56,
+      "mean": 54.54237288135593
+    },
+    {
+      "mode": 2,
+      "rank": 10,
+      "count": 60,
+      "min": 56,
+      "max": 63,
+      "mean": 57.71666666666667
+    },
+    {
+      "mode": 3,
+      "rank": 1,
+      "count": 100,
+      "min": 19,
+      "max": 23,
+      "mean": 21.38
+    },
+    {
+      "mode": 3,
+      "rank": 2,
+      "count": 100,
+      "min": 23,
+      "max": 26,
+      "mean": 24.03
+    },
+    {
+      "mode": 3,
+      "rank": 3,
+      "count": 100,
+      "min": 26,
+      "max": 30,
+      "mean": 27.4
+    },
+    {
+      "mode": 3,
+      "rank": 4,
+      "count": 100,
+      "min": 30,
+      "max": 38,
+      "mean": 33.23
+    },
+    {
+      "mode": 3,
+      "rank": 5,
+      "count": 100,
+      "min": 38,
+      "max": 45,
+      "mean": 42.08
+    },
+    {
+      "mode": 3,
+      "rank": 6,
+      "count": 100,
+      "min": 45,
+      "max": 50,
+      "mean": 47.66
+    },
+    {
+      "mode": 3,
+      "rank": 7,
+      "count": 100,
+      "min": 50,
+      "max": 53,
+      "mean": 51.56
+    },
+    {
+      "mode": 3,
+      "rank": 8,
+      "count": 100,
+      "min": 53,
+      "max": 60,
+      "mean": 56.22
+    },
+    {
+      "mode": 3,
+      "rank": 9,
+      "count": 100,
+      "min": 60,
+      "max": 65,
+      "mean": 62.36
+    },
+    {
+      "mode": 3,
+      "rank": 10,
+      "count": 100,
+      "min": 65,
+      "max": 86,
+      "mean": 70.88
+    },
+    {
+      "mode": 4,
+      "rank": 1,
+      "count": 100,
+      "min": 15,
+      "max": 24,
+      "mean": 21.73
+    },
+    {
+      "mode": 4,
+      "rank": 2,
+      "count": 100,
+      "min": 24,
+      "max": 26,
+      "mean": 25.26
+    },
+    {
+      "mode": 4,
+      "rank": 3,
+      "count": 100,
+      "min": 26,
+      "max": 29,
+      "mean": 27.45
+    },
+    {
+      "mode": 4,
+      "rank": 4,
+      "count": 100,
+      "min": 29,
+      "max": 33,
+      "mean": 30.9
+    },
+    {
+      "mode": 4,
+      "rank": 5,
+      "count": 100,
+      "min": 33,
+      "max": 37,
+      "mean": 34.88
+    },
+    {
+      "mode": 4,
+      "rank": 6,
+      "count": 100,
+      "min": 37,
+      "max": 44,
+      "mean": 40.55
+    },
+    {
+      "mode": 4,
+      "rank": 7,
+      "count": 100,
+      "min": 44,
+      "max": 50,
+      "mean": 46.61
+    },
+    {
+      "mode": 4,
+      "rank": 8,
+      "count": 100,
+      "min": 50,
+      "max": 54,
+      "mean": 51.86
+    },
+    {
+      "mode": 4,
+      "rank": 9,
+      "count": 100,
+      "min": 54,
+      "max": 58,
+      "mean": 56.24
+    },
+    {
+      "mode": 4,
+      "rank": 10,
+      "count": 100,
+      "min": 58,
+      "max": 68,
+      "mean": 60.98
+    },
+    {
+      "mode": 5,
+      "rank": 1,
+      "count": 89,
+      "min": 21,
+      "max": 23,
+      "mean": 21.910112359550563
+    },
+    {
+      "mode": 5,
+      "rank": 2,
+      "count": 90,
+      "min": 23,
+      "max": 27,
+      "mean": 24.7
+    },
+    {
+      "mode": 5,
+      "rank": 3,
+      "count": 90,
+      "min": 27,
+      "max": 34,
+      "mean": 30.477777777777778
+    },
+    {
+      "mode": 5,
+      "rank": 4,
+      "count": 90,
+      "min": 34,
+      "max": 46,
+      "mean": 39.63333333333333
+    },
+    {
+      "mode": 5,
+      "rank": 5,
+      "count": 90,
+      "min": 46,
+      "max": 50,
+      "mean": 48.15555555555556
+    },
+    {
+      "mode": 5,
+      "rank": 6,
+      "count": 90,
+      "min": 50,
+      "max": 57,
+      "mean": 53.15555555555556
+    },
+    {
+      "mode": 5,
+      "rank": 7,
+      "count": 90,
+      "min": 57,
+      "max": 77,
+      "mean": 65.33333333333333
+    },
+    {
+      "mode": 5,
+      "rank": 8,
+      "count": 90,
+      "min": 77,
+      "max": 83,
+      "mean": 80.35555555555555
+    },
+    {
+      "mode": 5,
+      "rank": 9,
+      "count": 90,
+      "min": 83,
+      "max": 87,
+      "mean": 85.32222222222222
+    },
+    {
+      "mode": 5,
+      "rank": 10,
+      "count": 90,
+      "min": 87,
+      "max": 98,
+      "mean": 90.55555555555556
+    },
+    {
+      "mode": 6,
+      "rank": 1,
+      "count": 100,
+      "min": 16,
+      "max": 19,
+      "mean": 18.09
+    },
+    {
+      "mode": 6,
+      "rank": 2,
+      "count": 100,
+      "min": 20,
+      "max": 27,
+      "mean": 22.65
+    },
+    {
+      "mode": 6,
+      "rank": 3,
+      "count": 100,
+      "min": 27,
+      "max": 38,
+      "mean": 31.74
+    },
+    {
+      "mode": 6,
+      "rank": 4,
+      "count": 100,
+      "min": 39,
+      "max": 47,
+      "mean": 43.63
+    },
+    {
+      "mode": 6,
+      "rank": 5,
+      "count": 100,
+      "min": 47,
+      "max": 54,
+      "mean": 50.48
+    },
+    {
+      "mode": 6,
+      "rank": 6,
+      "count": 100,
+      "min": 54,
+      "max": 60,
+      "mean": 56.74
+    },
+    {
+      "mode": 6,
+      "rank": 7,
+      "count": 100,
+      "min": 60,
+      "max": 66,
+      "mean": 62.52
+    },
+    {
+      "mode": 6,
+      "rank": 8,
+      "count": 100,
+      "min": 66,
+      "max": 73,
+      "mean": 69.45
+    },
+    {
+      "mode": 6,
+      "rank": 9,
+      "count": 100,
+      "min": 73,
+      "max": 82,
+      "mean": 77.1
+    },
+    {
+      "mode": 6,
+      "rank": 10,
+      "count": 100,
+      "min": 82,
+      "max": 95,
+      "mean": 88.02
+    },
+    {
+      "mode": 7,
+      "rank": 1,
+      "count": 99,
+      "min": 25,
+      "max": 37,
+      "mean": 33.515151515151516
+    },
+    {
+      "mode": 7,
+      "rank": 2,
+      "count": 100,
+      "min": 37,
+      "max": 42,
+      "mean": 39.81
+    },
+    {
+      "mode": 7,
+      "rank": 3,
+      "count": 100,
+      "min": 42,
+      "max": 46,
+      "mean": 44.05
+    },
+    {
+      "mode": 7,
+      "rank": 4,
+      "count": 99,
+      "min": 46,
+      "max": 49,
+      "mean": 47.36363636363637
+    },
+    {
+      "mode": 7,
+      "rank": 5,
+      "count": 100,
+      "min": 49,
+      "max": 52,
+      "mean": 49.86
+    },
+    {
+      "mode": 7,
+      "rank": 6,
+      "count": 100,
+      "min": 52,
+      "max": 55,
+      "mean": 53.39
+    },
+    {
+      "mode": 7,
+      "rank": 7,
+      "count": 99,
+      "min": 55,
+      "max": 59,
+      "mean": 56.64646464646464
+    },
+    {
+      "mode": 7,
+      "rank": 8,
+      "count": 100,
+      "min": 59,
+      "max": 61,
+      "mean": 59.93
+    },
+    {
+      "mode": 7,
+      "rank": 9,
+      "count": 100,
+      "min": 61,
+      "max": 65,
+      "mean": 62.85
+    },
+    {
+      "mode": 7,
+      "rank": 10,
+      "count": 100,
+      "min": 65,
+      "max": 70,
+      "mean": 67.02
+    },
+    {
+      "mode": 8,
+      "rank": 1,
+      "count": 99,
+      "min": 32,
+      "max": 40,
+      "mean": 37.14141414141414
+    },
+    {
+      "mode": 8,
+      "rank": 2,
+      "count": 100,
+      "min": 40,
+      "max": 43,
+      "mean": 41.32
+    },
+    {
+      "mode": 8,
+      "rank": 3,
+      "count": 100,
+      "min": 43,
+      "max": 47,
+      "mean": 45.06
+    },
+    {
+      "mode": 8,
+      "rank": 4,
+      "count": 100,
+      "min": 47,
+      "max": 50,
+      "mean": 48.48
+    },
+    {
+      "mode": 8,
+      "rank": 5,
+      "count": 100,
+      "min": 50,
+      "max": 53,
+      "mean": 51.55
+    },
+    {
+      "mode": 8,
+      "rank": 6,
+      "count": 100,
+      "min": 53,
+      "max": 56,
+      "mean": 54.5
+    },
+    {
+      "mode": 8,
+      "rank": 7,
+      "count": 100,
+      "min": 56,
+      "max": 59,
+      "mean": 57.66
+    },
+    {
+      "mode": 8,
+      "rank": 8,
+      "count": 100,
+      "min": 59,
+      "max": 63,
+      "mean": 61.38
+    },
+    {
+      "mode": 8,
+      "rank": 9,
+      "count": 100,
+      "min": 63,
+      "max": 68,
+      "mean": 65.06
+    },
+    {
+      "mode": 8,
+      "rank": 10,
+      "count": 100,
+      "min": 68,
+      "max": 92,
+      "mean": 75.14
+    },
+    {
+      "mode": 9,
+      "rank": 1,
+      "count": 100,
+      "min": 15,
+      "max": 33,
+      "mean": 29.32
+    },
+    {
+      "mode": 9,
+      "rank": 2,
+      "count": 100,
+      "min": 33,
+      "max": 35,
+      "mean": 34.56
+    },
+    {
+      "mode": 9,
+      "rank": 3,
+      "count": 100,
+      "min": 35,
+      "max": 38,
+      "mean": 36.47
+    },
+    {
+      "mode": 9,
+      "rank": 4,
+      "count": 100,
+      "min": 38,
+      "max": 40,
+      "mean": 38.93
+    },
+    {
+      "mode": 9,
+      "rank": 5,
+      "count": 100,
+      "min": 40,
+      "max": 42,
+      "mean": 41.24
+    },
+    {
+      "mode": 9,
+      "rank": 6,
+      "count": 100,
+      "min": 42,
+      "max": 44,
+      "mean": 42.98
+    },
+    {
+      "mode": 9,
+      "rank": 7,
+      "count": 100,
+      "min": 44,
+      "max": 46,
+      "mean": 45.15
+    },
+    {
+      "mode": 9,
+      "rank": 8,
+      "count": 100,
+      "min": 46,
+      "max": 50,
+      "mean": 48.14
+    },
+    {
+      "mode": 9,
+      "rank": 9,
+      "count": 100,
+      "min": 50,
+      "max": 55,
+      "mean": 51.98
+    },
+    {
+      "mode": 9,
+      "rank": 10,
+      "count": 100,
+      "min": 55,
+      "max": 91,
+      "mean": 66.65
+    },
+    {
+      "mode": 10,
+      "rank": 1,
+      "count": 100,
+      "min": 16,
+      "max": 20,
+      "mean": 18.34
+    },
+    {
+      "mode": 10,
+      "rank": 2,
+      "count": 100,
+      "min": 20,
+      "max": 24,
+      "mean": 21.75
+    },
+    {
+      "mode": 10,
+      "rank": 3,
+      "count": 100,
+      "min": 24,
+      "max": 29,
+      "mean": 27.06
+    },
+    {
+      "mode": 10,
+      "rank": 4,
+      "count": 100,
+      "min": 29,
+      "max": 37,
+      "mean": 33.04
+    },
+    {
+      "mode": 10,
+      "rank": 5,
+      "count": 100,
+      "min": 37,
+      "max": 42,
+      "mean": 39.66
+    },
+    {
+      "mode": 10,
+      "rank": 6,
+      "count": 100,
+      "min": 42,
+      "max": 48,
+      "mean": 45.02
+    },
+    {
+      "mode": 10,
+      "rank": 7,
+      "count": 100,
+      "min": 48,
+      "max": 62,
+      "mean": 53.2
+    },
+    {
+      "mode": 10,
+      "rank": 8,
+      "count": 100,
+      "min": 62,
+      "max": 69,
+      "mean": 66.11
+    },
+    {
+      "mode": 10,
+      "rank": 9,
+      "count": 100,
+      "min": 70,
+      "max": 74,
+      "mean": 71.78
+    },
+    {
+      "mode": 10,
+      "rank": 10,
+      "count": 100,
+      "min": 74,
+      "max": 86,
+      "mean": 77.59
+    },
+    {
+      "mode": 11,
+      "rank": 1,
+      "count": 100,
+      "min": 16,
+      "max": 30,
+      "mean": 26.54
+    },
+    {
+      "mode": 11,
+      "rank": 2,
+      "count": 100,
+      "min": 30,
+      "max": 33,
+      "mean": 31.98
+    },
+    {
+      "mode": 11,
+      "rank": 3,
+      "count": 100,
+      "min": 33,
+      "max": 37,
+      "mean": 35.13
+    },
+    {
+      "mode": 11,
+      "rank": 4,
+      "count": 100,
+      "min": 37,
+      "max": 40,
+      "mean": 38.37
+    },
+    {
+      "mode": 11,
+      "rank": 5,
+      "count": 100,
+      "min": 40,
+      "max": 44,
+      "mean": 41.88
+    },
+    {
+      "mode": 11,
+      "rank": 6,
+      "count": 100,
+      "min": 44,
+      "max": 48,
+      "mean": 45.84
+    },
+    {
+      "mode": 11,
+      "rank": 7,
+      "count": 100,
+      "min": 48,
+      "max": 52,
+      "mean": 50.29
+    },
+    {
+      "mode": 11,
+      "rank": 8,
+      "count": 100,
+      "min": 52,
+      "max": 56,
+      "mean": 53.89
+    },
+    {
+      "mode": 11,
+      "rank": 9,
+      "count": 100,
+      "min": 56,
+      "max": 59,
+      "mean": 57.57
+    },
+    {
+      "mode": 11,
+      "rank": 10,
+      "count": 100,
+      "min": 59,
+      "max": 76,
+      "mean": 62.75
+    },
+    {
+      "mode": 12,
+      "rank": 1,
+      "count": 99,
+      "min": 19,
+      "max": 22,
+      "mean": 19.77777777777778
+    },
+    {
+      "mode": 12,
+      "rank": 2,
+      "count": 99,
+      "min": 22,
+      "max": 37,
+      "mean": 28.545454545454547
+    },
+    {
+      "mode": 12,
+      "rank": 3,
+      "count": 99,
+      "min": 37,
+      "max": 44,
+      "mean": 40.888888888888886
+    },
+    {
+      "mode": 12,
+      "rank": 4,
+      "count": 100,
+      "min": 44,
+      "max": 48,
+      "mean": 45.57
+    },
+    {
+      "mode": 12,
+      "rank": 5,
+      "count": 99,
+      "min": 48,
+      "max": 51,
+      "mean": 49.14141414141414
+    },
+    {
+      "mode": 12,
+      "rank": 6,
+      "count": 99,
+      "min": 51,
+      "max": 54,
+      "mean": 52.27272727272727
+    },
+    {
+      "mode": 12,
+      "rank": 7,
+      "count": 100,
+      "min": 54,
+      "max": 58,
+      "mean": 56.02
+    },
+    {
+      "mode": 12,
+      "rank": 8,
+      "count": 99,
+      "min": 58,
+      "max": 61,
+      "mean": 59.45454545454545
+    },
+    {
+      "mode": 12,
+      "rank": 9,
+      "count": 99,
+      "min": 61,
+      "max": 65,
+      "mean": 63.04040404040404
+    },
+    {
+      "mode": 12,
+      "rank": 10,
+      "count": 100,
+      "min": 65,
+      "max": 77,
+      "mean": 68.14
+    },
+    {
+      "mode": 13,
+      "rank": 1,
+      "count": 100,
+      "min": 28,
+      "max": 38,
+      "mean": 34.99
+    },
+    {
+      "mode": 13,
+      "rank": 2,
+      "count": 100,
+      "min": 39,
+      "max": 46,
+      "mean": 42.29
+    },
+    {
+      "mode": 13,
+      "rank": 3,
+      "count": 100,
+      "min": 46,
+      "max": 51,
+      "mean": 48.24
+    },
+    {
+      "mode": 13,
+      "rank": 4,
+      "count": 100,
+      "min": 51,
+      "max": 56,
+      "mean": 53.11
+    },
+    {
+      "mode": 13,
+      "rank": 5,
+      "count": 100,
+      "min": 56,
+      "max": 60,
+      "mean": 57.87
+    },
+    {
+      "mode": 13,
+      "rank": 6,
+      "count": 100,
+      "min": 60,
+      "max": 65,
+      "mean": 62.32
+    },
+    {
+      "mode": 13,
+      "rank": 7,
+      "count": 100,
+      "min": 65,
+      "max": 68,
+      "mean": 66.54
+    },
+    {
+      "mode": 13,
+      "rank": 8,
+      "count": 100,
+      "min": 69,
+      "max": 72,
+      "mean": 70.77
+    },
+    {
+      "mode": 13,
+      "rank": 9,
+      "count": 100,
+      "min": 72,
+      "max": 76,
+      "mean": 74.28
+    },
+    {
+      "mode": 13,
+      "rank": 10,
+      "count": 100,
+      "min": 77,
+      "max": 86,
+      "mean": 79.37
+    },
+    {
+      "mode": 14,
+      "rank": 1,
+      "count": 100,
+      "min": 17,
+      "max": 32,
+      "mean": 27.34
+    },
+    {
+      "mode": 14,
+      "rank": 2,
+      "count": 100,
+      "min": 32,
+      "max": 37,
+      "mean": 34.73
+    },
+    {
+      "mode": 14,
+      "rank": 3,
+      "count": 100,
+      "min": 37,
+      "max": 40,
+      "mean": 38.56
+    },
+    {
+      "mode": 14,
+      "rank": 4,
+      "count": 100,
+      "min": 40,
+      "max": 43,
+      "mean": 41.78
+    },
+    {
+      "mode": 14,
+      "rank": 5,
+      "count": 100,
+      "min": 43,
+      "max": 45,
+      "mean": 43.81
+    },
+    {
+      "mode": 14,
+      "rank": 6,
+      "count": 100,
+      "min": 45,
+      "max": 46,
+      "mean": 45.59
+    },
+    {
+      "mode": 14,
+      "rank": 7,
+      "count": 100,
+      "min": 46,
+      "max": 48,
+      "mean": 46.97
+    },
+    {
+      "mode": 14,
+      "rank": 8,
+      "count": 100,
+      "min": 48,
+      "max": 49,
+      "mean": 48.61
+    },
+    {
+      "mode": 14,
+      "rank": 9,
+      "count": 100,
+      "min": 49,
+      "max": 52,
+      "mean": 50.65
+    },
+    {
+      "mode": 14,
+      "rank": 10,
+      "count": 100,
+      "min": 52,
+      "max": 64,
+      "mean": 54.14
+    },
+    {
+      "mode": 15,
+      "rank": 1,
+      "count": 100,
+      "min": 29,
+      "max": 32,
+      "mean": 29.39
+    },
+    {
+      "mode": 15,
+      "rank": 2,
+      "count": 100,
+      "min": 32,
+      "max": 37,
+      "mean": 34.19
+    },
+    {
+      "mode": 15,
+      "rank": 3,
+      "count": 100,
+      "min": 37,
+      "max": 41,
+      "mean": 39.05
+    },
+    {
+      "mode": 15,
+      "rank": 4,
+      "count": 100,
+      "min": 41,
+      "max": 45,
+      "mean": 42.55
+    },
+    {
+      "mode": 15,
+      "rank": 5,
+      "count": 100,
+      "min": 45,
+      "max": 48,
+      "mean": 46.58
+    },
+    {
+      "mode": 15,
+      "rank": 6,
+      "count": 100,
+      "min": 49,
+      "max": 52,
+      "mean": 50.43
+    },
+    {
+      "mode": 15,
+      "rank": 7,
+      "count": 100,
+      "min": 52,
+      "max": 56,
+      "mean": 54.36
+    },
+    {
+      "mode": 15,
+      "rank": 8,
+      "count": 100,
+      "min": 57,
+      "max": 60,
+      "mean": 58.42
+    },
+    {
+      "mode": 15,
+      "rank": 9,
+      "count": 100,
+      "min": 60,
+      "max": 64,
+      "mean": 62.12
+    },
+    {
+      "mode": 15,
+      "rank": 10,
+      "count": 100,
+      "min": 64,
+      "max": 73,
+      "mean": 67.7
+    },
+    {
+      "mode": 16,
+      "rank": 1,
+      "count": 100,
+      "min": 22,
+      "max": 25,
+      "mean": 23.59
+    },
+    {
+      "mode": 16,
+      "rank": 2,
+      "count": 100,
+      "min": 25,
+      "max": 29,
+      "mean": 26.74
+    },
+    {
+      "mode": 16,
+      "rank": 3,
+      "count": 100,
+      "min": 29,
+      "max": 31,
+      "mean": 29.56
+    },
+    {
+      "mode": 16,
+      "rank": 4,
+      "count": 100,
+      "min": 31,
+      "max": 34,
+      "mean": 33.06
+    },
+    {
+      "mode": 16,
+      "rank": 5,
+      "count": 100,
+      "min": 34,
+      "max": 37,
+      "mean": 35.56
+    },
+    {
+      "mode": 16,
+      "rank": 6,
+      "count": 100,
+      "min": 37,
+      "max": 39,
+      "mean": 38.08
+    },
+    {
+      "mode": 16,
+      "rank": 7,
+      "count": 100,
+      "min": 39,
+      "max": 42,
+      "mean": 40.79
+    },
+    {
+      "mode": 16,
+      "rank": 8,
+      "count": 100,
+      "min": 42,
+      "max": 46,
+      "mean": 44.05
+    },
+    {
+      "mode": 16,
+      "rank": 9,
+      "count": 100,
+      "min": 46,
+      "max": 50,
+      "mean": 47.85
+    },
+    {
+      "mode": 16,
+      "rank": 10,
+      "count": 100,
+      "min": 50,
+      "max": 58,
+      "mean": 52.79
+    }
+  ],
+  "method": "Mode-local score sorted deciles, ties can span adjacent tiers. Zero inversions by construction; not evidence of human difficulty."
+}
