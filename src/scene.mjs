@@ -8,7 +8,7 @@ function sceneArt(parent,kind,index=0){
  const path=(d,fill)=>draw("path",{d,fill,stroke:"#243c4a","stroke-width":1.6,"stroke-linejoin":"round"});
  draw("ellipse",{cx:32,cy:56,rx:24,ry:5,fill:"#1e394220"});
  switch(kind){
- case "person":circle(32,20,12,"#f4c9a0");path("M20 20 Q17 4 32 5 Q47 5 44 20 L39 15 L25 15 Z", "#344753");path("M10 53 Q11 34 26 33 L38 33 Q53 34 54 53 Z",c);path("M26 34 L32 43 L38 34 Z","#fff");circle(28,21,1.2,"#243c4a");circle(36,21,1.2,"#243c4a");break;
+ case "person":circle(32,20,12,["#f4c9a0","#e6b38a","#f7d5b6","#d6a27a"][index%4]);path("M20 20 Q17 4 32 5 Q47 5 44 20 L39 15 L25 15 Z", "#344753");path("M10 53 Q11 34 26 33 L38 33 Q53 34 54 53 Z",c);path("M26 34 L32 43 L38 34 Z","#fff");circle(28,21,1.2,"#243c4a");circle(36,21,1.2,"#243c4a");path(index%3===0?"M29 26 Q32 29 35 26":index%3===1?"M29 27 H35":"M29 28 Q32 25 35 28","none");break;
  case "box":path("M8 23 L32 10 L56 23 L56 48 L32 59 L8 48 Z","#d9a35c");path("M8 23 L32 35 L56 23 L32 10 Z","#f3cd8b");path("M32 35 L32 59 L56 48 L56 23 Z","#be8748");path("M21 17 L44 29 L44 39 L38 42 L38 32 L15 20 Z","#f6e5ba");break;
  case "truck":rect(4,17,38,31,c);path("M42 29 H51 L60 40 V48 H42 Z","#dbe7ed");rect(46,32,7,8,"#91c4dc",2);circle(15,49,6,"#405260");circle(49,49,6,"#405260");break;
  case "room":rect(7,9,50,45,"#e0e9e8");rect(15,17,34,26,c);rect(20,22,24,15,"#fff");rect(27,45,10,9,"#d4a270");break;
@@ -25,14 +25,18 @@ function sceneArt(parent,kind,index=0){
 function placementScene(parent,config){
  const {items,destinations,answer,onPlace,allowed,title="配置先",style="people"}=config;
  const make=(tag,cls,text,par)=>{const x=document.createElement(tag);x.className=cls;if(text!=null)x.textContent=text;par.append(x);return x;};
- let selected=-1,drag=null;const root=make("div","placement-scene "+style,null,parent);
+ let selected=-1,drag=null,pointer=null,suppressClick=false;const root=make("div","placement-scene "+style,null,parent);
  const shelf=make("div","object-shelf",null,root),dock=make("div","destination-grid",null,root);
  const cards=[],targets=[];
  function pick(i){selected=selected===i?-1:i;refresh();}
  function place(j){if(selected<0||!allowed(selected,j))return;onPlace(selected,answer[selected]===j?-1:j);}
  function refresh(){cards.forEach((b,i)=>{b.className="object-token"+(selected===i?" picked":"")+(answer[i]>=0?" assigned":"");b.setAttribute("aria-pressed",String(selected===i));});targets.forEach((b,j)=>{b.className="destination"+(selected>=0?(allowed(selected,j)?" available":" blocked"):"");b.setAttribute("aria-disabled",String(selected<0||!allowed(selected,j)));const info=b.querySelector(".target-detail");if(info)info.textContent=selected>=0&&config.detail?config.detail(selected,j):"";});}
- items.forEach((item,i)=>{let b=make("button","object-token",null,shelf);b.type="button";b.setAttribute("aria-label",item.label);b.dataset.item=String(i);sceneArt(b,item.kind||"person",i);make("strong","object-label",item.label,b);if(item.sub)make("span","object-sub",item.sub,b);if(answer[i]>=0)make("span","assigned-tag","→ "+destinations[answer[i]].label,b);b.onclick=()=>pick(i);cards.push(b);
- // Native mouse drag is optional; tap-to-place remains the reliable mobile path.
+ items.forEach((item,i)=>{let b=make("button","object-token",null,shelf);b.type="button";b.setAttribute("aria-label",item.label);b.dataset.item=String(i);sceneArt(b,item.kind||"person",i);make("strong","object-label",item.label,b);if(item.sub)make("span","object-sub",item.sub,b);if(answer[i]>=0)make("span","assigned-tag","→ "+destinations[answer[i]].label,b);b.onclick=()=>{if(!suppressClick)pick(i);suppressClick=false;};cards.push(b);
+ // Touch and pen dragging with pointer capture. Taps still use the accessible click path.
+ b.onpointerdown=e=>{suppressClick=false;if(e.pointerType==="mouse"||e.isPrimary===false)return;pointer={id:e.pointerId,i,x:e.clientX,y:e.clientY,moved:false,ghost:null};b.setPointerCapture?.(e.pointerId);};
+ b.onpointermove=e=>{if(!pointer||pointer.id!==e.pointerId)return;let q=pointer;if(!q.moved&&Math.hypot(e.clientX-q.x,e.clientY-q.y)<9)return;if(!q.moved){q.moved=true;selected=i;refresh();q.ghost=b.cloneNode(true);q.ghost.className="object-token drag-ghost";q.ghost.setAttribute("aria-hidden","true");root.append(q.ghost);}q.ghost.style.left=e.clientX+"px";q.ghost.style.top=e.clientY+"px";let dest=document.elementFromPoint(e.clientX,e.clientY)?.closest("[data-destination]");targets.forEach(t=>t.classList.toggle("hover-target",t===dest&&allowed(i,Number(t.dataset.destination))));};
+ function finish(e,cancel=false){if(!pointer||pointer.id!==e.pointerId)return;let q=pointer;pointer=null;if(q.moved){suppressClick=true;q.ghost?.remove();targets.forEach(t=>t.classList.remove("hover-target"));if(!cancel){let dest=document.elementFromPoint(e.clientX,e.clientY)?.closest("[data-destination]");if(dest&&targets.includes(dest)&&allowed(i,Number(dest.dataset.destination)))place(Number(dest.dataset.destination));}selected=-1;refresh();}try{b.releasePointerCapture?.(e.pointerId);}catch{}}
+ b.onpointerup=e=>finish(e);b.onpointercancel=e=>finish(e,true);b.onlostpointercapture=e=>finish(e,true);
  b.draggable=true;b.ondragstart=e=>{drag=i;selected=i;refresh();e.dataTransfer?.setData("text/plain",String(i));};b.ondragend=()=>{drag=null;};
  });
  make("div","place-caption",title,root);root.append(dock);
