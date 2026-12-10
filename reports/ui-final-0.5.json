@@ -1,0 +1,11 @@
+{
+  "pass": 48,
+  "hints": 240,
+  "placements": 45,
+  "drags": 52,
+  "sliders": 47,
+  "pagination": true,
+  "quick": true,
+  "errors": [],
+  "method": "Committed 0.5 JS in simulated DOM, pointer event paths simulated, not physical device or real rendering/audio."
+}
