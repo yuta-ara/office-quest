@@ -1,5 +1,5 @@
 # Office Quest — α0.2.0 数学エンジン試作
-日本企業の非合理性を、数学的合理性で攻略する。GitHub Pagesで動作する静的ES Modulesアプリです。
+日本企業の非合理性を、数学的合理性で攻略する。GitHub Pagesで動作する静的ES Modulesアプリです。。
 
 ## 公開
 リポジトリ Settings → Pages → Deploy from a branch → main / (root)。
