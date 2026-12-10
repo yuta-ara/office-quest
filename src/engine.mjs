@@ -1,4 +1,4 @@
-/* Office Quest engine v0.1.0 — bounded exact prototype */
+/* Office Quest generator v0.1.1 — answer input hardening, generation unchanged */
 function createEngine(){
 const version="0.1.1";
 const names=["稟議の迷宮","派閥の掟","地獄のシフト表","経費削減命令","納期は昨日です","社長のお使い","犯人は誰だ","仕入先の罠","会議室争奪戦","人事部の苦悩","人員整理","積めるだけ積め","炎上プロジェクト","受注争奪戦","老朽化ネットワーク","ボトルネックを潰せ"];
@@ -64,7 +64,7 @@ const structureHash=hash(JSON.stringify([mode,d]));return {schemaVersion:1,gener
 }
 // Independent scoring of submitted answers. Null = invalid; integer = objective.
 function evaluate(p,a){
-const d=p.d,n=d.n,k=d.k;if(!Array.isArray(a))return null;
+const d=p.d,n=d.n,k=d.k;if(!Array.isArray(a)||Array.from(a).some(x=>!Number.isSafeInteger(x)))return null;
 switch(p.mode){
 case 1:{let pos=0,day=0,mask=0;for(const v of a){if(pos===n-1)return null;if(v===-1)day++;else{const e=d.edges.find(([x,y])=>(x===pos&&y===v)||(y===pos&&x===v));if(!e)return null;day+=e[2];pos=v;}
 if(day>d.deadline)return null;
