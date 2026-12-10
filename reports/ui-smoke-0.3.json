@@ -1,0 +1,9 @@
+{
+  "version": "0.3.0",
+  "checks": 48,
+  "navigation": 48,
+  "hintDisplays": 240,
+  "localClearRecords": 48,
+  "failures": [],
+  "method": "Actual app and visual-board JS with minimal simulated DOM, HTML IDs extracted from committed index, deterministic existing bank, stage 1 of levels 1,5,10 in all 16 modes. Optimal answer entered using new visual controls. Not a real browser, layout screenshot, touch device, or audio test."
+}
