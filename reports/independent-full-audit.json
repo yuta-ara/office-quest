@@ -1,0 +1,104 @@
+{
+  "generatorVersion": "0.1.1",
+  "method": "All retained seeds: primary optimum, alternative exact objective, primary answer feasibility/value. No claim of a formal machine-checked proof.",
+  "rows": [
+    {
+      "mode": 1,
+      "checked": 1000,
+      "ms": 1740,
+      "failures": 0
+    },
+    {
+      "mode": 2,
+      "checked": 1000,
+      "ms": 310,
+      "failures": 0
+    },
+    {
+      "mode": 3,
+      "checked": 1000,
+      "ms": 3317,
+      "failures": 0
+    },
+    {
+      "mode": 4,
+      "checked": 1000,
+      "ms": 1150,
+      "failures": 0
+    },
+    {
+      "mode": 5,
+      "checked": 1000,
+      "ms": 1245,
+      "failures": 0
+    },
+    {
+      "mode": 6,
+      "checked": 1000,
+      "ms": 1119,
+      "failures": 0
+    },
+    {
+      "mode": 7,
+      "checked": 1000,
+      "ms": 126,
+      "failures": 0
+    },
+    {
+      "mode": 8,
+      "checked": 1000,
+      "ms": 561,
+      "failures": 0
+    },
+    {
+      "mode": 9,
+      "checked": 1000,
+      "ms": 2884,
+      "failures": 0
+    },
+    {
+      "mode": 10,
+      "checked": 1000,
+      "ms": 1007,
+      "failures": 0
+    },
+    {
+      "mode": 11,
+      "checked": 1000,
+      "ms": 486,
+      "failures": 0
+    },
+    {
+      "mode": 12,
+      "checked": 1000,
+      "ms": 621,
+      "failures": 0
+    },
+    {
+      "mode": 13,
+      "checked": 1000,
+      "ms": 87,
+      "failures": 0
+    },
+    {
+      "mode": 14,
+      "checked": 1000,
+      "ms": 1194,
+      "failures": 0
+    },
+    {
+      "mode": 15,
+      "checked": 1000,
+      "ms": 59,
+      "failures": 0
+    },
+    {
+      "mode": 16,
+      "checked": 1000,
+      "ms": 145,
+      "failures": 0
+    }
+  ],
+  "total": 16000,
+  "failures": []
+}
