@@ -1,0 +1,1182 @@
+{
+  "version": "0.1.0",
+  "tests": 19200,
+  "optimal": 18962,
+  "invalid": 0,
+  "infeasible": 238,
+  "ambiguous": 0,
+  "timeout": 0,
+  "duplicate": 385,
+  "selected": 15693,
+  "byMode": [
+    {
+      "mode": 1,
+      "tests": 1200,
+      "optimal": 1200,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 149,
+      "selected": 905,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 66,
+          "optimal": 120,
+          "maxVisits": 30
+        },
+        {
+          "level": 2,
+          "selected": 39,
+          "optimal": 120,
+          "maxVisits": 30
+        },
+        {
+          "level": 3,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 80
+        },
+        {
+          "level": 4,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 69
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 228
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 262
+        },
+        {
+          "level": 7,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 680
+        },
+        {
+          "level": 8,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 1285
+        },
+        {
+          "level": 9,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 1842
+        },
+        {
+          "level": 10,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 1670
+        }
+      ]
+    },
+    {
+      "mode": 2,
+      "tests": 1200,
+      "optimal": 1200,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 213,
+      "selected": 855,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 47,
+          "optimal": 120,
+          "maxVisits": 12
+        },
+        {
+          "level": 2,
+          "selected": 8,
+          "optimal": 120,
+          "maxVisits": 12
+        },
+        {
+          "level": 3,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 27
+        },
+        {
+          "level": 4,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 25
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 49
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 39
+        },
+        {
+          "level": 7,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 95
+        },
+        {
+          "level": 8,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 49
+        },
+        {
+          "level": 9,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 86
+        },
+        {
+          "level": 10,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 58
+        }
+      ]
+    },
+    {
+      "mode": 3,
+      "tests": 1200,
+      "optimal": 1200,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 0,
+      "selected": 1000,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 259
+        },
+        {
+          "level": 2,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 259
+        },
+        {
+          "level": 3,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 259
+        },
+        {
+          "level": 4,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 241
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 3333
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 2168
+        },
+        {
+          "level": 7,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 2536
+        },
+        {
+          "level": 8,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 3058
+        },
+        {
+          "level": 9,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 34672
+        },
+        {
+          "level": 10,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 45650
+        }
+      ]
+    },
+    {
+      "mode": 4,
+      "tests": 1200,
+      "optimal": 1200,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 0,
+      "selected": 1000,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 32
+        },
+        {
+          "level": 2,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 32
+        },
+        {
+          "level": 3,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 64
+        },
+        {
+          "level": 4,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 64
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 128
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 256
+        },
+        {
+          "level": 7,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 256
+        },
+        {
+          "level": 8,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 512
+        },
+        {
+          "level": 9,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 1024
+        },
+        {
+          "level": 10,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 1024
+        }
+      ]
+    },
+    {
+      "mode": 5,
+      "tests": 1200,
+      "optimal": 1200,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 23,
+      "selected": 1000,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 19
+        },
+        {
+          "level": 2,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 19
+        },
+        {
+          "level": 3,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 19
+        },
+        {
+          "level": 4,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 19
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 271
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 265
+        },
+        {
+          "level": 7,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 268
+        },
+        {
+          "level": 8,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 4594
+        },
+        {
+          "level": 9,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 4586
+        },
+        {
+          "level": 10,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 4659
+        }
+      ]
+    },
+    {
+      "mode": 6,
+      "tests": 1200,
+      "optimal": 1200,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 0,
+      "selected": 1000,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 16
+        },
+        {
+          "level": 2,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 16
+        },
+        {
+          "level": 3,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 65
+        },
+        {
+          "level": 4,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 65
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 326
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 326
+        },
+        {
+          "level": 7,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 1957
+        },
+        {
+          "level": 8,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 1957
+        },
+        {
+          "level": 9,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 13700
+        },
+        {
+          "level": 10,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 13700
+        }
+      ]
+    },
+    {
+      "mode": 7,
+      "tests": 1200,
+      "optimal": 1200,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 0,
+      "selected": 1000,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 4
+        },
+        {
+          "level": 2,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 4
+        },
+        {
+          "level": 3,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 5
+        },
+        {
+          "level": 4,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 5
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 6
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 6
+        },
+        {
+          "level": 7,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 7
+        },
+        {
+          "level": 8,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 7
+        },
+        {
+          "level": 9,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 8
+        },
+        {
+          "level": 10,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 8
+        }
+      ]
+    },
+    {
+      "mode": 8,
+      "tests": 1200,
+      "optimal": 1200,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 0,
+      "selected": 1000,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 318
+        },
+        {
+          "level": 2,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 327
+        },
+        {
+          "level": 3,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 318
+        },
+        {
+          "level": 4,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 320
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 1777
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 6469
+        },
+        {
+          "level": 7,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 6121
+        },
+        {
+          "level": 8,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 8360
+        },
+        {
+          "level": 9,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 6757
+        },
+        {
+          "level": 10,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 7378
+        }
+      ]
+    },
+    {
+      "mode": 9,
+      "tests": 1200,
+      "optimal": 962,
+      "invalid": 0,
+      "infeasible": 238,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 0,
+      "selected": 933,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 100,
+          "optimal": 109,
+          "maxVisits": 94
+        },
+        {
+          "level": 2,
+          "selected": 100,
+          "optimal": 108,
+          "maxVisits": 94
+        },
+        {
+          "level": 3,
+          "selected": 93,
+          "optimal": 93,
+          "maxVisits": 283
+        },
+        {
+          "level": 4,
+          "selected": 97,
+          "optimal": 97,
+          "maxVisits": 283
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 102,
+          "maxVisits": 3349
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 110,
+          "maxVisits": 2837
+        },
+        {
+          "level": 7,
+          "selected": 94,
+          "optimal": 94,
+          "maxVisits": 7701
+        },
+        {
+          "level": 8,
+          "selected": 95,
+          "optimal": 95,
+          "maxVisits": 8021
+        },
+        {
+          "level": 9,
+          "selected": 78,
+          "optimal": 78,
+          "maxVisits": 12949
+        },
+        {
+          "level": 10,
+          "selected": 76,
+          "optimal": 76,
+          "maxVisits": 14661
+        }
+      ]
+    },
+    {
+      "mode": 10,
+      "tests": 1200,
+      "optimal": 1200,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 0,
+      "selected": 1000,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 16
+        },
+        {
+          "level": 2,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 16
+        },
+        {
+          "level": 3,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 65
+        },
+        {
+          "level": 4,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 65
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 326
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 326
+        },
+        {
+          "level": 7,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 1837
+        },
+        {
+          "level": 8,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 1392
+        },
+        {
+          "level": 9,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 11300
+        },
+        {
+          "level": 10,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 8853
+        }
+      ]
+    },
+    {
+      "mode": 11,
+      "tests": 1200,
+      "optimal": 1200,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 0,
+      "selected": 1000,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 32
+        },
+        {
+          "level": 2,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 32
+        },
+        {
+          "level": 3,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 64
+        },
+        {
+          "level": 4,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 64
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 128
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 128
+        },
+        {
+          "level": 7,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 256
+        },
+        {
+          "level": 8,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 256
+        },
+        {
+          "level": 9,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 512
+        },
+        {
+          "level": 10,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 512
+        }
+      ]
+    },
+    {
+      "mode": 12,
+      "tests": 1200,
+      "optimal": 1200,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 0,
+      "selected": 1000,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 32
+        },
+        {
+          "level": 2,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 32
+        },
+        {
+          "level": 3,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 87
+        },
+        {
+          "level": 4,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 90
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 248
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 235
+        },
+        {
+          "level": 7,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 700
+        },
+        {
+          "level": 8,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 682
+        },
+        {
+          "level": 9,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 2521
+        },
+        {
+          "level": 10,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 2025
+        }
+      ]
+    },
+    {
+      "mode": 13,
+      "tests": 1200,
+      "optimal": 1200,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 0,
+      "selected": 1000,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 9
+        },
+        {
+          "level": 2,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 8
+        },
+        {
+          "level": 3,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 12
+        },
+        {
+          "level": 4,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 13
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 15
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 17
+        },
+        {
+          "level": 7,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 22
+        },
+        {
+          "level": 8,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 20
+        },
+        {
+          "level": 9,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 27
+        },
+        {
+          "level": 10,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 24
+        }
+      ]
+    },
+    {
+      "mode": 14,
+      "tests": 1200,
+      "optimal": 1200,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 0,
+      "selected": 1000,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 32
+        },
+        {
+          "level": 2,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 32
+        },
+        {
+          "level": 3,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 64
+        },
+        {
+          "level": 4,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 128
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 128
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 256
+        },
+        {
+          "level": 7,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 512
+        },
+        {
+          "level": 8,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 512
+        },
+        {
+          "level": 9,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 1024
+        },
+        {
+          "level": 10,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 2048
+        }
+      ]
+    },
+    {
+      "mode": 15,
+      "tests": 1200,
+      "optimal": 1200,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 0,
+      "selected": 1000,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 6
+        },
+        {
+          "level": 2,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 6
+        },
+        {
+          "level": 3,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 6
+        },
+        {
+          "level": 4,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 9
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 9
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 10
+        },
+        {
+          "level": 7,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 14
+        },
+        {
+          "level": 8,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 14
+        },
+        {
+          "level": 9,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 14
+        },
+        {
+          "level": 10,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 17
+        }
+      ]
+    },
+    {
+      "mode": 16,
+      "tests": 1200,
+      "optimal": 1200,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "duplicate": 0,
+      "selected": 1000,
+      "tiers": [
+        {
+          "level": 1,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 4
+        },
+        {
+          "level": 2,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 4
+        },
+        {
+          "level": 3,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 5
+        },
+        {
+          "level": 4,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 6
+        },
+        {
+          "level": 5,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 7
+        },
+        {
+          "level": 6,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 7
+        },
+        {
+          "level": 7,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 8
+        },
+        {
+          "level": 8,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 9
+        },
+        {
+          "level": 9,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 9
+        },
+        {
+          "level": 10,
+          "selected": 100,
+          "optimal": 120,
+          "maxVisits": 12
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
