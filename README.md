@@ -1,4 +1,4 @@
-# Office Quest — α0.2.0 数学エンジン試作
+# Office Quest — α0.3.0 ゲームUI初版
 日本企業の非合理性を、数学的合理性で攻略する。GitHub Pagesで動作する静的ES Modulesアプリです。。
 
 ## 公開
@@ -62,3 +62,6 @@ Node.js 20以上推奨。外部依存なし。
 - `npm run audit:full` 全件の独立最適値・ヒント・重複削減を監査
 - `npm run generate:all` 候補生成から重複削減・全件監査まで
 - 報告: reports/full-audit-0.2.json, reports/canonical-audit.json, reports/challenge-audit.json, reports/ui-smoke-0.2.json
+
+## α0.3.0 ゲームUI
+スマホ縦画面向けにホーム、部署カード、レベル・ステージ選択、16専用盤面、クリア結果と昇進、端末内クリア保存、オン・オフ可能な合成効果音を追加。既存のエンジンと問題バンクは変更なし。48件の模擬DOMプレイ（全16モードのLv.1/5/10）、240ヒント表示、48クリア記録成功。実端末の表示・音・アクセシビリティの人間検証は未実施。難易度逆転や高度ギミックなど数学エンジンの既存未達は継続。ゲームUI初版であり商用完成判定ではない。
