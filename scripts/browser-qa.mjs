@@ -1,0 +1,47 @@
+import { chromium, webkit } from 'playwright';
+import { engine as E } from '../src/engine.mjs';
+import { readFile, mkdir, writeFile } from 'node:fs/promises';
+import { createServer } from 'node:http';
+import { resolve, extname, sep } from 'node:path';
+import assert from 'node:assert/strict';
+const root=resolve(new URL('..',import.meta.url).pathname),mime={'.html':'text/html; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8'};
+const server=createServer(async(req,res)=>{try{const path=resolve(root,'.'+new URL(req.url,'http://localhost').pathname);if(path!==root&&!path.startsWith(root+sep)){res.writeHead(403);return res.end();}const file=path===root?resolve(root,'index.html'):path;res.setHeader('Content-Type',mime[extname(file)]||'application/octet-stream');res.end(await readFile(file));}catch{res.writeHead(404);res.end();}});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+const url='http://127.0.0.1:'+server.address().port+'/';
+const out=resolve(root,'browser-results');await mkdir(out,{recursive:true});
+const A=i=>String.fromCharCode(65+i),rows=[],errors=[];
+async function run(name,launcher,viewport,levels){
+ const browser=await launcher.launch({headless:true});
+ const context=await browser.newContext({viewport,hasTouch:true,isMobile:true,reducedMotion:'reduce'});
+ const page=await context.newPage();const faults=[];page.on('pageerror',err=>faults.push(String(err)));
+ await page.goto(url);await page.locator('#quickPlay').waitFor();await page.waitForFunction(()=>!document.querySelector('#quickPlay').disabled);
+ await page.screenshot({path:out+'/'+name+'-home.png'});
+ const click=async (selector)=>page.locator(selector).first().click();
+ const tile=async label=>click('#controls button.tile[aria-label^="'+label+'"]');
+ for(let m=1;m<=16;m++)for(let l of levels){
+  const start=Date.now();try{
+   await click('#homeBtn');await page.locator('#modeCards button').nth(m-1).click();await page.locator('#levelCards button').nth(l-1).click();await page.locator('#stageCards button').first().click();
+   const [gl,seed]=(await page.locator('#stage').inputValue()).split(':').map(Number),p=E.generate(m,gl,seed),s=E.solve(p,250000),a=s.answer;assert.equal(s.status,'optimal');
+   assert.ok(await page.locator('#playScreen').isVisible());
+   const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);assert.equal(overflow,false,'document horizontal overflow');
+   if(l===levels[0])await page.screenshot({path:out+'/'+name+'-mode-'+m+'.png',fullPage:true});
+   if([2,3,9,10,12].includes(m)){for(let i=0;i<a.length;i++){await click('#controls [data-item="'+i+'"]');let dest=page.locator('#controls [data-destination="'+a[i]+'"]');assert.equal(await dest.getAttribute('aria-disabled'),'false');await dest.click();}}
+   else if([8,16].includes(m)){for(let i=0;i<a.length;i++){await page.locator('#controls input.flow-slider').nth(i).evaluate((el,v)=>{el.value=String(v);el.dispatchEvent(new Event('input',{bubbles:true}));el.dispatchEvent(new Event('change',{bubbles:true}));},a[i]);}}
+   else if(m===4){for(let i of a)await tile('備品 '+A(i)+' ');}
+   else if(m===7||m===11){for(let i of a)await tile('社員 '+A(i));}
+   else if(m===14){for(let i of a)await tile('案件 '+A(i));}
+   else if(m===15){for(let i of a)await page.locator('#controls .board-group').filter({has:page.locator('h3',{hasText:'接続する回線'})}).locator('button').nth(i).click();}
+   else if(m===5){for(let i of a)await tile('製品 '+A(i));}
+   else if(m===6){for(let i of a)await tile('訪問先 '+A(i));}
+   else if(m===1){for(let i of a)await tile(i===-1?'待機':A(i)+'へ');}
+   else if(m===13){for(let i of a.slice(1))await tile(A(i)+' ');}
+   await click('#submit');await page.locator('#resultOverlay').waitFor({state:'visible'});assert.match(await page.locator('#feedback').textContent(),/^最適解達成！/);
+   await click('#resultClose');assert.equal(await page.locator('#resultOverlay').isVisible(),false);
+   rows.push({browser:name,mode:m,rank:l,ms:Date.now()-start});
+  }catch(e){errors.push({browser:name,mode:m,rank:l,error:String(e)});await page.screenshot({path:out+'/'+name+'-error-'+m+'-'+l+'.png',fullPage:true}).catch(()=>{});}
+ }
+ await click('#homeBtn');await click('#quickPlay');assert.ok(await page.locator('#playScreen').isVisible());await click('#soundBtn');await page.waitForTimeout(500);await click('#soundBtn');await click('#homeBtn');assert.ok(Number(await page.locator('#clearCount').textContent())>0);await page.reload();await page.waitForFunction(()=>!document.querySelector('#quickPlay').disabled);assert.ok(Number(await page.locator('#clearCount').textContent())>0);
+ errors.push(...faults.map(error=>({browser:name,error})));await browser.close();
+}
+try{await run('chromium',chromium,{width:390,height:844},[1,5,10]);await run('webkit',webkit,{width:375,height:812},[1]);}catch(e){errors.push({error:String(e)});}finally{server.close();await writeFile(out+'/report.json',JSON.stringify({passed:rows.length,rows,errors,scope:'Real headless browser layout and click flows, not human play or physical audio listening.'},null,2));}
+console.log(JSON.stringify({passed:rows.length,errors},null,2));if(errors.length||rows.length!==64)process.exitCode=1;
