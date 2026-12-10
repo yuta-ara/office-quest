@@ -1,7 +1,10 @@
 import {engine} from './engine.mjs';
+import {puzzleHint} from './hints.mjs';
+import {baseline} from './baseline.mjs';
+import {estimateChallenge} from './challenge.mjs';
 (function application(){
 const $=id=>document.getElementById(id), E=engine, modes=E.names;
-let bank, p,s,a=[],history=[],hintLevel=0;
+let bank, originalBank, distinctBank, p,s,a=[],history=[],hintLevel=0;
 const alphabet=i=>String.fromCharCode(65+i), labels=(prefix,n)=>E.range(n).map(i=>prefix+alphabet(i));
 function el(tag,text,cls){const x=document.createElement(tag);if(text!==undefined)x.textContent=text;if(cls)x.className=cls;return x;}
 function add(parent,tag,text,cls){const x=el(tag,text,cls);parent.append(x);return x;}
@@ -44,7 +47,7 @@ function renderProblem(){
  case 15:para(r,"全拠点が相互接続できるよう回線をちょうど "+(n-1)+"本選択。費用を最小化。");graph(b,d.edges,n);table(b,["回線","接続","費用"],d.edges.map(([i,j,w],t)=>[t+1,alphabet(i)+" ↔ "+alphabet(j),w]));break;
  case 16:para(r,"Aから最終拠点"+alphabet(n-1)+"へ流す量を最大化。各工程の容量以下、中間拠点の流入量＝流出量。");graph(b,d.edges,n,true);table(b,["工程","容量"],d.edges.map(([i,j,w])=>[alphabet(i)+" → "+alphabet(j),w]));break;
  }
- let diff=E.difficulty(p,s);$("metrics").textContent="探索状態 "+s.status+" ／ 探索回数 "+s.visited+" ／ 難易度試算 "+diff.score+"/100（未校正）";$("raw").textContent=JSON.stringify({problem:p,difficulty:diff},null,2);
+ let diff=s.status==="optimal"?estimateChallenge(p,s,E,baseline):null;$("metrics").textContent="探索状態 "+s.status+" ／ 探索回数 "+s.visited+" ／ 推定チャレンジ "+(diff?diff.score+"/100（人間の実測ではありません）":"評価対象外");$("raw").textContent=JSON.stringify({problem:p,difficulty:diff},null,2);
 }
 function initial(){let d=p.d,m=p.mode;if([2,9,10,12].includes(m))return Array(d.n).fill(-1);if(m===3)return Array(d.days*2).fill(-1);if(m===8)return Array(d.n*d.k).fill(0);if(m===16)return Array(d.edges.length).fill(0);if(m===13)return [0];return [];}
 function format(a){let m=p.mode;if([8,16].includes(m))return a.join(" / ");if(m===15)return a.map(i=>"回線"+(i+1)).join("、");if([2,3,9,10,12].includes(m))return a.map(i=>i<0?"未選択":alphabet(i)).join(" / ");if(m===1)return a.map(nlabel).join(" → ");return a.map(alphabet).join([5,6,13].includes(m)?" → ":"、");}
@@ -63,9 +66,9 @@ function renderControls(){
 }
 function load(seed){try{let mode=Number($("mode").value),level=Number($("level").value);p=E.generate(mode,level,seed);s=E.solve(p,250000);a=initial();history=[];hintLevel=0;$("seed").value=seed;renderProblem();renderControls();showAnswer();feedback(s.status==="optimal"?"解答を入力してください。":"このシードは採用不可："+s.status,s.status==="optimal"?"":"bad");$("submit").disabled=s.status!=="optimal";$("hint").disabled=s.status!=="optimal";$("solution").disabled=s.status!=="optimal";}catch(err){feedback("生成エラー："+err.message,"bad");}}
 function populateStages(){let list=bank.modes[$("mode").value]?.[$("level").value]||[];options($("stage"),list.map((seed,i)=>[seed,(i+1)+" / "+list.length+"（seed "+seed+"）"]));$("next").disabled=!list.length;if(list.length)load(list[0]);else feedback("収録問題なし","bad");}
-async function start(){options($("mode"),modes.map((m,i)=>[i+1,(i+1)+". "+m]));options($("level"),E.range(10).map(i=>[i+1,"Lv."+ (i+1)]));try{let response=await fetch("./data/seed-bank.json");if(!response.ok)throw Error("bank "+response.status);bank=await response.json();if(bank.version!==E.version)throw Error("version mismatch");let total=Object.values(bank.modes).flatMap(Object.values).reduce((sum,x)=>sum+x.length,0);$("bankstatus").textContent=total.toLocaleString()+"件の暫定採用シード";populateStages();}catch(err){$("bankstatus").textContent="問題バンク取得失敗";feedback(err.message,"bad");return;}
+async function start(){options($("mode"),modes.map((m,i)=>[i+1,(i+1)+". "+m]));options($("level"),E.range(10).map(i=>[i+1,"Lv."+ (i+1)]));try{let responses=await Promise.all([fetch("./data/seed-bank.json"),fetch("./data/distinct-bank.json")]);if(responses.some(r=>!r.ok))throw Error("問題バンクを取得できません");[originalBank,distinctBank]=await Promise.all(responses.map(r=>r.json()));if([originalBank,distinctBank].some(x=>x.version!==E.version))throw Error("version mismatch");options($("bankmode"),[["distinct","重複削減バンク（推奨）"],["original","全候補バンク（比較用）"]]);function selectBank(){bank=$("bankmode").value==="original"?originalBank:distinctBank;let total=Object.values(bank.modes).flatMap(Object.values).reduce((sum,x)=>sum+x.length,0);$("bankstatus").textContent=total.toLocaleString()+"件の問題シード";populateStages();}$("bankmode").onchange=selectBank;selectBank();}catch(err){$("bankstatus").textContent="問題バンク取得失敗";feedback(err.message,"bad");return;}
  $("mode").onchange=populateStages;$("level").onchange=populateStages;$("stage").onchange=()=>load(Number($("stage").value));$("load").onclick=()=>{let v=$("seed").value; if(v===""){feedback("シードを入力してください","bad");return;}load(Number(v));};$("next").onclick=()=>{let st=$("stage");if(st.options.length){st.selectedIndex=(st.selectedIndex+1)%st.options.length;load(Number(st.value));}};
- $("undo").onclick=()=>{if(history.length){a=history.pop();renderControls();showAnswer();feedback("1手戻しました。");}};$("reset").onclick=()=>{a=initial();history=[];hintLevel=0;renderControls();showAnswer();feedback("リセットしました。");};$("submit").onclick=()=>{let j=E.judge(p,a,s);feedback(!j.valid?"条件違反または未入力。ルールを確認してください。":j.optimal?"最適解達成！ 目的関数値："+j.value:"実行可能解です。目的関数値："+j.value+" ／ 最適値との差："+Math.abs(j.value-s.value),j.optimal?"ok":j.valid?"":"bad");};$("hint").onclick=()=>{hintLevel=Math.min(3,hintLevel+1);let h=E.hint(p,s,hintLevel);feedback(h?h.text+(h.answer?"："+format(h.answer):""):"ヒントなし");};$("solution").onclick=()=>feedback("最適値："+s.value+" ／ 一例："+format(s.answer));
+ $("undo").onclick=()=>{if(history.length){a=history.pop();renderControls();showAnswer();feedback("1手戻しました。");}};$("reset").onclick=()=>{a=initial();history=[];hintLevel=0;renderControls();showAnswer();feedback("リセットしました。");};$("submit").onclick=()=>{let j=E.judge(p,a,s);feedback(!j.valid?"条件違反または未入力。ルールを確認してください。":j.optimal?"最適解達成！ 目的関数値："+j.value:"実行可能解です。目的関数値："+j.value+" ／ 最適値との差："+Math.abs(j.value-s.value),j.optimal?"ok":j.valid?"":"bad");};$("hint").onclick=()=>{hintLevel=Math.min(5,hintLevel+1);let h=puzzleHint(p,s,hintLevel,a);feedback(h?"ヒント "+hintLevel+"/5："+h.text+(h.answer?" "+format(h.answer):""):"ヒントなし");};$("solution").onclick=()=>feedback("最適値："+s.value+" ／ 一例："+format(s.answer));
  try{let r=await fetch("./reports/bank-audit.json");if(!r.ok)throw Error(r.status);let j=await r.json();$("audit").textContent=JSON.stringify(j,null,2);}catch(err){$("audit").textContent="監査情報取得不可："+err.message;}
 }
 start();
