@@ -1,4 +1,5 @@
 {
+  "version": "0.1.1",
   "rows": [
     {
       "mode": 1,
@@ -98,5 +99,5 @@
     }
   ],
   "failures": [],
-  "method": "Three held-out seeds per tier, skip expensive generic cases; reference algorithms share evaluator except min cut."
+  "method": "Three held-out seeds per tier; reference algorithms share evaluator except min-cut; expensive cases skipped."
 }
