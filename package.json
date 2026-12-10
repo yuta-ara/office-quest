@@ -1,11 +1,12 @@
 {
   "name": "office-quest",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "scripts": {
     "test": "node --test tests/engine.test.mjs",
     "audit": "node scripts/audit.mjs",
-    "generate": "node scripts/generate.mjs"
+    "generate": "node scripts/generate.mjs",
+    "simulate": "node scripts/simulate.mjs"
   }
 }
