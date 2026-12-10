@@ -7,7 +7,7 @@ export function explainSubmission(p,a){
  case 4:{let cost=sum(a.map(i=>d.costs[i]));if(cost>d.budget)return "予算を"+(cost-d.budget)+"万円超過";let x=d.conflicts.find(([i,j])=>a.includes(i)&&a.includes(j));return x?A(x[0])+"・"+A(x[1])+"は同時購入不可":"購入条件を確認";}
  case 5:return "残り"+(n*k-a.length)+"工程を加工しよう";
  case 6:return "未訪問："+(n-1-a.length)+"拠点";
- case 7:return a.length?"真実の数が合いません":"犯人を指名しよう";
+ case 7:return a.length?"証言の真偽を見直そう":"犯人を指名しよう";
  case 8:{for(let i=0;i<n;i++){let x=sum(a.slice(i*k,i*k+k));if(x>d.cap[i])return "仕入先"+A(i)+"：供給超過 "+(x-d.cap[i]);}for(let j=0;j<k;j++){let v=sum(Array.from({length:n},(_,i)=>a[i*k+j]));if(v!==d.demand[j])return "拠点"+A(j)+"："+(v<d.demand[j]?"不足 ":"超過 ")+Math.abs(v-d.demand[j]);}return "調達条件を確認";}
  case 9:return unfilled(a)?"未配置の会議があります":"定員・時間の重複を確認";
  case 10:return unfilled(a)?"未配属の社員がいます":"業務の重複・適性を確認";

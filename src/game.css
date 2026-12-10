@@ -13,3 +13,31 @@
 
 /* 0.6 compact game play */
 .time-bar[type=button]{border:0;cursor:pointer;min-height:32px}.time-bar[type=button]:focus-visible{outline:3px solid #e6ab47;z-index:1}.board-note.over-limit{color:#a3442e;background:#ffe9df}.clue-sign{flex-shrink:0}.play-board[data-mode="6"] .game-graph{background:linear-gradient(145deg,#e4f1e7,#e6eef7)}.play-board[data-mode="14"] .timeline{background:#edf3ee;padding:8px;border-radius:12px}.object-shelf{grid-template-columns:repeat(4,minmax(0,1fr))}.destination-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.object-token .object-art{width:34px;height:34px}.object-token{min-height:72px}.object-label{font-size:12px}.object-sub,.assigned-tag{font-size:11px}.action-dock{position:sticky;bottom:0}.object-token.picked{z-index:2}@media(max-width:360px){.object-shelf{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Commercial polish pass: legible tactile controls and distinct mission surfaces. */
+.mission-goal{font-size:13px;font-weight:750;color:#51675d;letter-spacing:.015em;margin-top:3px}
+.metric-track,.budget-meter{height:5px;background:#dce9e2;border-radius:8px;overflow:hidden;margin-top:5px}
+.metric-fill,.budget-fill{height:100%;background:#168a70;border-radius:8px}.budget-meter{grid-column:1/-1;height:8px;margin:0}.budget-fill.over{background:#b4482e}
+.metric strong{font-variant-numeric:tabular-nums}.metric.warn{background:#fff1e5;color:#a43d29}
+.object-token,.destination,.tile,.mode-card,.stage-card{transition:transform .13s,box-shadow .13s,background .13s}
+.tile:active:not(:disabled),.destination:active,.mode-card:active,.stage-card:active{transform:scale(.96)}
+.tile.active,.destination.available{box-shadow:0 3px 0 #86c8b1}.tile.active:after{content:"✓";position:absolute;right:5px;top:4px;background:#087f68;color:white;border-radius:50%;width:18px;height:18px;display:grid;place-items:center;font-size:12px}.tile{position:relative}
+.tile.conflict:after{content:"!";background:#a5412d}.tile:disabled{opacity:.55}
+.place-caption{padding:9px;background:#d9eee4;border-radius:10px;font-size:14px}
+.over-capacity{outline:2px solid #b4482e;outline-offset:3px;border-radius:10px}
+.supply-grid{padding:5px 0}.stepper .tile.small{min-width:44px;min-height:44px}.flow-slider{min-height:44px}
+.game-graph [role=button]:focus-visible{outline:3px solid #ad7c22;outline-offset:3px}
+.game-graph rect{pointer-events:none}.game-graph g[role=button]{cursor:pointer}
+.time-bar[type=button]{min-width:18px}.time-bar.active{outline:2px solid #087f68}
+.play-board[data-mode="3"] .object-shelf{background:#e1e7f4}.play-board[data-mode="3"] .destination-grid{background:#e7edf9;padding:6px;border-radius:14px}
+.play-board[data-mode="8"]{background:linear-gradient(#f6fbff,#e4edf7)}
+.play-board[data-mode="10"]{background:linear-gradient(#fbfcff,#e8e9f6)}
+.play-board[data-mode="15"]{background:linear-gradient(#eff8fb,#dceaf1)}
+.play-board[data-mode="13"]{background:linear-gradient(#f9f6ee,#f1e9d6)}
+.play-board[data-mode="14"]{background:linear-gradient(#f8fcf6,#e1efdd)}
+.play-board[data-mode="2"]{background:linear-gradient(#f8fbff,#e5eaf3)}
+.play-board[data-mode="9"]{background:linear-gradient(#fcf9f4,#e9e6df)}
+.skill.active{box-shadow:inset 0 -3px 0 #0a8067}
+.utility-row button:disabled{opacity:.45}.result-card{max-height:calc(100dvh - 32px);overflow-y:auto}
+.icon-button[aria-pressed="true"]{background:#d8eee4;color:#08654f}
+@media(max-width:380px){.mission-goal{font-size:12px}.tile-sub,.object-sub,.assigned-tag{font-size:12px}.stepper .tile.small{min-width:44px}.action-dock .utility-row button{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.tile:active,.destination:active,.mode-card:active,.stage-card:active{transform:none}}

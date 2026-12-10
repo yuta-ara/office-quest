@@ -36,7 +36,7 @@ async function run(name,launcher,viewport,levels){
    else if(m===1){for(let i of a)await tile(i===-1?'待機':A(i)+'へ');}
    else if(m===13){for(let i of a.slice(1))await tile(A(i)+' ');}
    await click('#submit');await page.locator('#resultOverlay').waitFor({state:'visible'});assert.match(await page.locator('#feedback').textContent(),/^最適解達成！/);
-   await click('#resultClose');assert.equal(await page.locator('#resultOverlay').isVisible(),false);
+   await click('#resultClose');assert.equal(await page.locator('#resultOverlay').isVisible(),false);assert.ok(await page.locator('#missionGoal').textContent());await click('#submit');await page.locator('#resultOverlay').waitFor({state:'visible'});await click('#retryResult');assert.equal(await page.locator('#resultOverlay').isVisible(),false);assert.ok(await page.locator('#undo').isDisabled());
    rows.push({browser:name,mode:m,rank:l,ms:Date.now()-start});
   }catch(e){errors.push({browser:name,mode:m,rank:l,error:String(e)});await page.screenshot({path:out+'/'+name+'-error-'+m+'-'+l+'.png',fullPage:true}).catch(()=>{});}
  }
