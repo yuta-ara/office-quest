@@ -1,0 +1,9 @@
+// Original synthesized music and sound effects, starts only after opt-in interaction.
+export function createSound(){
+ let ctx=null,master=null,enabled=false,timer=null,beat=0,playing=false;
+ function init(){if(!ctx){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return false;ctx=new AC();master=ctx.createGain();master.gain.value=.16;master.connect(ctx.destination);}if(ctx.state==="suspended")ctx.resume().catch(()=>{});return true;}
+ function note(hz,t,len,vol,type="sine"){const o=ctx.createOscillator(),g=ctx.createGain();o.type=type;o.frequency.setValueAtTime(hz,t);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.008);g.gain.exponentialRampToValueAtTime(.0001,t+len);o.connect(g);g.connect(master);o.start(t);o.stop(t+len+.02);}
+ function stop(){if(timer!==null){clearInterval(timer);timer=null;}beat=0;}
+ function music(){if(!enabled||!playing||!ctx||ctx.state!=="running")return;const melody=[392,494,587,494,440,523,659,523,370,440,587,440,392,494,587,784],bass=[196,220,185,196];let t=ctx.currentTime+.02;note(melody[beat%16],t,.18,.075,"triangle");if(beat%4===0)note(bass[Math.floor(beat/4)%4],t,.43,.09);beat++;}
+ return {toggle(v){enabled=!!v;if(!enabled){stop();if(master)master.gain.value=0;}else try{if(init()){master.gain.value=.16;if(playing&&!timer){music();timer=setInterval(music,260);}}}catch{}},scene(v){playing=!!v;if(!playing)stop();else if(enabled&&ctx&&!timer){music();timer=setInterval(music,260);}},effect(kind){if(!enabled)return;try{if(!init())return;const map={tap:[660],place:[523,784],start:[392,523,659],win:[523,659,784,1047,1319],bad:[220,165],hint:[587,784],undo:[523,392],partial:[440,587,659],reset:[330,440]};(map[kind]||map.tap).forEach((hz,i)=>note(hz,ctx.currentTime+i*.065,kind==="win"?.22:.1,.32,kind==="bad"?"triangle":"sine"));}catch{}}};
+}
