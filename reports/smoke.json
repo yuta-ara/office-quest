@@ -1,0 +1,167 @@
+{
+  "version": "0.1.0",
+  "method": "10 seeds per requested level; solve and independent submitted-answer evaluator; not independent optimality proof",
+  "stats": [
+    {
+      "mode": 1,
+      "generated": 100,
+      "optimal": 100,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 1387
+    },
+    {
+      "mode": 2,
+      "generated": 100,
+      "optimal": 100,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 56
+    },
+    {
+      "mode": 3,
+      "generated": 100,
+      "optimal": 100,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 7856
+    },
+    {
+      "mode": 4,
+      "generated": 100,
+      "optimal": 100,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 1024
+    },
+    {
+      "mode": 5,
+      "generated": 100,
+      "optimal": 100,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 4594
+    },
+    {
+      "mode": 6,
+      "generated": 100,
+      "optimal": 100,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 13700
+    },
+    {
+      "mode": 7,
+      "generated": 100,
+      "optimal": 100,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 8
+    },
+    {
+      "mode": 8,
+      "generated": 100,
+      "optimal": 100,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 6009
+    },
+    {
+      "mode": 9,
+      "generated": 100,
+      "optimal": 76,
+      "invalid": 0,
+      "infeasible": 24,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 7845
+    },
+    {
+      "mode": 10,
+      "generated": 100,
+      "optimal": 100,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 8236
+    },
+    {
+      "mode": 11,
+      "generated": 100,
+      "optimal": 100,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 512
+    },
+    {
+      "mode": 12,
+      "generated": 100,
+      "optimal": 100,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 479
+    },
+    {
+      "mode": 13,
+      "generated": 100,
+      "optimal": 100,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 23
+    },
+    {
+      "mode": 14,
+      "generated": 100,
+      "optimal": 100,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 2048
+    },
+    {
+      "mode": 15,
+      "generated": 100,
+      "optimal": 100,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 17
+    },
+    {
+      "mode": 16,
+      "generated": 100,
+      "optimal": 100,
+      "invalid": 0,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "maxVisits": 9
+    }
+  ],
+  "failures": []
+}
