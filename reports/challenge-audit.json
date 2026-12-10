@@ -1,0 +1,1611 @@
+{
+  "generatorVersion": "0.1.1",
+  "modelVersion": "challenge-0.2",
+  "method": "Five randomized baseline runs, one greedy run, mode-specific structural features per distinct-bank seed. No claimed human calibration. Inversion means tier mean below previous tier.",
+  "count": 15480,
+  "simulations": 92880,
+  "inversions": 23,
+  "adjacentComparisons": 144,
+  "rows": [
+    {
+      "mode": 1,
+      "level": 1,
+      "count": 100,
+      "mean": 35.21,
+      "median": 36,
+      "p10": 31,
+      "p90": 39,
+      "inversion": false
+    },
+    {
+      "mode": 1,
+      "level": 2,
+      "count": 100,
+      "mean": 35.62,
+      "median": 36,
+      "p10": 31,
+      "p90": 39,
+      "inversion": false
+    },
+    {
+      "mode": 1,
+      "level": 3,
+      "count": 100,
+      "mean": 39.74,
+      "median": 40,
+      "p10": 36,
+      "p90": 43,
+      "inversion": false
+    },
+    {
+      "mode": 1,
+      "level": 4,
+      "count": 100,
+      "mean": 39.94,
+      "median": 40,
+      "p10": 37,
+      "p90": 43,
+      "inversion": false
+    },
+    {
+      "mode": 1,
+      "level": 5,
+      "count": 100,
+      "mean": 48.11,
+      "median": 48,
+      "p10": 43,
+      "p90": 52,
+      "inversion": false
+    },
+    {
+      "mode": 1,
+      "level": 6,
+      "count": 100,
+      "mean": 50.75,
+      "median": 51,
+      "p10": 44,
+      "p90": 56,
+      "inversion": false
+    },
+    {
+      "mode": 1,
+      "level": 7,
+      "count": 100,
+      "mean": 60.11,
+      "median": 60,
+      "p10": 54,
+      "p90": 67,
+      "inversion": false
+    },
+    {
+      "mode": 1,
+      "level": 8,
+      "count": 100,
+      "mean": 69.56,
+      "median": 69,
+      "p10": 65,
+      "p90": 74,
+      "inversion": false
+    },
+    {
+      "mode": 1,
+      "level": 9,
+      "count": 100,
+      "mean": 77.19,
+      "median": 77,
+      "p10": 74,
+      "p90": 81,
+      "inversion": false
+    },
+    {
+      "mode": 1,
+      "level": 10,
+      "count": 100,
+      "mean": 80.01,
+      "median": 80,
+      "p10": 76,
+      "p90": 85,
+      "inversion": false
+    },
+    {
+      "mode": 2,
+      "level": 1,
+      "count": 29,
+      "mean": 36.275862068965516,
+      "median": 37,
+      "p10": 33,
+      "p90": 40,
+      "inversion": false
+    },
+    {
+      "mode": 2,
+      "level": 2,
+      "count": 2,
+      "mean": 37.5,
+      "median": 39,
+      "p10": 36,
+      "p90": 36,
+      "inversion": false
+    },
+    {
+      "mode": 2,
+      "level": 3,
+      "count": 1,
+      "mean": 42,
+      "median": 42,
+      "p10": 42,
+      "p90": 42,
+      "inversion": false
+    },
+    {
+      "mode": 2,
+      "level": 4,
+      "count": 89,
+      "mean": 39.96629213483146,
+      "median": 40,
+      "p10": 36,
+      "p90": 43,
+      "inversion": true
+    },
+    {
+      "mode": 2,
+      "level": 5,
+      "count": 18,
+      "mean": 39.94444444444444,
+      "median": 40,
+      "p10": 36,
+      "p90": 45,
+      "inversion": true
+    },
+    {
+      "mode": 2,
+      "level": 6,
+      "count": 100,
+      "mean": 45.46,
+      "median": 46,
+      "p10": 40,
+      "p90": 51,
+      "inversion": false
+    },
+    {
+      "mode": 2,
+      "level": 7,
+      "count": 100,
+      "mean": 51.18,
+      "median": 51,
+      "p10": 47,
+      "p90": 56,
+      "inversion": false
+    },
+    {
+      "mode": 2,
+      "level": 8,
+      "count": 85,
+      "mean": 50.811764705882354,
+      "median": 51,
+      "p10": 46,
+      "p90": 55,
+      "inversion": true
+    },
+    {
+      "mode": 2,
+      "level": 9,
+      "count": 68,
+      "mean": 50.39705882352941,
+      "median": 50,
+      "p10": 45,
+      "p90": 56,
+      "inversion": true
+    },
+    {
+      "mode": 2,
+      "level": 10,
+      "count": 100,
+      "mean": 54.43,
+      "median": 54,
+      "p10": 52,
+      "p90": 58,
+      "inversion": false
+    },
+    {
+      "mode": 3,
+      "level": 1,
+      "count": 100,
+      "mean": 24.83,
+      "median": 23,
+      "p10": 20,
+      "p90": 31,
+      "inversion": false
+    },
+    {
+      "mode": 3,
+      "level": 2,
+      "count": 100,
+      "mean": 24.25,
+      "median": 23,
+      "p10": 21,
+      "p90": 29,
+      "inversion": true
+    },
+    {
+      "mode": 3,
+      "level": 3,
+      "count": 100,
+      "mean": 27.55,
+      "median": 27,
+      "p10": 23,
+      "p90": 34,
+      "inversion": false
+    },
+    {
+      "mode": 3,
+      "level": 4,
+      "count": 100,
+      "mean": 29.44,
+      "median": 29,
+      "p10": 23,
+      "p90": 36,
+      "inversion": false
+    },
+    {
+      "mode": 3,
+      "level": 5,
+      "count": 100,
+      "mean": 49.08,
+      "median": 49,
+      "p10": 42,
+      "p90": 55,
+      "inversion": false
+    },
+    {
+      "mode": 3,
+      "level": 6,
+      "count": 100,
+      "mean": 49.89,
+      "median": 49,
+      "p10": 43,
+      "p90": 56,
+      "inversion": false
+    },
+    {
+      "mode": 3,
+      "level": 7,
+      "count": 100,
+      "mean": 53.88,
+      "median": 52,
+      "p10": 43,
+      "p90": 69,
+      "inversion": false
+    },
+    {
+      "mode": 3,
+      "level": 8,
+      "count": 100,
+      "mean": 51.56,
+      "median": 50,
+      "p10": 40,
+      "p90": 67,
+      "inversion": true
+    },
+    {
+      "mode": 3,
+      "level": 9,
+      "count": 100,
+      "mean": 62.61,
+      "median": 62,
+      "p10": 56,
+      "p90": 68,
+      "inversion": false
+    },
+    {
+      "mode": 3,
+      "level": 10,
+      "count": 100,
+      "mean": 63.71,
+      "median": 63,
+      "p10": 55,
+      "p90": 77,
+      "inversion": false
+    },
+    {
+      "mode": 4,
+      "level": 1,
+      "count": 100,
+      "mean": 25.04,
+      "median": 25,
+      "p10": 21,
+      "p90": 29,
+      "inversion": false
+    },
+    {
+      "mode": 4,
+      "level": 2,
+      "count": 100,
+      "mean": 24.21,
+      "median": 25,
+      "p10": 19,
+      "p90": 28,
+      "inversion": true
+    },
+    {
+      "mode": 4,
+      "level": 3,
+      "count": 100,
+      "mean": 28.35,
+      "median": 28,
+      "p10": 24,
+      "p90": 33,
+      "inversion": false
+    },
+    {
+      "mode": 4,
+      "level": 4,
+      "count": 100,
+      "mean": 29.62,
+      "median": 30,
+      "p10": 24,
+      "p90": 34,
+      "inversion": false
+    },
+    {
+      "mode": 4,
+      "level": 5,
+      "count": 100,
+      "mean": 37.22,
+      "median": 37,
+      "p10": 30,
+      "p90": 44,
+      "inversion": false
+    },
+    {
+      "mode": 4,
+      "level": 6,
+      "count": 100,
+      "mean": 39.16,
+      "median": 39,
+      "p10": 31,
+      "p90": 47,
+      "inversion": false
+    },
+    {
+      "mode": 4,
+      "level": 7,
+      "count": 100,
+      "mean": 49.21,
+      "median": 50,
+      "p10": 39,
+      "p90": 58,
+      "inversion": false
+    },
+    {
+      "mode": 4,
+      "level": 8,
+      "count": 100,
+      "mean": 52.11,
+      "median": 52,
+      "p10": 43,
+      "p90": 59,
+      "inversion": false
+    },
+    {
+      "mode": 4,
+      "level": 9,
+      "count": 100,
+      "mean": 56.17,
+      "median": 56,
+      "p10": 49,
+      "p90": 62,
+      "inversion": false
+    },
+    {
+      "mode": 4,
+      "level": 10,
+      "count": 100,
+      "mean": 55.37,
+      "median": 57,
+      "p10": 47,
+      "p90": 63,
+      "inversion": true
+    },
+    {
+      "mode": 5,
+      "level": 1,
+      "count": 93,
+      "mean": 25.397849462365592,
+      "median": 24,
+      "p10": 21,
+      "p90": 30,
+      "inversion": false
+    },
+    {
+      "mode": 5,
+      "level": 2,
+      "count": 75,
+      "mean": 25,
+      "median": 23,
+      "p10": 21,
+      "p90": 27,
+      "inversion": true
+    },
+    {
+      "mode": 5,
+      "level": 3,
+      "count": 74,
+      "mean": 27.54054054054054,
+      "median": 27,
+      "p10": 23,
+      "p90": 31,
+      "inversion": false
+    },
+    {
+      "mode": 5,
+      "level": 4,
+      "count": 61,
+      "mean": 33.114754098360656,
+      "median": 33,
+      "p10": 25,
+      "p90": 40,
+      "inversion": false
+    },
+    {
+      "mode": 5,
+      "level": 5,
+      "count": 98,
+      "mean": 47.30612244897959,
+      "median": 48,
+      "p10": 42,
+      "p90": 53,
+      "inversion": false
+    },
+    {
+      "mode": 5,
+      "level": 6,
+      "count": 98,
+      "mean": 51.183673469387756,
+      "median": 51,
+      "p10": 40,
+      "p90": 59,
+      "inversion": false
+    },
+    {
+      "mode": 5,
+      "level": 7,
+      "count": 100,
+      "mean": 52.88,
+      "median": 54,
+      "p10": 40,
+      "p90": 64,
+      "inversion": false
+    },
+    {
+      "mode": 5,
+      "level": 8,
+      "count": 100,
+      "mean": 83.48,
+      "median": 84,
+      "p10": 77,
+      "p90": 89,
+      "inversion": false
+    },
+    {
+      "mode": 5,
+      "level": 9,
+      "count": 100,
+      "mean": 84.66,
+      "median": 85,
+      "p10": 78,
+      "p90": 92,
+      "inversion": false
+    },
+    {
+      "mode": 5,
+      "level": 10,
+      "count": 100,
+      "mean": 84.93,
+      "median": 86,
+      "p10": 77,
+      "p90": 93,
+      "inversion": false
+    },
+    {
+      "mode": 6,
+      "level": 1,
+      "count": 100,
+      "mean": 21.83,
+      "median": 20,
+      "p10": 17,
+      "p90": 30,
+      "inversion": false
+    },
+    {
+      "mode": 6,
+      "level": 2,
+      "count": 100,
+      "mean": 20.86,
+      "median": 19,
+      "p10": 17,
+      "p90": 26,
+      "inversion": true
+    },
+    {
+      "mode": 6,
+      "level": 3,
+      "count": 100,
+      "mean": 30.16,
+      "median": 30,
+      "p10": 25,
+      "p90": 36,
+      "inversion": false
+    },
+    {
+      "mode": 6,
+      "level": 4,
+      "count": 100,
+      "mean": 45.77,
+      "median": 46,
+      "p10": 40,
+      "p90": 51,
+      "inversion": false
+    },
+    {
+      "mode": 6,
+      "level": 5,
+      "count": 100,
+      "mean": 53.99,
+      "median": 55,
+      "p10": 44,
+      "p90": 61,
+      "inversion": false
+    },
+    {
+      "mode": 6,
+      "level": 6,
+      "count": 100,
+      "mean": 57.47,
+      "median": 59,
+      "p10": 44,
+      "p90": 69,
+      "inversion": false
+    },
+    {
+      "mode": 6,
+      "level": 7,
+      "count": 100,
+      "mean": 66.7,
+      "median": 69,
+      "p10": 53,
+      "p90": 77,
+      "inversion": false
+    },
+    {
+      "mode": 6,
+      "level": 8,
+      "count": 100,
+      "mean": 68.65,
+      "median": 72,
+      "p10": 51,
+      "p90": 80,
+      "inversion": false
+    },
+    {
+      "mode": 6,
+      "level": 9,
+      "count": 100,
+      "mean": 77.8,
+      "median": 82,
+      "p10": 61,
+      "p90": 89,
+      "inversion": false
+    },
+    {
+      "mode": 6,
+      "level": 10,
+      "count": 100,
+      "mean": 77.19,
+      "median": 79,
+      "p10": 60,
+      "p90": 93,
+      "inversion": true
+    },
+    {
+      "mode": 7,
+      "level": 1,
+      "count": 99,
+      "mean": 38.91919191919192,
+      "median": 39,
+      "p10": 31,
+      "p90": 47,
+      "inversion": false
+    },
+    {
+      "mode": 7,
+      "level": 2,
+      "count": 99,
+      "mean": 40.56565656565657,
+      "median": 42,
+      "p10": 32,
+      "p90": 47,
+      "inversion": false
+    },
+    {
+      "mode": 7,
+      "level": 3,
+      "count": 99,
+      "mean": 43.08080808080808,
+      "median": 44,
+      "p10": 36,
+      "p90": 49,
+      "inversion": false
+    },
+    {
+      "mode": 7,
+      "level": 4,
+      "count": 100,
+      "mean": 44.53,
+      "median": 47,
+      "p10": 37,
+      "p90": 49,
+      "inversion": false
+    },
+    {
+      "mode": 7,
+      "level": 5,
+      "count": 100,
+      "mean": 53.14,
+      "median": 55,
+      "p10": 45,
+      "p90": 58,
+      "inversion": false
+    },
+    {
+      "mode": 7,
+      "level": 6,
+      "count": 100,
+      "mean": 50.18,
+      "median": 51,
+      "p10": 43,
+      "p90": 55,
+      "inversion": true
+    },
+    {
+      "mode": 7,
+      "level": 7,
+      "count": 100,
+      "mean": 57.16,
+      "median": 59,
+      "p10": 51,
+      "p90": 61,
+      "inversion": false
+    },
+    {
+      "mode": 7,
+      "level": 8,
+      "count": 100,
+      "mean": 59.16,
+      "median": 61,
+      "p10": 53,
+      "p90": 64,
+      "inversion": false
+    },
+    {
+      "mode": 7,
+      "level": 9,
+      "count": 100,
+      "mean": 63.01,
+      "median": 64,
+      "p10": 57,
+      "p90": 67,
+      "inversion": false
+    },
+    {
+      "mode": 7,
+      "level": 10,
+      "count": 100,
+      "mean": 64.54,
+      "median": 66,
+      "p10": 59,
+      "p90": 69,
+      "inversion": false
+    },
+    {
+      "mode": 8,
+      "level": 1,
+      "count": 100,
+      "mean": 43.75,
+      "median": 43,
+      "p10": 37,
+      "p90": 52,
+      "inversion": false
+    },
+    {
+      "mode": 8,
+      "level": 2,
+      "count": 99,
+      "mean": 43.343434343434346,
+      "median": 42,
+      "p10": 36,
+      "p90": 51,
+      "inversion": true
+    },
+    {
+      "mode": 8,
+      "level": 3,
+      "count": 100,
+      "mean": 42.91,
+      "median": 42,
+      "p10": 38,
+      "p90": 50,
+      "inversion": true
+    },
+    {
+      "mode": 8,
+      "level": 4,
+      "count": 100,
+      "mean": 44.92,
+      "median": 46,
+      "p10": 38,
+      "p90": 52,
+      "inversion": false
+    },
+    {
+      "mode": 8,
+      "level": 5,
+      "count": 100,
+      "mean": 57.54,
+      "median": 58,
+      "p10": 49,
+      "p90": 64,
+      "inversion": false
+    },
+    {
+      "mode": 8,
+      "level": 6,
+      "count": 100,
+      "mean": 60.18,
+      "median": 60,
+      "p10": 51,
+      "p90": 69,
+      "inversion": false
+    },
+    {
+      "mode": 8,
+      "level": 7,
+      "count": 100,
+      "mean": 61.08,
+      "median": 61,
+      "p10": 51,
+      "p90": 72,
+      "inversion": false
+    },
+    {
+      "mode": 8,
+      "level": 8,
+      "count": 100,
+      "mean": 62.11,
+      "median": 59,
+      "p10": 50,
+      "p90": 76,
+      "inversion": false
+    },
+    {
+      "mode": 8,
+      "level": 9,
+      "count": 100,
+      "mean": 60.42,
+      "median": 59,
+      "p10": 50,
+      "p90": 74,
+      "inversion": true
+    },
+    {
+      "mode": 8,
+      "level": 10,
+      "count": 100,
+      "mean": 61.1,
+      "median": 60,
+      "p10": 51,
+      "p90": 73,
+      "inversion": false
+    },
+    {
+      "mode": 9,
+      "level": 1,
+      "count": 100,
+      "mean": 37.01,
+      "median": 35,
+      "p10": 27,
+      "p90": 50,
+      "inversion": false
+    },
+    {
+      "mode": 9,
+      "level": 2,
+      "count": 100,
+      "mean": 33,
+      "median": 35,
+      "p10": 27,
+      "p90": 35,
+      "inversion": true
+    },
+    {
+      "mode": 9,
+      "level": 3,
+      "count": 100,
+      "mean": 39.77,
+      "median": 38,
+      "p10": 33,
+      "p90": 50,
+      "inversion": false
+    },
+    {
+      "mode": 9,
+      "level": 4,
+      "count": 100,
+      "mean": 39.82,
+      "median": 38,
+      "p10": 33,
+      "p90": 48,
+      "inversion": false
+    },
+    {
+      "mode": 9,
+      "level": 5,
+      "count": 100,
+      "mean": 43.16,
+      "median": 42,
+      "p10": 37,
+      "p90": 51,
+      "inversion": false
+    },
+    {
+      "mode": 9,
+      "level": 6,
+      "count": 100,
+      "mean": 44.02,
+      "median": 43,
+      "p10": 36,
+      "p90": 54,
+      "inversion": false
+    },
+    {
+      "mode": 9,
+      "level": 7,
+      "count": 100,
+      "mean": 46.63,
+      "median": 45,
+      "p10": 39,
+      "p90": 56,
+      "inversion": false
+    },
+    {
+      "mode": 9,
+      "level": 8,
+      "count": 100,
+      "mean": 48.62,
+      "median": 46,
+      "p10": 39,
+      "p90": 60,
+      "inversion": false
+    },
+    {
+      "mode": 9,
+      "level": 9,
+      "count": 100,
+      "mean": 49.89,
+      "median": 46,
+      "p10": 41,
+      "p90": 62,
+      "inversion": false
+    },
+    {
+      "mode": 9,
+      "level": 10,
+      "count": 100,
+      "mean": 53.5,
+      "median": 49,
+      "p10": 42,
+      "p90": 81,
+      "inversion": false
+    },
+    {
+      "mode": 10,
+      "level": 1,
+      "count": 100,
+      "mean": 20.39,
+      "median": 20,
+      "p10": 17,
+      "p90": 23,
+      "inversion": false
+    },
+    {
+      "mode": 10,
+      "level": 2,
+      "count": 100,
+      "mean": 19.96,
+      "median": 20,
+      "p10": 17,
+      "p90": 23,
+      "inversion": true
+    },
+    {
+      "mode": 10,
+      "level": 3,
+      "count": 100,
+      "mean": 27.28,
+      "median": 27,
+      "p10": 24,
+      "p90": 30,
+      "inversion": false
+    },
+    {
+      "mode": 10,
+      "level": 4,
+      "count": 100,
+      "mean": 36.23,
+      "median": 33,
+      "p10": 28,
+      "p90": 46,
+      "inversion": false
+    },
+    {
+      "mode": 10,
+      "level": 5,
+      "count": 100,
+      "mean": 43.73,
+      "median": 42,
+      "p10": 35,
+      "p90": 52,
+      "inversion": false
+    },
+    {
+      "mode": 10,
+      "level": 6,
+      "count": 100,
+      "mean": 48.43,
+      "median": 43,
+      "p10": 36,
+      "p90": 68,
+      "inversion": false
+    },
+    {
+      "mode": 10,
+      "level": 7,
+      "count": 100,
+      "mean": 60.22,
+      "median": 64,
+      "p10": 43,
+      "p90": 73,
+      "inversion": false
+    },
+    {
+      "mode": 10,
+      "level": 8,
+      "count": 100,
+      "mean": 62.36,
+      "median": 66,
+      "p10": 42,
+      "p90": 74,
+      "inversion": false
+    },
+    {
+      "mode": 10,
+      "level": 9,
+      "count": 100,
+      "mean": 66.81,
+      "median": 72,
+      "p10": 48,
+      "p90": 78,
+      "inversion": false
+    },
+    {
+      "mode": 10,
+      "level": 10,
+      "count": 100,
+      "mean": 68.14,
+      "median": 73,
+      "p10": 47,
+      "p90": 80,
+      "inversion": false
+    },
+    {
+      "mode": 11,
+      "level": 1,
+      "count": 100,
+      "mean": 33.05,
+      "median": 33,
+      "p10": 25,
+      "p90": 40,
+      "inversion": false
+    },
+    {
+      "mode": 11,
+      "level": 2,
+      "count": 100,
+      "mean": 31.04,
+      "median": 32,
+      "p10": 25,
+      "p90": 37,
+      "inversion": true
+    },
+    {
+      "mode": 11,
+      "level": 3,
+      "count": 100,
+      "mean": 34.8,
+      "median": 35,
+      "p10": 27,
+      "p90": 42,
+      "inversion": false
+    },
+    {
+      "mode": 11,
+      "level": 4,
+      "count": 100,
+      "mean": 38.02,
+      "median": 38,
+      "p10": 30,
+      "p90": 44,
+      "inversion": false
+    },
+    {
+      "mode": 11,
+      "level": 5,
+      "count": 100,
+      "mean": 42.09,
+      "median": 42,
+      "p10": 34,
+      "p90": 50,
+      "inversion": false
+    },
+    {
+      "mode": 11,
+      "level": 6,
+      "count": 100,
+      "mean": 43.76,
+      "median": 44,
+      "p10": 35,
+      "p90": 52,
+      "inversion": false
+    },
+    {
+      "mode": 11,
+      "level": 7,
+      "count": 100,
+      "mean": 53.77,
+      "median": 55,
+      "p10": 47,
+      "p90": 59,
+      "inversion": false
+    },
+    {
+      "mode": 11,
+      "level": 8,
+      "count": 100,
+      "mean": 52.09,
+      "median": 52,
+      "p10": 46,
+      "p90": 59,
+      "inversion": true
+    },
+    {
+      "mode": 11,
+      "level": 9,
+      "count": 100,
+      "mean": 55.49,
+      "median": 56,
+      "p10": 49,
+      "p90": 62,
+      "inversion": false
+    },
+    {
+      "mode": 11,
+      "level": 10,
+      "count": 100,
+      "mean": 60.13,
+      "median": 61,
+      "p10": 53,
+      "p90": 66,
+      "inversion": false
+    },
+    {
+      "mode": 12,
+      "level": 1,
+      "count": 100,
+      "mean": 22.19,
+      "median": 20,
+      "p10": 19,
+      "p90": 28,
+      "inversion": false
+    },
+    {
+      "mode": 12,
+      "level": 2,
+      "count": 98,
+      "mean": 27.744897959183675,
+      "median": 26,
+      "p10": 20,
+      "p90": 41,
+      "inversion": false
+    },
+    {
+      "mode": 12,
+      "level": 3,
+      "count": 100,
+      "mean": 47.74,
+      "median": 48,
+      "p10": 42,
+      "p90": 52,
+      "inversion": false
+    },
+    {
+      "mode": 12,
+      "level": 4,
+      "count": 100,
+      "mean": 44.92,
+      "median": 43,
+      "p10": 35,
+      "p90": 59,
+      "inversion": true
+    },
+    {
+      "mode": 12,
+      "level": 5,
+      "count": 100,
+      "mean": 51.85,
+      "median": 51,
+      "p10": 42,
+      "p90": 62,
+      "inversion": false
+    },
+    {
+      "mode": 12,
+      "level": 6,
+      "count": 99,
+      "mean": 52.888888888888886,
+      "median": 53,
+      "p10": 43,
+      "p90": 60,
+      "inversion": false
+    },
+    {
+      "mode": 12,
+      "level": 7,
+      "count": 100,
+      "mean": 56.37,
+      "median": 56,
+      "p10": 45,
+      "p90": 67,
+      "inversion": false
+    },
+    {
+      "mode": 12,
+      "level": 8,
+      "count": 98,
+      "mean": 57.92857142857143,
+      "median": 58,
+      "p10": 45,
+      "p90": 68,
+      "inversion": false
+    },
+    {
+      "mode": 12,
+      "level": 9,
+      "count": 100,
+      "mean": 59.9,
+      "median": 61,
+      "p10": 50,
+      "p90": 68,
+      "inversion": false
+    },
+    {
+      "mode": 12,
+      "level": 10,
+      "count": 98,
+      "mean": 61.66326530612245,
+      "median": 63,
+      "p10": 53,
+      "p90": 68,
+      "inversion": false
+    },
+    {
+      "mode": 13,
+      "level": 1,
+      "count": 100,
+      "mean": 42.59,
+      "median": 41,
+      "p10": 34,
+      "p90": 53,
+      "inversion": false
+    },
+    {
+      "mode": 13,
+      "level": 2,
+      "count": 100,
+      "mean": 43.31,
+      "median": 43,
+      "p10": 34,
+      "p90": 54,
+      "inversion": false
+    },
+    {
+      "mode": 13,
+      "level": 3,
+      "count": 100,
+      "mean": 48.64,
+      "median": 49,
+      "p10": 35,
+      "p90": 58,
+      "inversion": false
+    },
+    {
+      "mode": 13,
+      "level": 4,
+      "count": 100,
+      "mean": 51.49,
+      "median": 52,
+      "p10": 43,
+      "p90": 59,
+      "inversion": false
+    },
+    {
+      "mode": 13,
+      "level": 5,
+      "count": 100,
+      "mean": 60.19,
+      "median": 62,
+      "p10": 52,
+      "p90": 68,
+      "inversion": false
+    },
+    {
+      "mode": 13,
+      "level": 6,
+      "count": 100,
+      "mean": 62.42,
+      "median": 65,
+      "p10": 47,
+      "p90": 72,
+      "inversion": false
+    },
+    {
+      "mode": 13,
+      "level": 7,
+      "count": 100,
+      "mean": 67.29,
+      "median": 70,
+      "p10": 53,
+      "p90": 77,
+      "inversion": false
+    },
+    {
+      "mode": 13,
+      "level": 8,
+      "count": 100,
+      "mean": 68.39,
+      "median": 72,
+      "p10": 52,
+      "p90": 79,
+      "inversion": false
+    },
+    {
+      "mode": 13,
+      "level": 9,
+      "count": 100,
+      "mean": 72.62,
+      "median": 74,
+      "p10": 63,
+      "p90": 80,
+      "inversion": false
+    },
+    {
+      "mode": 13,
+      "level": 10,
+      "count": 100,
+      "mean": 72.84,
+      "median": 73,
+      "p10": 63,
+      "p90": 80,
+      "inversion": false
+    },
+    {
+      "mode": 14,
+      "level": 1,
+      "count": 100,
+      "mean": 32.25,
+      "median": 33,
+      "p10": 21,
+      "p90": 40,
+      "inversion": false
+    },
+    {
+      "mode": 14,
+      "level": 2,
+      "count": 100,
+      "mean": 31.42,
+      "median": 31,
+      "p10": 27,
+      "p90": 37,
+      "inversion": true
+    },
+    {
+      "mode": 14,
+      "level": 3,
+      "count": 100,
+      "mean": 39.49,
+      "median": 39,
+      "p10": 36,
+      "p90": 44,
+      "inversion": false
+    },
+    {
+      "mode": 14,
+      "level": 4,
+      "count": 100,
+      "mean": 43.19,
+      "median": 44,
+      "p10": 38,
+      "p90": 48,
+      "inversion": false
+    },
+    {
+      "mode": 14,
+      "level": 5,
+      "count": 100,
+      "mean": 44.79,
+      "median": 45,
+      "p10": 39,
+      "p90": 49,
+      "inversion": false
+    },
+    {
+      "mode": 14,
+      "level": 6,
+      "count": 100,
+      "mean": 47.22,
+      "median": 47,
+      "p10": 42,
+      "p90": 52,
+      "inversion": false
+    },
+    {
+      "mode": 14,
+      "level": 7,
+      "count": 100,
+      "mean": 47.48,
+      "median": 47,
+      "p10": 42,
+      "p90": 53,
+      "inversion": false
+    },
+    {
+      "mode": 14,
+      "level": 8,
+      "count": 100,
+      "mean": 47.56,
+      "median": 48,
+      "p10": 42,
+      "p90": 52,
+      "inversion": false
+    },
+    {
+      "mode": 14,
+      "level": 9,
+      "count": 100,
+      "mean": 48.85,
+      "median": 49,
+      "p10": 43,
+      "p90": 54,
+      "inversion": false
+    },
+    {
+      "mode": 14,
+      "level": 10,
+      "count": 100,
+      "mean": 49.93,
+      "median": 50,
+      "p10": 46,
+      "p90": 54,
+      "inversion": false
+    },
+    {
+      "mode": 15,
+      "level": 1,
+      "count": 100,
+      "mean": 37.36,
+      "median": 36,
+      "p10": 29,
+      "p90": 51,
+      "inversion": false
+    },
+    {
+      "mode": 15,
+      "level": 2,
+      "count": 100,
+      "mean": 37.92,
+      "median": 38,
+      "p10": 29,
+      "p90": 48,
+      "inversion": false
+    },
+    {
+      "mode": 15,
+      "level": 3,
+      "count": 100,
+      "mean": 39.9,
+      "median": 40,
+      "p10": 29,
+      "p90": 52,
+      "inversion": false
+    },
+    {
+      "mode": 15,
+      "level": 4,
+      "count": 100,
+      "mean": 46.07,
+      "median": 46,
+      "p10": 32,
+      "p90": 59,
+      "inversion": false
+    },
+    {
+      "mode": 15,
+      "level": 5,
+      "count": 100,
+      "mean": 46.74,
+      "median": 48,
+      "p10": 32,
+      "p90": 60,
+      "inversion": false
+    },
+    {
+      "mode": 15,
+      "level": 6,
+      "count": 100,
+      "mean": 46.72,
+      "median": 47,
+      "p10": 32,
+      "p90": 59,
+      "inversion": true
+    },
+    {
+      "mode": 15,
+      "level": 7,
+      "count": 100,
+      "mean": 55.2,
+      "median": 57,
+      "p10": 42,
+      "p90": 66,
+      "inversion": false
+    },
+    {
+      "mode": 15,
+      "level": 8,
+      "count": 100,
+      "mean": 55.64,
+      "median": 57,
+      "p10": 44,
+      "p90": 66,
+      "inversion": false
+    },
+    {
+      "mode": 15,
+      "level": 9,
+      "count": 100,
+      "mean": 56.89,
+      "median": 59,
+      "p10": 44,
+      "p90": 67,
+      "inversion": false
+    },
+    {
+      "mode": 15,
+      "level": 10,
+      "count": 100,
+      "mean": 62.35,
+      "median": 64,
+      "p10": 50,
+      "p90": 71,
+      "inversion": false
+    },
+    {
+      "mode": 16,
+      "level": 1,
+      "count": 100,
+      "mean": 27.59,
+      "median": 29,
+      "p10": 22,
+      "p90": 34,
+      "inversion": false
+    },
+    {
+      "mode": 16,
+      "level": 2,
+      "count": 100,
+      "mean": 28.34,
+      "median": 29,
+      "p10": 22,
+      "p90": 34,
+      "inversion": false
+    },
+    {
+      "mode": 16,
+      "level": 3,
+      "count": 100,
+      "mean": 31.36,
+      "median": 33,
+      "p10": 25,
+      "p90": 37,
+      "inversion": false
+    },
+    {
+      "mode": 16,
+      "level": 4,
+      "count": 100,
+      "mean": 32.17,
+      "median": 33,
+      "p10": 25,
+      "p90": 40,
+      "inversion": false
+    },
+    {
+      "mode": 16,
+      "level": 5,
+      "count": 100,
+      "mean": 36.82,
+      "median": 37,
+      "p10": 26,
+      "p90": 44,
+      "inversion": false
+    },
+    {
+      "mode": 16,
+      "level": 6,
+      "count": 100,
+      "mean": 36.28,
+      "median": 37,
+      "p10": 28,
+      "p90": 42,
+      "inversion": true
+    },
+    {
+      "mode": 16,
+      "level": 7,
+      "count": 100,
+      "mean": 41.63,
+      "median": 42,
+      "p10": 33,
+      "p90": 49,
+      "inversion": false
+    },
+    {
+      "mode": 16,
+      "level": 8,
+      "count": 100,
+      "mean": 42.55,
+      "median": 44,
+      "p10": 33,
+      "p90": 49,
+      "inversion": false
+    },
+    {
+      "mode": 16,
+      "level": 9,
+      "count": 100,
+      "mean": 47.51,
+      "median": 49,
+      "p10": 40,
+      "p90": 53,
+      "inversion": false
+    },
+    {
+      "mode": 16,
+      "level": 10,
+      "count": 100,
+      "mean": 47.82,
+      "median": 48,
+      "p10": 39,
+      "p90": 55,
+      "inversion": false
+    }
+  ]
+}
