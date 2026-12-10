@@ -1,6 +1,6 @@
 /* Office Quest engine v0.1.0 — bounded exact prototype */
 function createEngine(){
-const version="0.1.0";
+const version="0.1.1";
 const names=["稟議の迷宮","派閥の掟","地獄のシフト表","経費削減命令","納期は昨日です","社長のお使い","犯人は誰だ","仕入先の罠","会議室争奪戦","人事部の苦悩","人員整理","積めるだけ積め","炎上プロジェクト","受注争奪戦","老朽化ネットワーク","ボトルネックを潰せ"];
 const titles=["最短日数で全員の承認を得る","不仲な社員を分け、部署数を最小化","条件を守り勤務費を最小化","予算内で成果を最大化","加工順を決め、完了時間を最小化","全拠点を訪問し本社に戻る最短経路","証言から唯一の犯人を特定","需要を満たす最小調達費","全会議を収容し使用室数を最小化","社員と業務の適性合計を最大化","全技能を確保して人件費を最小化","全荷物を最少のトラックに積む","最長の依存経路（クリティカルパス）を特定","重複しない受注の利益を最大化","全拠点を最小費用で接続","工程を通過する流量を最大化"];
 const maxModes=new Set([4,10,13,14,16]);
@@ -24,7 +24,7 @@ let parity=arr(n,i=>i>0&&i<n-1&&level>=5&&chance(.25)?R(0,1):-1);
 let revoke=arr(n,i=>i>2&&i<n-1&&level>=8&&chance(.35)?1<<R(1,i-1):0);
 d={n,edges,prereq,parity,revoke,deadline:n*4+4};break;}
 case 2:{
-n=4+Math.floor((level-1)/2);const edges=pairs(n).filter(()=>chance(.25+level*.055));d={n,edges,capacity:level>=6?R(2,Math.ceil(n/2)):n};break;}
+n=5+Math.floor((level-1)/3);const edges=pairs(n).filter(()=>chance(.25+level*.055));d={n,edges,capacity:level>=6?R(2,Math.ceil(n/2)):n};break;}
 case 3:{
 n=4+Math.floor((level-1)/4);const days=3+Math.floor((level-1)/4),plant=arr(days,i=>[i%n,(i+1)%n]);const avail=arr(days,i=>arr(n,j=>plant[i].includes(j)||chance(.75)));
 const bad=pairs(n).filter(([a,b])=>!plant.some(p=>p.includes(a)&&p.includes(b))&&level>=4&&chance(.2));
