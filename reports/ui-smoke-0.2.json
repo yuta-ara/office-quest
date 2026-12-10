@@ -1,0 +1,6 @@
+{
+  "checks": 96,
+  "hintChecks": 480,
+  "fail": [],
+  "method": "Mock DOM, actual application logic, both banks, 3 levels per mode. Not real browser rendering."
+}
