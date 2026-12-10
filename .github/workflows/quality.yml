@@ -17,3 +17,4 @@ jobs:
       - run: npm test
       - run: npm run audit
       - run: npm run audit:full
+      - run: npm run rank:career -- --check
