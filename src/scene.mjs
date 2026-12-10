@@ -8,6 +8,30 @@ function sceneArt(parent,kind,index=0){
  const path=(d,fill)=>draw("path",{d,fill,stroke:"#243c4a","stroke-width":1.6,"stroke-linejoin":"round"});
  draw("ellipse",{cx:32,cy:56,rx:24,ry:5,fill:"#1e394220"});
  switch(kind){
+
+ case "company":{
+  path("M5 46 L29 59 L60 42 L36 29 Z","#91c3ad");
+  path("M12 18 L33 7 L52 18 L52 43 L33 54 L12 43 Z","#d6e8dc");
+  path("M12 18 L33 29 L52 18 L33 7 Z","#f5fff7");
+  path("M33 29 V54 L52 43 V18 Z","#6ea68c");
+  for(let y=26;y<42;y+=8){path("M16 "+y+" l5 3 v5 l-5 -3 Z","#5e96a8");path("M24 "+(y+4)+" l5 3 v5 l-5 -3 Z","#5e96a8");}
+  for(let y=28;y<43;y+=8){path("M38 "+y+" l5 -3 v5 l-5 3 Z","#e5f7e9");path("M45 "+(y-4)+" l4 -2 v5 l-4 2 Z","#e5f7e9");}
+  circle(53,10,8,"#f0c77e");path("M49 10 l3 3 l5 -6","none");
+  path("M8 49 L14 46 L20 50 L14 53 Z","#f6c96e");break;}
+ case "stamp":rect(11,11,37,45,"#f7f2df");for(let i=0;i<3;i++)rect(17,17+i*7,22,2,"#b2bdba",1);circle(40,43,10,"#eaa899");path("M35 43 l3 3 6 -6","none");rect(43,7,12,19,"#aa704d");rect(39,24,20,8,"#cb8b64");break;
+ case "team":for(let i=0;i<3;i++){circle(16+i*16,20+i%2*6,7,"#f0c9a7");path("M"+(6+i*16)+" 48 q1 -16 10 -16 q9 0 10 16 Z",["#83b9ce","#d7a576","#8eb79a"][i]);}path("M8 54 H56","none");break;
+ case "calendar":rect(7,13,50,44,"#fff");rect(7,13,50,13,c);rect(15,8,5,13,"#536779");rect(44,8,5,13,"#536779");for(let i=0;i<12;i++)rect(13+i%4*10,30+Math.floor(i/4)*8,7,5,i===5?"#229b78":"#dce6e7",1);break;
+ case "calculator":rect(7,7,32,48,"#426678");rect(12,12,22,11,"#b6e2c8");for(let i=0;i<9;i++)rect(12+i%3*7,28+Math.floor(i/3)*7,5,5,"#e0ebe8",1);circle(45,44,12,"#f0c76d");path("M40 44 H50 M40 40 L45 44 L50 40 M45 44 V51","none");break;
+ case "route":path("M7 16 L22 9 L41 17 L57 10 L57 47 L41 54 L22 46 L7 53 Z","#dcebdc");path("M22 9 V46 M41 17 V54","none");path("M13 41 Q24 20 35 35 T51 22","none");circle(13,41,4,"#458ca3");circle(51,22,6,"#e6a564");break;
+ case "clue":rect(12,6,35,48,"#eee5d4");for(let i=0;i<3;i++)rect(18,13+i*8,22,3,"#a4b1bc",1);circle(39,36,15,"#d5f2ee");circle(39,36,10,"#f7ffff");path("M48 47 L58 57 L62 53 L51 42 Z","#527885");break;
+ case "warehouse":path("M5 26 L32 8 L59 26 V54 H5 Z","#bcccd5");rect(12,30,40,24,"#586e7e");for(let i=0;i<3;i++)rect(15+i*12,40,10,12,["#dca76a","#f1c98e","#c59258"][i],1);rect(24,31,11,8,"#eec68a",1);break;
+ case "meeting":path("M8 34 L32 20 L56 34 L32 48 Z","#b27e55");for(let i=0;i<4;i++){let x=[13,50,13,50][i],y=[14,14,46,46][i];circle(x,y,6,"#e7bd9b");rect(x-6,y+6,12,9,i%2?c:"#83a9b8",2);}path("M27 26 L38 31 L31 37 L20 31 Z","#fff");break;
+ case "assignment":rect(8,7,48,48,"#eaf1f2");for(let i=0;i<3;i++){circle(18,18+13*i,5,["#f1be92","#caa278","#e4c1ab"][i]);rect(36,14+i*13,13,8,["#99c1a8","#8aafcf","#d6b17f"][i],2);path("M24 "+(18+13*i)+" H34 l-3 -3 m3 3 l-3 3","none");}break;
+ case "skills":path("M32 5 L55 17 V40 L32 58 L9 40 V17 Z","#dfece6");for(let i=0;i<3;i++){circle(20+i*12,29+(i%2)*9,8,["#e0bb75","#86b8c8","#8bbfa5"][i]);path("M"+(16+i*12)+" "+(29+(i%2)*9)+" l3 3 l5 -6","none");}break;
+ case "critical":{const pts=[[10,30],[27,12],[27,48],[49,30]];path("M10 30 L27 12 L49 30 M10 30 L27 48 L49 30","none");pts.forEach(([x,y],i)=>circle(x,y,7,i===1?"#dce7e2":"#e4b669"));break;}
+ case "contract":rect(10,5,37,51,"#fff");rect(17,13,24,4,c,1);for(let i=0;i<3;i++)rect(17,23+i*6,21,2,"#b6c0c5",1);path("M20 44 q4 -7 7 0 t8 -1","none");path("M39 39 L54 13 L59 16 L44 42 L37 45 Z","#eac16a");break;
+ case "network":{const pts=[[32,10],[10,29],[54,29],[19,49],[45,49]];path("M32 10 L10 29 L19 49 L45 49 L54 29 Z M10 29 H54 M32 10 L19 49","none");pts.forEach(([x,y],i)=>{rect(x-6,y-7,12,14,i===0?"#e9c379":"#a7cdbf",2);circle(x,y-2,1.5,"#466e65");});break;}
+ case "flow":path("M6 16 H26 V25 H42 V13 H57 V50 H42 V39 H26 V48 H6 Z","#abc7d1");path("M10 32 H49 L44 27 M49 32 L44 37","none");circle(20,32,6,"#e6b872");circle(42,32,6,"#78bfa8");break;
  case "person":circle(32,20,12,["#f4c9a0","#e6b38a","#f7d5b6","#d6a27a"][index%4]);path("M20 20 Q17 4 32 5 Q47 5 44 20 L39 15 L25 15 Z", "#344753");path("M10 53 Q11 34 26 33 L38 33 Q53 34 54 53 Z",c);path("M26 34 L32 43 L38 34 Z","#fff");circle(28,21,1.2,"#243c4a");circle(36,21,1.2,"#243c4a");path(index%3===0?"M29 26 Q32 29 35 26":index%3===1?"M29 27 H35":"M29 28 Q32 25 35 28","none");break;
  case "box":path("M8 23 L32 10 L56 23 L56 48 L32 59 L8 48 Z","#d9a35c");path("M8 23 L32 35 L56 23 L32 10 Z","#f3cd8b");path("M32 35 L32 59 L56 48 L56 23 Z","#be8748");path("M21 17 L44 29 L44 39 L38 42 L38 32 L15 20 Z","#f6e5ba");break;
  case "truck":rect(4,17,38,31,c);path("M42 29 H51 L60 40 V48 H42 Z","#dbe7ed");rect(46,32,7,8,"#91c4dc",2);circle(15,49,6,"#405260");circle(49,49,6,"#405260");break;

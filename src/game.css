@@ -41,3 +41,14 @@
 .icon-button[aria-pressed="true"]{background:#d8eee4;color:#08654f}
 @media(max-width:380px){.mission-goal{font-size:12px}.tile-sub,.object-sub,.assigned-tag{font-size:12px}.stepper .tile.small{min-width:44px}.action-dock .utility-row button{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.tile:active,.destination:active,.mode-card:active,.stage-card:active{transform:none}}
+
+/* Distinct mission illustrations. */
+.hero-art{width:152px;height:152px;right:5px;bottom:7px;opacity:.86;z-index:-1}
+.hero-art .object-art{width:100%;height:100%;filter:drop-shadow(0 8px 5px #2b735b30)}
+.hero h1,.hero p,.hero .eyebrow{max-width:82%;text-shadow:0 1px 0 #f5fff8}
+.hero h1{font-size:clamp(25px,6.6vw,40px)}.hero p{max-width:72%}
+.mode-card{min-height:128px;overflow:hidden;padding:12px}.mode-card .mode-emblem{width:52px;height:52px;background:#e4f1eb}.mode-card .object-art{width:49px;height:49px}.mode-caption{font-size:11px;color:#586d63;font-weight:650;line-height:1.35}.mode-card small{font-size:11px}
+.mission{position:relative;padding-right:78px;min-height:94px;overflow:hidden}.mission-art{position:absolute;right:8px;top:50%;transform:translateY(-50%)}.mission-art .object-art{width:62px;height:62px}
+.mission h1{font-size:19px}.mission p{font-size:16px}.budget-meter{flex:1 0 100%}
+.clue-meaning{grid-column:2/-1;color:#536476;font-size:12px;font-weight:700}
+@media(max-width:360px){.hero-art{width:120px;height:120px;right:0}.mode-caption{font-size:11px}.mission{padding-right:65px}.mission-art .object-art{width:51px;height:51px}.mission p{font-size:15px}}
