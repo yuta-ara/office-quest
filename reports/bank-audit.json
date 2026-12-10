@@ -1,1181 +1,2255 @@
 {
-  "version": "0.1.0",
-  "tests": 19200,
-  "optimal": 18962,
-  "invalid": 0,
-  "infeasible": 238,
+  "version": "0.1.1",
+  "method": "160000 candidate cases; mode 2 regenerated after fixing introductory coverage (10000 additional candidate attempts); other modes unchanged apart from version metadata. All selected seeds replayed with 0.1.1. Exact serialized duplicates only.",
+  "candidates": 160000,
+  "optimal": 158129,
+  "infeasible": 1871,
   "ambiguous": 0,
   "timeout": 0,
-  "duplicate": 385,
-  "selected": 15693,
-  "byMode": [
+  "invalid": 0,
+  "duplicate": 4307,
+  "selected": 16000,
+  "recheck": 16000,
+  "rows": [
     {
       "mode": 1,
-      "tests": 1200,
-      "optimal": 1200,
-      "invalid": 0,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 1000,
       "infeasible": 0,
       "ambiguous": 0,
       "timeout": 0,
-      "duplicate": 149,
-      "selected": 905,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 66,
-          "optimal": 120,
-          "maxVisits": 30
-        },
-        {
-          "level": 2,
-          "selected": 39,
-          "optimal": 120,
-          "maxVisits": 30
-        },
-        {
-          "level": 3,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 80
-        },
-        {
-          "level": 4,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 69
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 228
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 262
-        },
-        {
-          "level": 7,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 680
-        },
-        {
-          "level": 8,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 1285
-        },
-        {
-          "level": 9,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 1842
-        },
-        {
-          "level": 10,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 1670
-        }
-      ]
+      "invalid": 0,
+      "duplicate": 803,
+      "selected": 100,
+      "meanChallenge": 0.22832627386085483,
+      "shapes": 8
+    },
+    {
+      "mode": 1,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 862,
+      "selected": 100,
+      "meanChallenge": 0.2725302243763457,
+      "shapes": 6
+    },
+    {
+      "mode": 1,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 194,
+      "selected": 100,
+      "meanChallenge": 0.30020928416512427,
+      "shapes": 19
+    },
+    {
+      "mode": 1,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 159,
+      "selected": 100,
+      "meanChallenge": 0.3342123214549173,
+      "shapes": 18
+    },
+    {
+      "mode": 1,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.4058109496553866,
+      "shapes": 100
+    },
+    {
+      "mode": 1,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.46760962013428875,
+      "shapes": 100
+    },
+    {
+      "mode": 1,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.6285899866164096,
+      "shapes": 100
+    },
+    {
+      "mode": 1,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.7662367903927978,
+      "shapes": 100
+    },
+    {
+      "mode": 1,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.8952911047211977,
+      "shapes": 100
+    },
+    {
+      "mode": 1,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.9478712668053528,
+      "shapes": 100
     },
     {
       "mode": 2,
-      "tests": 1200,
-      "optimal": 1200,
-      "invalid": 0,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 1000,
       "infeasible": 0,
       "ambiguous": 0,
       "timeout": 0,
-      "duplicate": 213,
-      "selected": 855,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 47,
-          "optimal": 120,
-          "maxVisits": 12
-        },
-        {
-          "level": 2,
-          "selected": 8,
-          "optimal": 120,
-          "maxVisits": 12
-        },
-        {
-          "level": 3,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 27
-        },
-        {
-          "level": 4,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 25
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 49
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 39
-        },
-        {
-          "level": 7,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 95
-        },
-        {
-          "level": 8,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 49
-        },
-        {
-          "level": 9,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 86
-        },
-        {
-          "level": 10,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 58
-        }
-      ]
+      "invalid": 0,
+      "duplicate": 554,
+      "selected": 100,
+      "meanChallenge": 0.1283557029910679,
+      "shapes": 28
+    },
+    {
+      "mode": 2,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 534,
+      "selected": 100,
+      "meanChallenge": 0.1608296834879933,
+      "shapes": 27
+    },
+    {
+      "mode": 2,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 552,
+      "selected": 100,
+      "meanChallenge": 0.2193404328393756,
+      "shapes": 29
+    },
+    {
+      "mode": 2,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 21,
+      "selected": 100,
+      "meanChallenge": 0.27316994605740574,
+      "shapes": 87
+    },
+    {
+      "mode": 2,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 22,
+      "selected": 100,
+      "meanChallenge": 0.26782402256222104,
+      "shapes": 84
+    },
+    {
+      "mode": 2,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 14,
+      "selected": 100,
+      "meanChallenge": 0.2822247965933606,
+      "shapes": 100
+    },
+    {
+      "mode": 2,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3093915976341065,
+      "shapes": 100
+    },
+    {
+      "mode": 2,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 2,
+      "selected": 100,
+      "meanChallenge": 0.2819884393940135,
+      "shapes": 100
+    },
+    {
+      "mode": 2,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 6,
+      "selected": 100,
+      "meanChallenge": 0.2720552713857536,
+      "shapes": 100
+    },
+    {
+      "mode": 2,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 1,
+      "selected": 100,
+      "meanChallenge": 0.26237570078770284,
+      "shapes": 100
     },
     {
       "mode": 3,
-      "tests": 1200,
-      "optimal": 1200,
-      "invalid": 0,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 1000,
       "infeasible": 0,
       "ambiguous": 0,
       "timeout": 0,
+      "invalid": 0,
       "duplicate": 0,
-      "selected": 1000,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 259
-        },
-        {
-          "level": 2,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 259
-        },
-        {
-          "level": 3,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 259
-        },
-        {
-          "level": 4,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 241
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 3333
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 2168
-        },
-        {
-          "level": 7,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 2536
-        },
-        {
-          "level": 8,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 3058
-        },
-        {
-          "level": 9,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 34672
-        },
-        {
-          "level": 10,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 45650
-        }
-      ]
+      "selected": 100,
+      "meanChallenge": 0.10863220131942619,
+      "shapes": 7
+    },
+    {
+      "mode": 3,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.12805297643454383,
+      "shapes": 6
+    },
+    {
+      "mode": 3,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.20979062998878872,
+      "shapes": 6
+    },
+    {
+      "mode": 3,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.2501368714478989,
+      "shapes": 20
+    },
+    {
+      "mode": 3,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3791774487424638,
+      "shapes": 40
+    },
+    {
+      "mode": 3,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.40100406905803626,
+      "shapes": 40
+    },
+    {
+      "mode": 3,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.46994901202754635,
+      "shapes": 43
+    },
+    {
+      "mode": 3,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.4311677746594482,
+      "shapes": 45
+    },
+    {
+      "mode": 3,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.49296736892374704,
+      "shapes": 63
+    },
+    {
+      "mode": 3,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.5127323116565207,
+      "shapes": 66
     },
     {
       "mode": 4,
-      "tests": 1200,
-      "optimal": 1200,
-      "invalid": 0,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 1000,
       "infeasible": 0,
       "ambiguous": 0,
       "timeout": 0,
+      "invalid": 0,
       "duplicate": 0,
-      "selected": 1000,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 32
-        },
-        {
-          "level": 2,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 32
-        },
-        {
-          "level": 3,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 64
-        },
-        {
-          "level": 4,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 64
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 128
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 256
-        },
-        {
-          "level": 7,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 256
-        },
-        {
-          "level": 8,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 512
-        },
-        {
-          "level": 9,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 1024
-        },
-        {
-          "level": 10,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 1024
-        }
-      ]
+      "selected": 100,
+      "meanChallenge": 0.11020975934724525,
+      "shapes": 10
+    },
+    {
+      "mode": 4,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.12464820114127924,
+      "shapes": 11
+    },
+    {
+      "mode": 4,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.22375316786566898,
+      "shapes": 13
+    },
+    {
+      "mode": 4,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.2486287926629277,
+      "shapes": 12
+    },
+    {
+      "mode": 4,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.25865309722357954,
+      "shapes": 58
+    },
+    {
+      "mode": 4,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.2660722166252564,
+      "shapes": 74
+    },
+    {
+      "mode": 4,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.30883417967189963,
+      "shapes": 100
+    },
+    {
+      "mode": 4,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3299722030319141,
+      "shapes": 100
+    },
+    {
+      "mode": 4,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3461374100895014,
+      "shapes": 100
+    },
+    {
+      "mode": 4,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.33955897640215055,
+      "shapes": 100
     },
     {
       "mode": 5,
-      "tests": 1200,
-      "optimal": 1200,
-      "invalid": 0,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 1000,
       "infeasible": 0,
       "ambiguous": 0,
       "timeout": 0,
-      "duplicate": 23,
-      "selected": 1000,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 19
-        },
-        {
-          "level": 2,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 19
-        },
-        {
-          "level": 3,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 19
-        },
-        {
-          "level": 4,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 19
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 271
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 265
-        },
-        {
-          "level": 7,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 268
-        },
-        {
-          "level": 8,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 4594
-        },
-        {
-          "level": 9,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 4586
-        },
-        {
-          "level": 10,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 4659
-        }
-      ]
+      "invalid": 0,
+      "duplicate": 93,
+      "selected": 100,
+      "meanChallenge": 0.11741171437183084,
+      "shapes": 10
+    },
+    {
+      "mode": 5,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 100,
+      "selected": 100,
+      "meanChallenge": 0.16814487404195305,
+      "shapes": 10
+    },
+    {
+      "mode": 5,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 112,
+      "selected": 100,
+      "meanChallenge": 0.23376048604650773,
+      "shapes": 10
+    },
+    {
+      "mode": 5,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 146,
+      "selected": 100,
+      "meanChallenge": 0.3078590052105133,
+      "shapes": 11
+    },
+    {
+      "mode": 5,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.41680186776728406,
+      "shapes": 14
+    },
+    {
+      "mode": 5,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.47456550471607784,
+      "shapes": 14
+    },
+    {
+      "mode": 5,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 2,
+      "selected": 100,
+      "meanChallenge": 0.5287079521737004,
+      "shapes": 14
+    },
+    {
+      "mode": 5,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.7556336362325113,
+      "shapes": 100
+    },
+    {
+      "mode": 5,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.7931260960622342,
+      "shapes": 100
+    },
+    {
+      "mode": 5,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.8003879678424517,
+      "shapes": 100
     },
     {
       "mode": 6,
-      "tests": 1200,
-      "optimal": 1200,
-      "invalid": 0,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 1000,
       "infeasible": 0,
       "ambiguous": 0,
       "timeout": 0,
+      "invalid": 0,
       "duplicate": 0,
-      "selected": 1000,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 16
-        },
-        {
-          "level": 2,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 16
-        },
-        {
-          "level": 3,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 65
-        },
-        {
-          "level": 4,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 65
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 326
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 326
-        },
-        {
-          "level": 7,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 1957
-        },
-        {
-          "level": 8,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 1957
-        },
-        {
-          "level": 9,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 13700
-        },
-        {
-          "level": 10,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 13700
-        }
-      ]
+      "selected": 100,
+      "meanChallenge": 0.09261445809606465,
+      "shapes": 7
+    },
+    {
+      "mode": 6,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.13233289369354753,
+      "shapes": 7
+    },
+    {
+      "mode": 6,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.23822333863015305,
+      "shapes": 7
+    },
+    {
+      "mode": 6,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3441597716724438,
+      "shapes": 6
+    },
+    {
+      "mode": 6,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3533886058920616,
+      "shapes": 28
+    },
+    {
+      "mode": 6,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.4161304708092177,
+      "shapes": 30
+    },
+    {
+      "mode": 6,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.5217385123500208,
+      "shapes": 30
+    },
+    {
+      "mode": 6,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.5715084391987135,
+      "shapes": 29
+    },
+    {
+      "mode": 6,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.6859712346803031,
+      "shapes": 33
+    },
+    {
+      "mode": 6,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.6633327969102105,
+      "shapes": 32
     },
     {
       "mode": 7,
-      "tests": 1200,
-      "optimal": 1200,
-      "invalid": 0,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 1000,
       "infeasible": 0,
       "ambiguous": 0,
       "timeout": 0,
+      "invalid": 0,
       "duplicate": 0,
-      "selected": 1000,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 4
-        },
-        {
-          "level": 2,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 4
-        },
-        {
-          "level": 3,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 5
-        },
-        {
-          "level": 4,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 5
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 6
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 6
-        },
-        {
-          "level": 7,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 7
-        },
-        {
-          "level": 8,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 7
-        },
-        {
-          "level": 9,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 8
-        },
-        {
-          "level": 10,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 8
-        }
-      ]
+      "selected": 100,
+      "meanChallenge": 0.038698801581456006,
+      "shapes": 100
+    },
+    {
+      "mode": 7,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.28869880158145655,
+      "shapes": 100
+    },
+    {
+      "mode": 7,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.29308270834535227,
+      "shapes": 100
+    },
+    {
+      "mode": 7,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.29308270834535227,
+      "shapes": 100
+    },
+    {
+      "mode": 7,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.29678924870096046,
+      "shapes": 100
+    },
+    {
+      "mode": 7,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.29678924870096046,
+      "shapes": 100
+    },
+    {
+      "mode": 7,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3000000000000005,
+      "shapes": 100
+    },
+    {
+      "mode": 7,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3000000000000005,
+      "shapes": 100
+    },
+    {
+      "mode": 7,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3028320833573723,
+      "shapes": 100
+    },
+    {
+      "mode": 7,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3028320833573723,
+      "shapes": 100
     },
     {
       "mode": 8,
-      "tests": 1200,
-      "optimal": 1200,
-      "invalid": 0,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 1000,
       "infeasible": 0,
       "ambiguous": 0,
       "timeout": 0,
+      "invalid": 0,
       "duplicate": 0,
-      "selected": 1000,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 318
-        },
-        {
-          "level": 2,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 327
-        },
-        {
-          "level": 3,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 318
-        },
-        {
-          "level": 4,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 320
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 1777
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 6469
-        },
-        {
-          "level": 7,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 6121
-        },
-        {
-          "level": 8,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 8360
-        },
-        {
-          "level": 9,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 6757
-        },
-        {
-          "level": 10,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 7378
-        }
-      ]
+      "selected": 100,
+      "meanChallenge": 0.12267573169021302,
+      "shapes": 39
+    },
+    {
+      "mode": 8,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.12424917789453374,
+      "shapes": 40
+    },
+    {
+      "mode": 8,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.22979459430015484,
+      "shapes": 41
+    },
+    {
+      "mode": 8,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 1,
+      "selected": 100,
+      "meanChallenge": 0.29974214005671773,
+      "shapes": 43
+    },
+    {
+      "mode": 8,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3622079323973515,
+      "shapes": 35
+    },
+    {
+      "mode": 8,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.4017428115359408,
+      "shapes": 100
+    },
+    {
+      "mode": 8,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.4211343007375154,
+      "shapes": 100
+    },
+    {
+      "mode": 8,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.4463041221662589,
+      "shapes": 100
+    },
+    {
+      "mode": 8,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.4147092539575585,
+      "shapes": 100
+    },
+    {
+      "mode": 8,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.4256543102549732,
+      "shapes": 100
     },
     {
       "mode": 9,
-      "tests": 1200,
-      "optimal": 962,
-      "invalid": 0,
-      "infeasible": 238,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 906,
+      "infeasible": 94,
       "ambiguous": 0,
       "timeout": 0,
+      "invalid": 0,
       "duplicate": 0,
-      "selected": 933,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 100,
-          "optimal": 109,
-          "maxVisits": 94
-        },
-        {
-          "level": 2,
-          "selected": 100,
-          "optimal": 108,
-          "maxVisits": 94
-        },
-        {
-          "level": 3,
-          "selected": 93,
-          "optimal": 93,
-          "maxVisits": 283
-        },
-        {
-          "level": 4,
-          "selected": 97,
-          "optimal": 97,
-          "maxVisits": 283
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 102,
-          "maxVisits": 3349
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 110,
-          "maxVisits": 2837
-        },
-        {
-          "level": 7,
-          "selected": 94,
-          "optimal": 94,
-          "maxVisits": 7701
-        },
-        {
-          "level": 8,
-          "selected": 95,
-          "optimal": 95,
-          "maxVisits": 8021
-        },
-        {
-          "level": 9,
-          "selected": 78,
-          "optimal": 78,
-          "maxVisits": 12949
-        },
-        {
-          "level": 10,
-          "selected": 76,
-          "optimal": 76,
-          "maxVisits": 14661
-        }
-      ]
+      "selected": 100,
+      "meanChallenge": 0.11688171901872924,
+      "shapes": 39
+    },
+    {
+      "mode": 9,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 920,
+      "infeasible": 80,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.14739505400401143,
+      "shapes": 36
+    },
+    {
+      "mode": 9,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 791,
+      "infeasible": 209,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.2594961885916816,
+      "shapes": 42
+    },
+    {
+      "mode": 9,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 808,
+      "infeasible": 192,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.2952204955527973,
+      "shapes": 45
+    },
+    {
+      "mode": 9,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 867,
+      "infeasible": 133,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.36494931943958775,
+      "shapes": 70
+    },
+    {
+      "mode": 9,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 871,
+      "infeasible": 129,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3922304949945101,
+      "shapes": 70
+    },
+    {
+      "mode": 9,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 817,
+      "infeasible": 183,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.4134491614908671,
+      "shapes": 80
+    },
+    {
+      "mode": 9,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 788,
+      "infeasible": 212,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.424665912980644,
+      "shapes": 73
+    },
+    {
+      "mode": 9,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 674,
+      "infeasible": 326,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.4280939780948554,
+      "shapes": 82
+    },
+    {
+      "mode": 9,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 687,
+      "infeasible": 313,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.46168022606388115,
+      "shapes": 81
     },
     {
       "mode": 10,
-      "tests": 1200,
-      "optimal": 1200,
-      "invalid": 0,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 1000,
       "infeasible": 0,
       "ambiguous": 0,
       "timeout": 0,
+      "invalid": 0,
       "duplicate": 0,
-      "selected": 1000,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 16
-        },
-        {
-          "level": 2,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 16
-        },
-        {
-          "level": 3,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 65
-        },
-        {
-          "level": 4,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 65
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 326
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 326
-        },
-        {
-          "level": 7,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 1837
-        },
-        {
-          "level": 8,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 1392
-        },
-        {
-          "level": 9,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 11300
-        },
-        {
-          "level": 10,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 8853
-        }
-      ]
+      "selected": 100,
+      "meanChallenge": 0.08637152343788056,
+      "shapes": 5
+    },
+    {
+      "mode": 10,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.11907434448948581,
+      "shapes": 4
+    },
+    {
+      "mode": 10,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.23151860408066186,
+      "shapes": 5
+    },
+    {
+      "mode": 10,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.32228275966150727,
+      "shapes": 38
+    },
+    {
+      "mode": 10,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.413282554737211,
+      "shapes": 49
+    },
+    {
+      "mode": 10,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.4993801990962527,
+      "shapes": 53
+    },
+    {
+      "mode": 10,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.6316309439741563,
+      "shapes": 59
+    },
+    {
+      "mode": 10,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.6804229635106995,
+      "shapes": 53
+    },
+    {
+      "mode": 10,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.7026970050177,
+      "shapes": 71
+    },
+    {
+      "mode": 10,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.783642390148675,
+      "shapes": 70
     },
     {
       "mode": 11,
-      "tests": 1200,
-      "optimal": 1200,
-      "invalid": 0,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 1000,
       "infeasible": 0,
       "ambiguous": 0,
       "timeout": 0,
+      "invalid": 0,
       "duplicate": 0,
-      "selected": 1000,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 32
-        },
-        {
-          "level": 2,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 32
-        },
-        {
-          "level": 3,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 64
-        },
-        {
-          "level": 4,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 64
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 128
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 128
-        },
-        {
-          "level": 7,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 256
-        },
-        {
-          "level": 8,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 256
-        },
-        {
-          "level": 9,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 512
-        },
-        {
-          "level": 10,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 512
-        }
-      ]
+      "selected": 100,
+      "meanChallenge": 0.12903190859381422,
+      "shapes": 28
+    },
+    {
+      "mode": 11,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.163820716118419,
+      "shapes": 28
+    },
+    {
+      "mode": 11,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.2811466865905919,
+      "shapes": 37
+    },
+    {
+      "mode": 11,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3203960585486132,
+      "shapes": 91
+    },
+    {
+      "mode": 11,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.40532214913080744,
+      "shapes": 100
+    },
+    {
+      "mode": 11,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.46098814351224304,
+      "shapes": 100
+    },
+    {
+      "mode": 11,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.5863514618913428,
+      "shapes": 100
+    },
+    {
+      "mode": 11,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.5789044064957579,
+      "shapes": 100
+    },
+    {
+      "mode": 11,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.6201440927901372,
+      "shapes": 100
+    },
+    {
+      "mode": 11,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.6320417245701221,
+      "shapes": 100
     },
     {
       "mode": 12,
-      "tests": 1200,
-      "optimal": 1200,
-      "invalid": 0,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 1000,
       "infeasible": 0,
       "ambiguous": 0,
       "timeout": 0,
+      "invalid": 0,
+      "duplicate": 1,
+      "selected": 100,
+      "meanChallenge": 0.04980799448548091,
+      "shapes": 100
+    },
+    {
+      "mode": 12,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 1,
+      "selected": 100,
+      "meanChallenge": 0.12129042516346589,
+      "shapes": 100
+    },
+    {
+      "mode": 12,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
       "duplicate": 0,
-      "selected": 1000,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 32
-        },
-        {
-          "level": 2,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 32
-        },
-        {
-          "level": 3,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 87
-        },
-        {
-          "level": 4,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 90
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 248
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 235
-        },
-        {
-          "level": 7,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 700
-        },
-        {
-          "level": 8,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 682
-        },
-        {
-          "level": 9,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 2521
-        },
-        {
-          "level": 10,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 2025
-        }
-      ]
+      "selected": 100,
+      "meanChallenge": 0.24133018416742869,
+      "shapes": 100
+    },
+    {
+      "mode": 12,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.2853178967322735,
+      "shapes": 100
+    },
+    {
+      "mode": 12,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.31598062764278223,
+      "shapes": 100
+    },
+    {
+      "mode": 12,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3096675695071534,
+      "shapes": 100
+    },
+    {
+      "mode": 12,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3235782807260583,
+      "shapes": 100
+    },
+    {
+      "mode": 12,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3459411893798671,
+      "shapes": 100
+    },
+    {
+      "mode": 12,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3428432231760301,
+      "shapes": 100
+    },
+    {
+      "mode": 12,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3515720073657598,
+      "shapes": 100
     },
     {
       "mode": 13,
-      "tests": 1200,
-      "optimal": 1200,
-      "invalid": 0,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 1000,
       "infeasible": 0,
       "ambiguous": 0,
       "timeout": 0,
+      "invalid": 0,
+      "duplicate": 2,
+      "selected": 100,
+      "meanChallenge": 0.1090403329815034,
+      "shapes": 38
+    },
+    {
+      "mode": 13,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
       "duplicate": 0,
-      "selected": 1000,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 9
-        },
-        {
-          "level": 2,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 8
-        },
-        {
-          "level": 3,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 12
-        },
-        {
-          "level": 4,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 13
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 15
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 17
-        },
-        {
-          "level": 7,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 22
-        },
-        {
-          "level": 8,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 20
-        },
-        {
-          "level": 9,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 27
-        },
-        {
-          "level": 10,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 24
-        }
-      ]
+      "selected": 100,
+      "meanChallenge": 0.13857487763603843,
+      "shapes": 36
+    },
+    {
+      "mode": 13,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.23710169620474322,
+      "shapes": 54
+    },
+    {
+      "mode": 13,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.295196576864288,
+      "shapes": 54
+    },
+    {
+      "mode": 13,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.42149481243159626,
+      "shapes": 67
+    },
+    {
+      "mode": 13,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.4660896305606784,
+      "shapes": 73
+    },
+    {
+      "mode": 13,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.5303725664813967,
+      "shapes": 92
+    },
+    {
+      "mode": 13,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.5519163568022176,
+      "shapes": 89
+    },
+    {
+      "mode": 13,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.6046858858393004,
+      "shapes": 100
+    },
+    {
+      "mode": 13,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.6021114363229266,
+      "shapes": 100
     },
     {
       "mode": 14,
-      "tests": 1200,
-      "optimal": 1200,
-      "invalid": 0,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 1000,
       "infeasible": 0,
       "ambiguous": 0,
       "timeout": 0,
+      "invalid": 0,
       "duplicate": 0,
-      "selected": 1000,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 32
-        },
-        {
-          "level": 2,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 32
-        },
-        {
-          "level": 3,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 64
-        },
-        {
-          "level": 4,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 128
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 128
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 256
-        },
-        {
-          "level": 7,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 512
-        },
-        {
-          "level": 8,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 512
-        },
-        {
-          "level": 9,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 1024
-        },
-        {
-          "level": 10,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 2048
-        }
-      ]
+      "selected": 100,
+      "meanChallenge": 0.08407323532264079,
+      "shapes": 100
+    },
+    {
+      "mode": 14,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.1206955910932574,
+      "shapes": 100
+    },
+    {
+      "mode": 14,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.23587629252632822,
+      "shapes": 100
+    },
+    {
+      "mode": 14,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.330761152639268,
+      "shapes": 100
+    },
+    {
+      "mode": 14,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.3604273776765881,
+      "shapes": 100
+    },
+    {
+      "mode": 14,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.390302951753604,
+      "shapes": 100
+    },
+    {
+      "mode": 14,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.40637973789635234,
+      "shapes": 100
+    },
+    {
+      "mode": 14,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.40527003240235293,
+      "shapes": 100
+    },
+    {
+      "mode": 14,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.4153202971814154,
+      "shapes": 100
+    },
+    {
+      "mode": 14,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.4220103252935516,
+      "shapes": 100
     },
     {
       "mode": 15,
-      "tests": 1200,
-      "optimal": 1200,
-      "invalid": 0,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 1000,
       "infeasible": 0,
       "ambiguous": 0,
       "timeout": 0,
+      "invalid": 0,
+      "duplicate": 13,
+      "selected": 100,
+      "meanChallenge": 0.06216085955673601,
+      "shapes": 33
+    },
+    {
+      "mode": 15,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 10,
+      "selected": 100,
+      "meanChallenge": 0.10263815986956606,
+      "shapes": 34
+    },
+    {
+      "mode": 15,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 8,
+      "selected": 100,
+      "meanChallenge": 0.1554430372172693,
+      "shapes": 33
+    },
+    {
+      "mode": 15,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
       "duplicate": 0,
-      "selected": 1000,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 6
-        },
-        {
-          "level": 2,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 6
-        },
-        {
-          "level": 3,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 6
-        },
-        {
-          "level": 4,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 9
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 9
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 10
-        },
-        {
-          "level": 7,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 14
-        },
-        {
-          "level": 8,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 14
-        },
-        {
-          "level": 9,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 14
-        },
-        {
-          "level": 10,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 17
-        }
-      ]
+      "selected": 100,
+      "meanChallenge": 0.19547686707219294,
+      "shapes": 53
+    },
+    {
+      "mode": 15,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.19862133757887993,
+      "shapes": 51
+    },
+    {
+      "mode": 15,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.20512741541550078,
+      "shapes": 57
+    },
+    {
+      "mode": 15,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.24731351467658325,
+      "shapes": 73
+    },
+    {
+      "mode": 15,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.253722272462068,
+      "shapes": 74
+    },
+    {
+      "mode": 15,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.2603752698430424,
+      "shapes": 70
+    },
+    {
+      "mode": 15,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.26215054448511116,
+      "shapes": 88
     },
     {
       "mode": 16,
-      "tests": 1200,
-      "optimal": 1200,
-      "invalid": 0,
+      "level": 1,
+      "candidates": 1000,
+      "optimal": 1000,
       "infeasible": 0,
       "ambiguous": 0,
       "timeout": 0,
+      "invalid": 0,
+      "duplicate": 48,
+      "selected": 100,
+      "meanChallenge": 0.03710348460812548,
+      "shapes": 17
+    },
+    {
+      "mode": 16,
+      "level": 2,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 46,
+      "selected": 100,
+      "meanChallenge": 0.045864696991867036,
+      "shapes": 17
+    },
+    {
+      "mode": 16,
+      "level": 3,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
       "duplicate": 0,
-      "selected": 1000,
-      "tiers": [
-        {
-          "level": 1,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 4
-        },
-        {
-          "level": 2,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 4
-        },
-        {
-          "level": 3,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 5
-        },
-        {
-          "level": 4,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 6
-        },
-        {
-          "level": 5,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 7
-        },
-        {
-          "level": 6,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 7
-        },
-        {
-          "level": 7,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 8
-        },
-        {
-          "level": 8,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 9
-        },
-        {
-          "level": 9,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 9
-        },
-        {
-          "level": 10,
-          "selected": 100,
-          "optimal": 120,
-          "maxVisits": 12
-        }
-      ]
+      "selected": 100,
+      "meanChallenge": 0.07620281562016479,
+      "shapes": 27
+    },
+    {
+      "mode": 16,
+      "level": 4,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.08739859267418437,
+      "shapes": 31
+    },
+    {
+      "mode": 16,
+      "level": 5,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.1304289257170751,
+      "shapes": 43
+    },
+    {
+      "mode": 16,
+      "level": 6,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.11173754490693515,
+      "shapes": 44
+    },
+    {
+      "mode": 16,
+      "level": 7,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.1484938160498201,
+      "shapes": 62
+    },
+    {
+      "mode": 16,
+      "level": 8,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.15175765684022605,
+      "shapes": 64
+    },
+    {
+      "mode": 16,
+      "level": 9,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.16853502813656676,
+      "shapes": 82
+    },
+    {
+      "mode": 16,
+      "level": 10,
+      "candidates": 1000,
+      "optimal": 1000,
+      "infeasible": 0,
+      "ambiguous": 0,
+      "timeout": 0,
+      "invalid": 0,
+      "duplicate": 0,
+      "selected": 100,
+      "meanChallenge": 0.15867823511073265,
+      "shapes": 89
     }
   ],
   "failures": []
