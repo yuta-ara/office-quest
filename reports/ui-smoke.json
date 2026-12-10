@@ -1,0 +1,5 @@
+{
+  "checks": 48,
+  "fail": [],
+  "method": "Actual committed application JS executed against a minimal mock DOM and fetch; optimal answer entered via generated controls for levels 1, 5, 10 of all modes. Not browser rendering or real-device verification."
+}
