@@ -315,3 +315,11 @@ body[data-screen="play"] .topbar{display:none}
 .mode-card.mode-cleared .mode-progress{color:#17664d;background:#dbefe3;border-radius:5px;padding:2px 4px}
 .mode-card.mode-attempted .mode-progress{color:#89601c;background:#f8ebcd;border-radius:5px;padding:2px 4px}
 @media(max-height:650px){.result-card{padding:14px;gap:5px}.result-art .object-art{width:45px;height:45px}.result-stamp{width:54px;height:54px;font-size:29px;margin-top:3px}.result-card h2{font-size:22px}.recap-item{padding:4px 2px}}
+
+/* Direct-action status: communicate feasibility with a shape and text, not color alone. */
+.ship-targets .ship-full{border-style:solid;box-shadow:inset 0 0 0 1px #2a8a69}
+.ship-block-reason{font-size:12px;font-weight:800;color:#70552d;background:#fff1d3;border-radius:6px;padding:2px 5px}
+.ship-full .ship-block-reason{color:#1a694e;background:#e2f3e8}
+.flow-path-capacity{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.flow-capacity-bar{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}
+.flow-capacity-unit{display:block;width:12px;height:12px;border-radius:50%;background:#5ab5ce;border:1px solid #267b98;box-shadow:inset 0 2px 0 #b7ebf4}
