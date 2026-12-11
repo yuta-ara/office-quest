@@ -147,3 +147,26 @@ body[data-screen="play"] #devPanel:not([hidden]){max-height:30%;overflow:auto;fl
 .mode-card[data-department="人事"]{border-left-color:#719ab6}.mode-card[data-department="製造"]{border-left-color:#c39b57}.mode-card[data-department="物流"]{border-left-color:#b9855d}.mode-card[data-department="監査"]{border-left-color:#9784b3}.mode-card[data-department="経理"]{border-left-color:#baad5b}
 .mode-play{margin-top:12px;min-height:50px}.mode-card[data-mode="7"] .mode-emblem{background:#e8e2f2}.mode-card[data-mode="4"] .mode-emblem{background:#f7edd5}
 @media(max-width:350px){.mode-card{grid-template-columns:35px minmax(0,1fr);gap:4px;padding:8px 5px}.mode-card .mode-emblem{width:34px;height:34px}.mode-card .object-art{width:32px;height:32px}.mode-card strong{font-size:13px}}
+
+/* Short screens prioritize the puzzle rather than repeated branding. */
+@media(max-height:650px){
+ body[data-screen="play"] .topbar{padding:3px 10px;min-height:44px}
+ body[data-screen="play"] .brand-mark{width:32px;height:32px;border-radius:9px;font-size:14px;box-shadow:none}
+ body[data-screen="play"] .brand{min-height:44px;font-size:11px}
+ body[data-screen="play"] .topbar .version{font-size:10px}
+ #playScreen .play-nav{min-height:32px}
+ #playScreen .play-nav .back-link{min-height:44px}
+ #playScreen .mission{min-height:53px;padding:5px 57px 5px 8px}
+ #playScreen .mission .eyebrow{display:none}
+ #playScreen .mission h1{font-size:17px}
+ #playScreen .mission p{font-size:16px;line-height:1.25}
+ #playScreen .mission-goal{font-size:11px;margin-top:1px}
+ #playScreen .mission-art .object-art{width:43px;height:43px}
+ #playScreen .metric{padding:4px 5px}
+ #playScreen .metric strong{font-size:17px}
+ #playScreen .metric span{font-size:11px}
+ #playScreen .game-graph{max-height:185px}
+ #controls[data-guide]::before{padding:3px;margin-bottom:4px}
+ #playScreen .action-dock{padding-top:3px;gap:3px}
+ #playScreen .action-dock .primary{min-height:44px}
+}
