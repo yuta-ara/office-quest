@@ -15,3 +15,5 @@ Prior exact gameplay e5e128be engine and 80-case browser QA succeeded. Added opt
 Second guided-practice pass: live feasibility status (never reveals suspect or optimum), distinct per-mode action sounds and harmonious transposition, promotion jingle, result illustration, lazy developer-only bank fetch, practice highlight persistence for shipments and flows. Exact CI required.
 
 Third pass: recover guided practice from incorrect placements by clearing wrong occupants first; prevent residual-path guidance on an unbalanced manually edited network. Added unit tests for all 16 separate seeds, recovery and nonleaking deduction status; real Chromium guided-practice playthroughs for all 16 modes with actual clicks and isolation of career totals. Exact CI required.
+
+Fourth pass after reviewing e5e128be initial narrow-screen screenshots: combined home, stage navigation and sound in one 44px row; moved nonspoiler condition feedback into the existing submit control; restored a compact two-column placement shelf on 320px phones and four-person shift/suspect rows. Browser regression covers single nav and reachable home/sound controls. No engine or seed bank changes.

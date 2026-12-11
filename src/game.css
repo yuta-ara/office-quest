@@ -179,3 +179,32 @@ body[data-screen="play"] #devPanel:not([hidden]){max-height:30%;overflow:auto;fl
 .live-status{font-size:12px;font-weight:800;color:#59776a;display:flex;align-items:center;justify-content:center;min-height:20px;gap:5px}.live-status::before{content:"○";font-size:13px}.live-status[data-kind="ready"]{color:#087f68}.live-status[data-kind="ready"]::before{content:"✓";font-size:15px}.live-status[data-kind="pending"]::before{content:"◷"}
 .result-art{position:absolute;top:14px;left:16px;width:62px;height:62px;opacity:.95;pointer-events:none}.result-art .object-art{width:62px;height:62px}.result-card{position:relative}
 @media(max-width:350px){.result-art,.result-art .object-art{width:43px;height:43px}.result-art{top:10px;left:10px}}
+
+/* A single navigation row on phones makes the puzzle the primary canvas. */
+.play-nav{display:flex;align-items:center;gap:7px;min-height:46px;padding:0 2px}
+.play-home,.play-sound{width:44px;min-width:44px;height:44px;padding:9px;display:grid;place-items:center;background:#e1f1e9;color:#176b55;border:1px solid #c3e1d3;border-radius:10px;font-weight:900}
+.play-home svg{width:22px;height:22px}.play-sound{font-size:22px}
+.play-nav .back-link{flex:0 0 auto;min-height:44px;padding:5px 2px}.play-nav .pill{margin-left:auto;white-space:nowrap;font-size:12px}
+body[data-screen="play"] .topbar{display:none}
+#submit{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;min-height:53px;padding:5px 8px;line-height:1.15}
+#submit .live-status{color:#e4f2ec;min-height:0;font-size:11px;line-height:1.25;font-weight:650;gap:3px}
+#submit .live-status[data-kind="ready"]{color:#fff1ba}
+#submit .live-status::before{font-size:11px}
+@media(max-width:350px){
+ .play-nav{gap:4px}.play-nav .pill{font-size:10px;padding:5px}.play-nav .back-link{font-size:11px}
+ .placement-scene .object-shelf,.placement-scene .destination-grid{grid-template-columns:repeat(2,minmax(0,1fr));padding:3px;gap:3px}
+ .placement-scene .object-token,.placement-scene .destination{min-height:61px;padding:3px 1px}
+ .placement-scene .object-art{width:24px;height:24px}.placement-scene .object-label,.placement-scene .destination-label{font-size:11px;overflow-wrap:anywhere}.placement-scene .object-sub,.placement-scene .assigned-tag,.placement-scene .target-detail{font-size:10px;overflow-wrap:anywhere;line-height:1.15}
+ .shift-people,.suspect-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}.shift-people .object-token{min-height:63px;padding:3px}.shift-people .object-art,.suspect-grid .object-art{width:29px;height:29px}.shift-people .object-label{font-size:11px}.suspect-grid .tile{min-height:60px}.suspect-grid .tile strong{font-size:11px}
+}
+@media(max-height:650px){
+ #playScreen .play-nav{min-height:44px}
+ #playScreen .mission{margin-bottom:4px}
+ #playScreen .mission h1{font-size:17px}
+ #playScreen .mission p{margin:1px 0}
+ #controls[data-guide]::before{font-size:12px;padding:3px;margin-bottom:4px}
+ .placement-scene .place-caption{padding:3px;font-size:12px}
+ #playScreen .play-board{padding:6px}
+ #playScreen .hud{gap:4px;margin-bottom:5px}
+ #playScreen .action-dock .primary{min-height:53px}
+}
