@@ -323,3 +323,14 @@ body[data-screen="play"] .topbar{display:none}
 .flow-path-capacity{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .flow-capacity-bar{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}
 .flow-capacity-unit{display:block;width:12px;height:12px;border-radius:50%;background:#5ab5ce;border:1px solid #267b98;box-shadow:inset 0 2px 0 #b7ebf4}
+
+/* Mission entry is a game launch, not a menu dead end. */
+.quick-play{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding-block:11px;min-height:66px}
+.mission-next{font-size:13px;color:#e6fff3;line-height:1.3;font-weight:700}
+.mode-mission{grid-column:1/-1;text-align:center;color:#285e4c;font-weight:800;font-size:13px}
+#tutorialHandsOn{min-height:48px;background:#e2f3e9;color:#17684f;border:2px solid #91cbb3;font-weight:850}
+.shop-basket,.retained-team{position:relative;border-radius:12px;padding:12px 8px 15px;min-height:70px;background:repeating-linear-gradient(90deg,#e6d6be 0 14px,#eaddc8 14px 28px);box-shadow:inset 0 -6px #ac8b5b40}
+.shop-basket::after,.retained-team::after{content:"";position:absolute;inset:auto 6px 5px;height:3px;background:#866b4266;border-radius:3px;pointer-events:none}
+.retained-team{background:repeating-linear-gradient(90deg,#dbe9df 0 32px,#c8dbd0 32px 34px);box-shadow:inset 0 -6px #759c8540}
+.contract-row.selected .time-bar{box-shadow:inset 0 2px #ffffff66,0 2px 4px #2c654433}
+.contract-picked-mark{display:block;color:white;text-align:center;font-weight:900;font-size:14px;line-height:20px;pointer-events:none}
