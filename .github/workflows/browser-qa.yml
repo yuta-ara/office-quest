@@ -1,12 +1,12 @@
 name: Browser product QA
 on:
   push:
-    branches: [main]
+    branches: [main, 'quality/**']
   workflow_dispatch:
 permissions:
   contents: read
 concurrency:
-  group: office-quest-browser-qa
+  group: office-quest-browser-qa-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   browsers:
