@@ -175,3 +175,7 @@ body[data-screen="play"] #devPanel:not([hidden]){max-height:30%;overflow:auto;fl
 .practice-cue{background:#fff2ce;border:1px solid #d6a34b;border-radius:9px;padding:6px 8px;color:#755018;font-weight:850;font-size:14px;text-align:center}
 .practice-target{outline:3px solid #dba233!important;outline-offset:-2px;box-shadow:0 0 0 2px #fff1c3!important}.practice-target[aria-disabled="true"]{opacity:.8}
 @media(max-width:350px){.practice-btn{padding:6px 8px;font-size:13px}.practice-cue{font-size:13px}}
+
+.live-status{font-size:12px;font-weight:800;color:#59776a;display:flex;align-items:center;justify-content:center;min-height:20px;gap:5px}.live-status::before{content:"○";font-size:13px}.live-status[data-kind="ready"]{color:#087f68}.live-status[data-kind="ready"]::before{content:"✓";font-size:15px}.live-status[data-kind="pending"]::before{content:"◷"}
+.result-art{position:absolute;top:14px;left:16px;width:62px;height:62px;opacity:.95;pointer-events:none}.result-art .object-art{width:62px;height:62px}.result-card{position:relative}
+@media(max-width:350px){.result-art,.result-art .object-art{width:43px;height:43px}.result-art{top:10px;left:10px}}
