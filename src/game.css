@@ -270,3 +270,32 @@ body[data-screen="play"] .topbar{display:none}
 .contract-row.prospective-overlap{border-style:dashed;border-color:#d4a78f}.contract-meta .contract-conflict{grid-column:1/-1;color:#9a4c31;font-size:11px;font-weight:800}
 .flow-path-capacity{font-size:13px;font-weight:850;color:#22604e;text-align:center;background:#dff1e8;border-radius:6px;padding:4px}
 @media(max-width:350px){.move-preview{font-size:11px}.contract-meta .contract-conflict{font-size:10px}}
+
+/* Compact mission stripe frees board space; the distinct scene palettes express the task. */
+#playScreen{--scene:#e1eee6;--scene-ink:#235849;--scene-line:#b8d1c3;--scene-paper:#f7fbf8}
+#playScreen[data-mode="1"]{--scene:#eee2c7;--scene-ink:#775735;--scene-line:#d7c49c;--scene-paper:#fffaf0}
+#playScreen[data-mode="2"],#playScreen[data-mode="10"]{--scene:#e1e4f3;--scene-ink:#475984;--scene-line:#c4cce2;--scene-paper:#f7f8ff}
+#playScreen[data-mode="3"],#playScreen[data-mode="9"]{--scene:#deebf2;--scene-ink:#385b77;--scene-line:#c0d7e3;--scene-paper:#f4faff}
+#playScreen[data-mode="4"],#playScreen[data-mode="14"]{--scene:#f3e6c8;--scene-ink:#795c27;--scene-line:#dbc99e;--scene-paper:#fffaf0}
+#playScreen[data-mode="5"],#playScreen[data-mode="13"]{--scene:#e1e9e9;--scene-ink:#385e66;--scene-line:#c2d5d8;--scene-paper:#f3fafa}
+#playScreen[data-mode="6"],#playScreen[data-mode="8"],#playScreen[data-mode="12"]{--scene:#e9e2d3;--scene-ink:#71543a;--scene-line:#d2c1a6;--scene-paper:#fffcf4}
+#playScreen[data-mode="7"]{--scene:#ede3f1;--scene-ink:#6a497a;--scene-line:#d5c2de;--scene-paper:#fbf7fd}
+#playScreen[data-mode="11"]{--scene:#e3edda;--scene-ink:#4c6737;--scene-line:#c8d9b7;--scene-paper:#f9fcf4}
+#playScreen[data-mode="15"],#playScreen[data-mode="16"]{--scene:#dcecf0;--scene-ink:#345e74;--scene-line:#bdd6df;--scene-paper:#f4fbfd}
+#playScreen .mission{padding:7px 56px 7px 10px;min-height:0;border-left:4px solid var(--scene-ink);background:var(--scene);border-color:var(--scene-line);margin-bottom:6px;border-radius:12px}
+#playScreen .mission .eyebrow{display:none}
+#playScreen .mission h1{font-size:15px;color:var(--scene-ink);line-height:1.25}
+#playScreen .mission p{font-size:17px;line-height:1.35;margin:1px 0}
+#playScreen .mission-art{right:6px;top:8px}
+#playScreen .mission-goal-row{gap:3px}
+#playScreen .mission-goal{font-size:11px;color:var(--scene-ink)}
+#playScreen .rules-toggle{min-height:44px;padding:3px 6px}
+#playScreen .play-board{border-color:var(--scene-line)}
+#playScreen .hud .metric{background:var(--scene-paper);border-color:var(--scene-line)}
+#playScreen .hud .metric strong{color:var(--scene-ink)}
+#playScreen .board-group>h3{color:var(--scene-ink);font-weight:800}
+#playScreen .board .place-caption,#playScreen #controls[data-guide]::before{background:var(--scene);color:var(--scene-ink)}
+#playScreen .board .tile:not(.active):not(.conflict){border-color:var(--scene-line)}
+.move-consequence{position:absolute;right:8px;bottom:calc(100% + 5px);z-index:3;pointer-events:none;max-width:calc(100% - 16px);background:#234c40f0;color:white;font-weight:850;font-size:13px;padding:5px 10px;border-radius:8px;box-shadow:0 3px 10px #234c4030}
+@media(prefers-reduced-motion:reduce){.move-consequence{position:static;background:transparent;color:#235849;box-shadow:none;padding:0 4px;text-align:right;font-size:12px}}
+@media(max-height:650px){#playScreen .mission{padding:4px 51px 4px 7px;margin-bottom:4px}#playScreen .mission h1{font-size:14px}#playScreen .mission p{font-size:16px}#playScreen .mission-art .object-art{width:39px;height:39px}}
