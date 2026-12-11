@@ -1,4 +1,5 @@
 import {missions,missionObjective} from './mission-objective.mjs';
+import {introductoryTarget} from './intro-curation.mjs';
 // Actual customer acceptance and mathematical optimum are independent. Never disclose arrangement.
 export function deliveryContract(p,s,rank,practice=false){
  const base=missionObjective(p,s,true),direction=missions[p.mode-1][4];
@@ -16,6 +17,7 @@ export function deliveryContract(p,s,rank,practice=false){
   if(p.mode===13&&d.edges){const direct=Math.max(0,...d.edges.filter(([u,v])=>u===0&&v===d.n-1).map(x=>x[2]));if(direct<optimal)threshold=Math.max(threshold,direct+1);}
   if(p.mode===16&&d.edges){const widest=Array(d.n).fill(0);widest[0]=Infinity;for(let i=0;i<d.n;i++)for(const [u,v,w] of d.edges)if(u===i)widest[v]=Math.max(widest[v],Math.min(widest[u],w));if(widest[d.n-1]<optimal)threshold=Math.max(threshold,widest[d.n-1]+1);}
  }
+ if(!practice&&Number(rank)===1){const tuned=introductoryTarget(p);if(Number.isFinite(tuned))threshold=direction==="max"?Math.min(optimal,Math.max(threshold,tuned)):Math.max(optimal,Math.min(threshold,tuned));}
  const [action,condition,metric,unit]=missions[p.mode-1];
  return {action,goal:condition+" / "+metric+" "+threshold+unit+(direction==="max"?"以上":"以下"),threshold,optimal,direction,unit};
 }

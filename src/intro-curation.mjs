@@ -8,3 +8,7 @@ export function curateIntro(bank){
  }
  return bank;
 }
+
+// Targets selected after observing 60 legal-strategy samples per opening; not human difficulty ratings.
+const curatedTargets={1:[5,6,5],2:[3,3,3],3:[34,33,30],4:[45,25,29],5:[11,12,14],6:[54,34,55],7:[null,null,null],8:[30,57,45],9:[2,2,2],10:[23,20,24],11:[13,17,23],12:[4,4,4],13:[12,12,16],14:[47,35,40],15:[38,40,43],16:[14,12,12]};
+export function introductoryTarget(p){const i=introductoryStages[p.mode]?.findIndex(([l,s])=>l===p.requestedLevel&&s===p.seed)??-1;return i<0?null:curatedTargets[p.mode][i];}
