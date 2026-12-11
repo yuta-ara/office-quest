@@ -87,3 +87,16 @@ body[data-screen="play"] #devPanel:not([hidden]){max-height:30%;overflow:auto;fl
 .result-spark{position:absolute;left:-3px;top:-3px;width:7px;height:7px;background:var(--spark);border-radius:2px;transform:rotate(var(--angle)) translateX(var(--distance));animation:result-burst .68s ease-out both}
 @keyframes result-burst{0%{opacity:0;transform:rotate(var(--angle)) translateX(12px) scale(.25)}30%{opacity:1}100%{opacity:.85;transform:rotate(var(--angle)) translateX(var(--distance)) rotate(90deg) scale(.85)}}
 @media(prefers-reduced-motion:reduce){.result-spark{display:none}}
+
+/* Interactive evidence and tangible destination contents. */
+.testimony{width:100%;border:1px solid #e0dce9;text-align:left;color:#233d44;cursor:pointer;position:relative;padding-right:42px!important;min-height:44px}
+.testimony .clue-mark{position:absolute;right:6px;top:50%;transform:translateY(-50%);border-radius:8px;border:1px solid #c5bdcd;width:30px;height:30px;display:grid;place-items:center;background:white;font-size:15px;font-weight:900;color:#5d596c}
+.testimony[data-mark="1"]{background:#e2f4e9;border-color:#85b59d}.testimony[data-mark="1"] .clue-mark{background:#16856b;color:white;border-color:#16856b}
+.testimony[data-mark="2"]{background:#f9e9e2;border-color:#d8a28e}.testimony[data-mark="2"] .clue-mark{background:#a74c37;color:white;border-color:#a74c37}
+.testimony:active{transform:scale(.985)}.suspect-grid .tile.active{box-shadow:inset 0 0 0 2px #16856b,0 3px 0 #86c8b1}
+.occupant{display:flex;align-items:center;gap:2px;background:#e1f1e8;color:#225748;border:1px solid #9bc6b3;padding:1px 4px;font-size:11px}.occupant .object-art{width:21px;height:21px}.occupants{gap:3px;max-width:100%}.occupant-label{max-width:100%;overflow-wrap:anywhere}
+.destination.occupied{border-style:solid;background:#eaf5ed}.destination.occupied.available{background:#e0f6eb}
+.segmented-meter{height:13px;display:flex}.load-segment{height:100%;display:grid;place-items:center;color:white;font-size:9px;font-weight:900;border-right:1px solid #fff;overflow:hidden}
+.interactive-time{cursor:pointer;min-height:42px;border-radius:8px;padding:2px 0}.interactive-time .time-track{height:34px}.interactive-time:active{background:#dceee4}
+.play-board[data-mode="2"] .board-extra .game-graph{max-height:220px}.play-board[data-mode="9"] .board-extra .timeline{margin-top:5px}
+@media(max-width:360px){.occupant .object-art{width:17px;height:17px}.occupant{font-size:10px;padding:1px 2px}}

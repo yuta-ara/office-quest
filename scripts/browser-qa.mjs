@@ -16,19 +16,19 @@ async function run(name,launcher,viewport,levels){
  const page=await context.newPage();const faults=[];page.on('pageerror',err=>faults.push(String(err)));
  await page.goto(url);await page.locator('#quickPlay').waitFor();await page.waitForFunction(()=>!document.querySelector('#quickPlay').disabled);
  await page.screenshot({path:out+'/'+name+'-home.png'});
- const click=async (selector)=>page.locator(selector).first().click();
+ const click=async (selector)=>page.locator(selector).first().tap();
  const tile=async label=>click('#controls button.tile[aria-label^="'+label+'"]');
  for(let m=1;m<=16;m++)for(let l of levels){
   const start=Date.now();try{
-   await click('#homeBtn');await page.locator('#modeCards button').nth(m-1).click();await page.locator('#levelCards button').nth(l-1).click();await page.locator('#stageCards button').first().click();
+   await click('#homeBtn');await page.locator('#modeCards button').nth(m-1).tap();await page.locator('#levelCards button').nth(l-1).tap();await page.locator('#stageCards button').first().tap();
    const [gl,seed]=(await page.locator('#stage').inputValue()).split(':').map(Number),p=E.generate(m,gl,seed),s=E.solve(p,250000),a=s.answer;assert.equal(s.status,'optimal');
    assert.ok(await page.locator('#playScreen').isVisible());
    const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2);assert.equal(overflow,false,'document horizontal overflow');const layout=await page.evaluate(()=>{const sc=document.querySelector('#playScroll').getBoundingClientRect(),dock=document.querySelector('.action-dock').getBoundingClientRect();return {overlap:sc.bottom-dock.top,bottom:dock.bottom,viewport:innerHeight};});assert.ok(layout.overlap<=1,'dock overlaps board');assert.ok(layout.bottom<=layout.viewport+2,'dock below viewport');
    if(l===levels[0]){await page.screenshot({path:out+'/'+name+'-mode-'+m+'.png'});await page.locator('#playScroll').evaluate(el=>{el.style.flex='none';el.style.overflow='visible';el.style.height='auto';document.querySelector('.app').style.height='auto';document.querySelector('main').style.overflow='visible';});await page.screenshot({path:out+'/'+name+'-full-'+m+'.png',fullPage:true});await page.locator('#playScroll').evaluate(el=>{el.style.flex='';el.style.overflow='';el.style.height='';document.querySelector('.app').style.height='';document.querySelector('main').style.overflow='';});}
-   if([2,3,9,10,12].includes(m)){for(let i=0;i<a.length;i++){await click('#controls [data-item="'+i+'"]');let dest=page.locator('#controls [data-destination="'+a[i]+'"]');assert.equal(await dest.getAttribute('aria-disabled'),'false');await dest.click();}}
+   if([2,3,9,10,12].includes(m)){for(let i=0;i<a.length;i++){await click('#controls [data-item="'+i+'"]');let dest=page.locator('#controls [data-destination="'+a[i]+'"]');assert.equal(await dest.getAttribute('aria-disabled'),'false');await dest.tap();}}
    else if([8,16].includes(m)){for(let i=0;i<a.length;i++){await page.locator('#controls input.flow-slider').nth(i).evaluate((el,v)=>{el.value=String(v);el.dispatchEvent(new Event('input',{bubbles:true}));el.dispatchEvent(new Event('change',{bubbles:true}));},a[i]);}}
    else if(m===4){for(let i of a)await tile('備品 '+A(i)+' ');}
-   else if(m===7||m===11){for(let i of a)await tile('社員 '+A(i));}
+   else if(m===7||m===11){if(m===7){const clue=page.locator('.testimony').first();await clue.tap();assert.equal(await clue.getAttribute('data-mark'),'1');await clue.tap();assert.equal(await clue.getAttribute('data-mark'),'2');}for(let i of a)await tile('社員 '+A(i));}
    else if(m===14){for(let i of a)await tile('案件 '+A(i));}
    else if(m===15){for(let i of a)await page.locator('#controls .board-group').filter({has:page.locator('h3',{hasText:'接続する回線'})}).locator('button').nth(i).click();}
    else if(m===5){for(let i of a)await tile('製品 '+A(i));}
@@ -43,5 +43,5 @@ async function run(name,launcher,viewport,levels){
  await click('#homeBtn');await click('#quickPlay');assert.ok(await page.locator('#playScreen').isVisible());await click('#soundBtn');await page.waitForTimeout(500);await click('#soundBtn');await click('#homeBtn');assert.ok(Number(await page.locator('#clearCount').textContent())>0);await page.reload();await page.waitForFunction(()=>!document.querySelector('#quickPlay').disabled);assert.ok(Number(await page.locator('#clearCount').textContent())>0);
  errors.push(...faults.map(error=>({browser:name,error})));await browser.close();
 }
-try{await run('chromium',chromium,{width:390,height:844},[1,5,10]);await run('webkit',webkit,{width:375,height:812},[1]);}catch(e){errors.push({error:String(e)});}finally{server.close();await writeFile(out+'/report.json',JSON.stringify({passed:rows.length,rows,errors,scope:'Real headless browser layout and click flows, not human play or physical audio listening.'},null,2));}
-console.log(JSON.stringify({passed:rows.length,errors},null,2));if(errors.length||rows.length!==64)process.exitCode=1;
+try{await run('chromium',chromium,{width:390,height:844},[1,5,10]);await run('webkit',webkit,{width:375,height:812},[1]);await run('narrow',chromium,{width:320,height:568},[1]);}catch(e){errors.push({error:String(e)});}finally{server.close();await writeFile(out+'/report.json',JSON.stringify({passed:rows.length,rows,errors,scope:'Real headless browser layout and click flows, not human play or physical audio listening.'},null,2));}
+console.log(JSON.stringify({passed:rows.length,errors},null,2));if(errors.length||rows.length!==80)process.exitCode=1;
