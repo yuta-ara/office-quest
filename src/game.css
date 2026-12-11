@@ -250,3 +250,10 @@ body[data-screen="play"] .topbar{display:none}
 .quick-rule-panel{background:#f7fcf9;border:1px solid #bbd9c8;border-radius:12px;padding:11px;margin:0 0 8px;display:grid;gap:8px;color:#264a3d}.quick-rule-panel h2{font-size:17px}
 .quick-rule-row{display:flex;gap:8px;align-items:flex-start;padding:7px 0;border-bottom:1px solid #dbe8e0;font-size:14px;line-height:1.5}.quick-rule-label{background:#dcefe4;border-radius:6px;color:#22634e;font-size:12px;font-weight:850;padding:2px 6px;flex:none}.quick-rule-row strong{font-weight:750}.quick-rule-panel p{font-size:13px;line-height:1.55}.quick-rule-panel .practice-btn{min-height:44px}
 @media(max-width:350px){.rules-toggle{padding:3px 6px;min-height:44px}.mission-goal-row .mission-goal{font-size:11px}}
+
+.attempt-meter{display:flex;justify-content:space-between;align-items:center;gap:5px;min-height:24px;padding:3px 7px;background:#fff4d8;border:1px solid #e3cb8d;border-radius:8px;color:#765721;font-size:12px;font-weight:800}
+#attemptStars{color:#a47215;letter-spacing:1px;white-space:nowrap}
+#restoreBest{font-size:12px;font-weight:850;color:#82601b;background:#fff5de;border-color:#e3cb8d}
+.stage-card.partial-clear{border-color:#d7b76f;background:#fff6df}.stage-card.partial-clear small{color:#966b1c}
+#feedback.near{white-space:pre-line;line-height:1.4}
+@media(max-width:350px){.attempt-meter{font-size:11px;padding:2px 5px}#restoreBest{font-size:10px;padding:3px}}

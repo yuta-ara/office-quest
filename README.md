@@ -1,4 +1,4 @@
-# Office Quest — α0.7.0 操作・演出改善版
+# Office Quest — α0.8.0 チュートリアル・操作改善版
 日本企業の非合理性を、数学的合理性で攻略する。GitHub Pagesで動作する静的ES Modulesアプリです。。
 
 ## 公開

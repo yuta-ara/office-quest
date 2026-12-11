@@ -1,0 +1,4 @@
+# Mission flow quality pass after α0.8.0
+Base main d20e184 (published at user's instruction; Pages deploy success 48726519085). Improvements focus on recovery and satisfying intermediate progress rather than adding unrelated modes.
+- Implemented separate feasible-attempt medals for all 16 modes. Optimal clears and promotion remain strict; practice never earns medals. Track the best submitted feasible answer, provide directional gap and specific advice, restore an earlier best without awarding a personal record. Improved detailed rejection messages for approval, faction, route, meeting, assignment and cargo.
+- Fixed next-stage training entry and README heading. Added unit tests for scoring/restore and browser checks for feasible medal display. Pending exact CI and individual visual/operation review; no commercial gate certification.
