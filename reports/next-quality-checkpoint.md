@@ -13,3 +13,5 @@ Screenshot audit of 118348f (artifact 16482884714): all 80 browser cases passed,
 Prior exact gameplay e5e128be engine and 80-case browser QA succeeded. Added optional separate practice seeds for every mode with live guided actions, no campaign or record credit, direct transition to real stages, and mode 16 residual-path guidance. Full regression and practice tests pending.
 
 Second guided-practice pass: live feasibility status (never reveals suspect or optimum), distinct per-mode action sounds and harmonious transposition, promotion jingle, result illustration, lazy developer-only bank fetch, practice highlight persistence for shipments and flows. Exact CI required.
+
+Third pass: recover guided practice from incorrect placements by clearing wrong occupants first; prevent residual-path guidance on an unbalanced manually edited network. Added unit tests for all 16 separate seeds, recovery and nonleaking deduction status; real Chromium guided-practice playthroughs for all 16 modes with actual clicks and isolation of career totals. Exact CI required.
