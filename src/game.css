@@ -265,3 +265,8 @@ body[data-screen="play"] .topbar{display:none}
 .utility-row:has(#restoreBest:not([hidden])){grid-template-columns:repeat(4,minmax(0,1fr))}
 .utility-row:has(#restoreBest:not([hidden])) button{min-width:0;font-size:11px;white-space:normal;line-height:1.2;padding:3px}
 @media(max-height:650px){.action-dock #feedback.near{max-height:60px;padding:5px}.attempt-meter{min-height:23px}}
+
+.move-preview{display:block;text-align:center;font-size:11px;line-height:1.35;color:#39705b;font-weight:800;overflow-wrap:anywhere}.move-preview.caution{color:#a44c31;background:#fce8de;border-radius:5px;padding:2px 4px}
+.contract-row.prospective-overlap{border-style:dashed;border-color:#d4a78f}.contract-meta .contract-conflict{grid-column:1/-1;color:#9a4c31;font-size:11px;font-weight:800}
+.flow-path-capacity{font-size:13px;font-weight:850;color:#22604e;text-align:center;background:#dff1e8;border-radius:6px;padding:4px}
+@media(max-width:350px){.move-preview{font-size:11px}.contract-meta .contract-conflict{font-size:10px}}
