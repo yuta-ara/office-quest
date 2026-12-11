@@ -10,6 +10,9 @@ export function moveConsequence(p,old,next){
  }
  if(m===3&&ix>=0)return (Math.floor(ix/2)+1)+"日目 "+(next[ix]<0?"勤務解除":A(next[ix])+"が出勤");
  if(m===4&&(added||removed)){let score=a=>sum(a.map(i=>d.values[i]))+sum(d.bonuses.filter(([u,v])=>a.includes(u)&&a.includes(v)).map(x=>x[2]));let delta=score(next)-score(old);return (added?"購入":"返却")+" "+(delta>=0?"+":"")+delta+"点";}
+ if(m===5&&old.length===next.length)return "加工順を変更";
+ if(m===6&&old.length===next.length)return "訪問順を変更";
+ if(m===13&&removed)return "経路を考え直す";
  if(m===5&&added)return "製品"+A(v)+"の工程 "+next.filter(x=>x===v).length+"/"+d.k;
  if(m===6&&added)return "訪問先"+A(v)+"へ ＋"+d.cost[old.at(-1)??0][v];
  if(m===7&&next.length)return "社員"+A(next[0])+"を指名";

@@ -367,3 +367,19 @@ body[data-screen="play"] .topbar{display:none}
 .tutorial-footer:has(.hands-on:not([hidden])) #tutorialNext{background:transparent;color:#24654f;border:1px solid #b2d1c0;box-shadow:none}
 .tutorial-footer .hands-on:not([hidden]){width:100%;min-height:48px;font-size:17px}
 @media(max-height:650px){#playScreen .mission-goal{font-size:12px}#playScreen .mission p{font-size:16px}}
+
+/* Delivery is a real milestone, perfection is an optional mastery challenge. */
+.perfect-goal{display:block;font-size:12px;font-weight:850;color:#9a6820;line-height:1.2;margin-top:2px}
+.stage-card.delivered{background:#e2f4ea;border-color:#77bca0;color:#17644d}
+.career-count small{font-size:12px;color:#496a5c;white-space:nowrap}
+.sequence-edit{display:flex;flex-wrap:wrap;gap:4px;align-items:center;padding:7px;background:var(--scene-paper);border-radius:10px}
+.sequence-token{min-width:26px;display:grid;place-items:center;height:32px;border:1px solid var(--scene-line);border-radius:7px;background:#fff;font-weight:900;color:var(--scene-ink)}
+.sequence-swap{display:grid;place-items:center;min-height:44px;min-width:44px;gap:0;border:1px solid #a5c9b7;background:#eef8f2;color:#176b52;border-radius:9px;font-size:20px;font-weight:900;padding:1px 3px}
+.sequence-swap:disabled{opacity:.45}
+.swap-delta{font-size:12px;font-weight:900;white-space:nowrap;color:#4f6a60}
+.swap-delta.gain{color:#176b52}.swap-delta.loss{color:#ab473c}
+button.route-stop{min-height:44px;min-width:44px;border:2px solid #7db7a4;cursor:pointer}
+button.shipment-token{border:2px solid #b9d0c5;min-height:52px;color:var(--scene-ink);cursor:pointer;flex-wrap:wrap}
+button.shipment-token.selected{border-color:#087f68;background:#d4f0e3}
+#playScreen .mission{min-height:90px}
+@media(max-height:650px){#playScreen .mission{min-height:82px}.sequence-edit{padding:4px}}
