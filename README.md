@@ -82,3 +82,6 @@ Node.js 20以上推奨。外部依存なし。
 
 ## α0.7.0
 全16モードの操作・画面・音響を改善。社員を勤務枠に置くシフト、仕入先から配送先へ直接搬入、最大流の残余経路操作、証言の真偽メモ、荷物別の積載容量、連続挑戦、操作欄と盤面の分離、オリジナルSVG・BGM・効果音を追加。数学エンジンと問題バンクは維持。改修コミットのブラウザQA80/80、模擬操作160/160、最大流100/100、エンジンCI合格。内部評価84〜89点、商用完成基準90点は未達のため、ユーザー承認によるα版公開であり商用完成版ではない。監査詳細: reports/commercial-product-audit-20261211.md。
+
+## α0.8.0 — 2026-12-11
+User-authorized public alpha, not a commercial-quality certification. All 16 modes now include 48 interactive rule lessons, illustrated explanations, guided practice, persistent training, in-game help, physical object interactions and differentiated sound. Exact pre-release gameplay commit 26f87a6 passed 80 real-browser cases, all 16 practice paths and 48 lesson checks (run 48716374565). Human playtesting and physical audio evaluation remain outstanding.
