@@ -32,3 +32,5 @@ Tenth pass: recovered a browser-harness failure from canceled 9629e54/a0296c6 ar
 
 ## Tutorial redesign (user feedback: rules not understood)
 Replaced first-action-only practice with 16 hand-authored, three-step interactive lessons (48 situations, per-choice correction), followed by the real guided board. First visit through quick play, next stage or explicit stage selection routes to the lesson automatically. Completion stored per mode, separate from career scores. Lessons replayable. Tests cover each step and wrong-choice recovery, all 16 Chromium practice routes plus the existing 80 campaign cases. Prior exact 8c92bc0 QA succeeded. New exact QA pending.
+
+Tutorial pass 2: all 48 scenarios have concrete visual tokens; practice explains the reason for each next move on demand. Reopening tutorial mid-game preserves the actual board, history and elapsed play time; replay does not reset the stage. Separate clean browser context verifies first quick-play gate, lesson completion, persistent training, direct campaign entry, and in-game review return. No scoring changes.
