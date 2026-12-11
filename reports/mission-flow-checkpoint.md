@@ -4,3 +4,5 @@ Base main d20e184 (published at user's instruction; Pages deploy success 4872651
 - Fixed next-stage training entry and README heading. Added unit tests for scoring/restore and browser checks for feasible medal display. Pending exact CI and individual visual/operation review; no commercial gate certification.
 
 Second pass: direct, legal two-employee swaps with real delta preview, without evicting workers; explicit blocked placement explanations for faction/cargo/shift; per-product manufacturing progress and predicted finish; visible physical stamps and cancellation indicators; route cumulative cost. Added 100-seed staffing swap validation, and browser assertions for factory/stamps. Exact CI pending.
+
+Third pass: replaced one transposed soundtrack with six original task-specific harmonic/rhythmic themes across all 16 modes; disconnect ended WebAudio nodes and cleanly reset music on mode changes. New feasible best has a short medal motif and non-blocking visual feedback. Compact four-button row for restore on narrow phones. Browser verifies actual restore after changed answer and unchanged career total; score unit test checks six distinct compositions.
