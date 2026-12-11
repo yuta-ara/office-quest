@@ -67,4 +67,26 @@ function placementScene(parent,config){
  destinations.forEach((dest,j)=>{let b=make("button","destination",null,dock);b.type="button";b.dataset.destination=String(j);b.setAttribute("aria-label",dest.label);sceneArt(b,dest.kind||"room",j);make("strong","destination-label",dest.label,b);if(dest.sub)make("span","object-sub",dest.sub,b);if(Number.isFinite(dest.fill)){let track=make("div","load-meter segmented-meter",null,b);answer.forEach((v,i)=>{if(v===j){let seg=make("span","load-segment",items[i].short||"",track);seg.style.width=(items[i].size/dest.capacity*100)+"%";seg.style.background=["#14866b","#567eae","#b67835","#9172ae","#bb5e57"][i%5];}});}make("span","target-detail","",b);let chips=make("div","occupants",null,b);answer.forEach((v,i)=>{if(v===j){let chip=make("span","occupant",null,chips);sceneArt(chip,items[i].kind||"person",i);make("span","occupant-label",items[i].short||items[i].label,chip);}});b.onclick=()=>place(j);b.ondragover=e=>{if(drag!==null&&allowed(drag,j))e.preventDefault();};b.ondrop=e=>{e.preventDefault();if(drag!==null){selected=drag;place(j);drag=null;}};targets.push(b);});
  refresh();
 }
-export {sceneArt,placementScene};
+
+// An employee is reusable: the player assigns actual people to day slots.
+function shiftScene(parent,{employees,days,answer,allowed,cost,onPlace}){
+ const make=(tag,cls,text,par)=>{const x=document.createElement(tag);x.className=cls;if(text!=null)x.textContent=text;par.append(x);return x;};
+ const root=make("div","shift-scene",null,parent),shelf=make("div","shift-people",null,root);
+ const caption=make("div","place-caption","社員を選んで勤務枠へ",root),calendar=make("div","shift-calendar",null,root);
+ caption.setAttribute("role","status");
+ let selected=-1,pointer=null,drag=-1,suppress=false;const people=[],slots=[];
+ const A=i=>String.fromCharCode(65+i);
+ function refresh(){caption.textContent=selected<0?"社員を選んで勤務枠へ":"社員 "+A(selected)+" → 空き勤務枠";people.forEach((b,j)=>{b.className="object-token"+(selected===j?" picked":"");b.setAttribute("aria-pressed",String(selected===j));});slots.forEach((b,i)=>{b.className="shift-slot"+(answer[i]>=0?" filled":"")+(selected>=0?(allowed(i,selected)?" available":" blocked"):"");b.setAttribute("aria-disabled",String(selected<0||!allowed(i,selected)));const note=b.querySelector(".shift-cost");if(note)note.textContent=selected<0?(answer[i]>=0?cost(i,answer[i])+"費用":"空き"):allowed(i,selected)?cost(i,selected)+"費用":"不可";});}
+ function place(i){if(selected>=0&&allowed(i,selected))onPlace(i,answer[i]===selected?-1:selected);}
+ employees.forEach((_,j)=>{let b=make("button","object-token",null,shelf);b.type="button";b.dataset.employee=String(j);b.setAttribute("aria-label","社員 "+A(j));sceneArt(b,"person",j);make("strong","object-label","社員 "+A(j),b);make("span","object-sub",answer.filter(v=>v===j).length+"枠",b);people.push(b);
+ b.onclick=()=>{if(!suppress){selected=selected===j?-1:j;refresh();}suppress=false;};
+ b.onpointerdown=e=>{suppress=false;if(e.pointerType==="mouse"||e.isPrimary===false)return;pointer={id:e.pointerId,j,x:e.clientX,y:e.clientY,moved:false,ghost:null};try{b.setPointerCapture(e.pointerId);}catch{}};
+ b.onpointermove=e=>{if(!pointer||pointer.id!==e.pointerId)return;if(!pointer.moved&&Math.hypot(e.clientX-pointer.x,e.clientY-pointer.y)<9)return;if(!pointer.moved){pointer.moved=true;selected=j;refresh();pointer.ghost=b.cloneNode(true);pointer.ghost.className="object-token drag-ghost";pointer.ghost.setAttribute("aria-hidden","true");root.append(pointer.ghost);}pointer.ghost.style.left=e.clientX+"px";pointer.ghost.style.top=e.clientY+"px";const target=document.elementFromPoint(e.clientX,e.clientY)?.closest("[data-slot]");slots.forEach((t,i)=>t.classList.toggle("hover-target",t===target&&allowed(i,j)));};
+ function finish(e,cancel=false){if(!pointer||pointer.id!==e.pointerId)return;const q=pointer;pointer=null;if(q.moved){suppress=true;q.ghost?.remove();slots.forEach(t=>t.classList.remove("hover-target"));if(!cancel){const target=document.elementFromPoint(e.clientX,e.clientY)?.closest("[data-slot]");if(target&&slots.includes(target)){selected=j;place(Number(target.dataset.slot));}}selected=-1;refresh();}try{b.releasePointerCapture(e.pointerId);}catch{}}
+ b.onpointerup=e=>finish(e);b.onpointercancel=e=>finish(e,true);b.onlostpointercapture=e=>finish(e,true);b.draggable=true;b.ondragstart=e=>{drag=j;selected=j;refresh();e.dataTransfer?.setData("text/plain",String(j));};b.ondragend=()=>{drag=-1;selected=-1;refresh();};
+ });
+ for(let day=0;day<days;day++){let row=make("div","shift-day",null,calendar);make("strong","shift-day-label",(day+1)+"日",row);for(let slot=0;slot<2;slot++){let i=day*2+slot,j=answer[i],b=make("button","shift-slot",null,row);b.type="button";b.dataset.slot=String(i);b.setAttribute("aria-label",(day+1)+"日 "+(slot+1)+"枠"+(j>=0?" 社員 "+A(j):" 空き"));if(j>=0)sceneArt(b,"person",j);else make("span","shift-empty","＋",b);make("strong","shift-worker",j>=0?"社員 "+A(j):"勤務枠 "+(slot+1),b);make("span","shift-cost","",b);b.onclick=()=>{if(selected<0&&j>=0){selected=j;refresh();}else place(i);};b.ondragover=e=>{if(drag>=0&&allowed(i,drag))e.preventDefault();};b.ondrop=e=>{e.preventDefault();if(drag>=0){selected=drag;place(i);drag=-1;}};slots.push(b);}}
+ refresh();
+}
+export {sceneArt,placementScene,shiftScene};
+
