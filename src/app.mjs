@@ -15,7 +15,7 @@ import {practiceTip} from './practice-tips.mjs';
 (function application(){
 const $=id=>document.getElementById(id), E=engine, modes=E.names;
 let bank, originalBank, distinctBank, careerBank, p,s,a=[],history=[],hintLevel=0,screen='home',sound=true,solved={},stagePage=0,quickMode=false,movesMade=0,startedAt=0,boardView={},assisted=false,recorded=false,misses=0,practice=false,trained={},tutorialMode=0,tutorialIndex=0,tutorialReturn=null,practiceReturn=null,tutorialCancel=null,tutorialReview=false;
-try{trained=JSON.parse(localStorage.getItem('oq-tutorial-v1')||'{}')||{};}catch{}
+try{trained=JSON.parse(localStorage.getItem('oq-tutorial-v1')||'{}')||{};if(typeof trained!=='object'||Array.isArray(trained))trained={};}catch{}
 try{solved=JSON.parse(localStorage.getItem('oq-clears-v1')||'{}')||{};if(typeof solved!=='object'||Array.isArray(solved))solved={};sound=localStorage.getItem('oq-sound')!=='0';}catch{}
 const soundscape=createSound();
 const instructions=['ハンコを集めろ！','仲の悪い社員を分けろ','勤務枠に社員を配置','予算内で成果を最大化','製品を順番に加工','最短ルートで全件訪問','犯人を見抜け！','安く必要量を調達','会議を部屋に配置','適性の高い仕事へ配置','全技能を確保せよ','荷物を車両に積め','最長の工程を探せ','受注利益を最大化','最安の回線で接続','最大流量を送り出せ'];
