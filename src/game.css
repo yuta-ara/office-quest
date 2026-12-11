@@ -124,3 +124,16 @@ body[data-screen="play"] #devPanel:not([hidden]){max-height:30%;overflow:auto;fl
 .staff-grid .tile.active .object-art{transform:translateY(-3px)}.staff-grid .tile.active{border-bottom:3px solid #087f68}
 .result-record{color:#086c57;font-weight:850;font-size:14px;background:#e6f6ec;border-radius:9px;padding:6px}
 @media(prefers-reduced-motion:reduce){.guide-target,.node-ring{animation:none}}
+
+/* A compact two-sided physical placement board, with the entire relationship visible. */
+.placement-scene{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:7px}
+.placement-scene .place-caption{grid-column:1/-1;grid-row:1;order:0}
+.placement-scene .object-shelf,.placement-scene .destination-grid{grid-row:2;grid-template-columns:repeat(2,minmax(0,1fr));padding:5px;gap:4px;border-radius:11px;order:0}
+.placement-scene .object-token,.placement-scene .destination{min-height:70px;gap:1px;padding:4px 2px}.placement-scene .object-art{width:32px;height:32px}.placement-scene .object-label,.placement-scene .destination-label{font-size:12px}.placement-scene .object-sub,.placement-scene .assigned-tag,.placement-scene .target-detail{font-size:11px}
+.placement-scene .occupant .object-art{width:16px;height:16px}.placement-scene .occupant{padding:1px 2px;font-size:10px}
+.placement-scene .occupants{gap:2px}.placement-scene .destination.available{animation:none;outline:1px solid #59af92}
+.placement-scene .destination.blocked{opacity:.68}.placement-scene .target-detail{min-height:12px}.placement-scene .target-detail:empty{display:none}
+#feedback.near{background:#fff3d8;color:#8c621b;border:1px solid #e4c57b}
+.skill-row .skill:has(.object-art){display:flex;align-items:center;gap:3px}.skill-row .skill .object-art{width:26px;height:26px}
+.contract-grid .tile-sub{font-variant-numeric:tabular-nums}.contract-grid .tile.conflict{box-shadow:inset 0 0 0 2px #a5412d}
+@media(max-width:350px){.placement-scene{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px}.placement-scene .object-shelf,.placement-scene .destination-grid{grid-template-columns:1fr}.placement-scene .object-token,.placement-scene .destination{min-height:55px}.placement-scene .object-art{width:28px;height:28px}}
