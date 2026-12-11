@@ -170,3 +170,8 @@ body[data-screen="play"] #devPanel:not([hidden]){max-height:30%;overflow:auto;fl
  #playScreen .action-dock{padding-top:3px;gap:3px}
  #playScreen .action-dock .primary{min-height:44px}
 }
+
+.mode-start{display:grid;grid-template-columns:1fr auto;gap:7px;align-items:center;margin-top:12px}.mode-start .mode-play{margin:0}.practice-btn{min-height:50px;padding:8px 12px;border:1px solid #a1bbaa;background:#f4faf7;color:#286950;border-radius:11px;font-weight:850}
+.practice-cue{background:#fff2ce;border:1px solid #d6a34b;border-radius:9px;padding:6px 8px;color:#755018;font-weight:850;font-size:14px;text-align:center}
+.practice-target{outline:3px solid #dba233!important;outline-offset:-2px;box-shadow:0 0 0 2px #fff1c3!important}.practice-target[aria-disabled="true"]{opacity:.8}
+@media(max-width:350px){.practice-btn{padding:6px 8px;font-size:13px}.practice-cue{font-size:13px}}

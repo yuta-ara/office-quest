@@ -8,3 +8,6 @@ Third pass: prevent disappearing guide on pointerdown from moving tap targets, s
 Fourth pass: home department progress directory, one-tap next uncleared stage per mode, no-miss qualification for best records, dedicated browser checks for near-optimal inline feedback and assisted clear. No gameplay engine changes.
 
 Screenshot audit of 118348f (artifact 16482884714): all 80 browser cases passed, 0 errors. Viewed all 16 Chromium initial screens and 320px layouts; found overlapping straight shortcut edges in directed chain layouts and excessive header height on short displays. Fifth pass curves shortcut DAG edges, separates alternating node positions, improves contrast and label width, compresses short-screen branding while retaining 44px controls, adds edge-render regression assertions. Final exact-commit test pending.
+
+## Guided practice pass
+Prior exact gameplay e5e128be engine and 80-case browser QA succeeded. Added optional separate practice seeds for every mode with live guided actions, no campaign or record credit, direct transition to real stages, and mode 16 residual-path guidance. Full regression and practice tests pending.
