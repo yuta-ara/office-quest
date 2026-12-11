@@ -383,3 +383,14 @@ button.shipment-token{border:2px solid #b9d0c5;min-height:52px;color:var(--scene
 button.shipment-token.selected{border-color:#087f68;background:#d4f0e3}
 #playScreen .mission{min-height:90px}
 @media(max-height:650px){#playScreen .mission{min-height:82px}.sequence-edit{padding:4px}}
+
+/* Show the action family, never a singled-out 'right answer' in campaign. */
+#playScreen .guide-group{outline:2px dashed #be8e39!important;outline-offset:2px;animation:none}
+#playScreen .guide-group .object-art{filter:none}
+#playScreen svg.guide-group{outline:2px dashed #be8e39!important}
+.shift-availability{display:flex;gap:2px;justify-content:center;max-width:100%;flex-wrap:wrap}
+.shift-availability i{font-style:normal;font-size:10px;line-height:14px;min-width:14px;height:14px;border-radius:3px;background:#dcefe5;color:#1b624c;font-weight:850}
+.shift-availability i.closed{background:#fae4dc;color:#9d4b3a}
+.approval-trace{gap:3px}.approval-trace .route-stop{min-width:42px;min-height:44px}
+.cycle-cue{background:#fff0e7!important;color:#94492e!important;border-left:3px solid #b75a39}
+#playScreen[data-mode="7"] .testimony .clue-person .object-art{width:21px;height:21px}

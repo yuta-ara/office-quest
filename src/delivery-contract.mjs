@@ -26,6 +26,7 @@ export function deliveryStatus(contract,j){
  const gap=Math.max(0,contract.direction==="max"?contract.threshold-j.value:j.value-contract.threshold);
  return {accepted:gap===0,perfect:!!j.optimal,gap};
 }
+export const completionActions=["稟議を提出","配属を確定","勤務表を提出","購入を確定","製造計画を提出","訪問を完了","犯人を指名","配送を確定","会議室を予約","配属を確定","チームを確定","出荷する","工程を報告","受注を確定","接続を確定","流量を確定"];
 export function completedStages(solved,accepted){
  const result=Object.create(null);
  for(const src of [accepted,solved])for(const [id,done] of Object.entries(src||{}))if(done===true)result[id]=true;

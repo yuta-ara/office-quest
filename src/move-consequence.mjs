@@ -1,6 +1,7 @@
 const sum=a=>a.reduce((x,y)=>x+y,0), A=i=>String.fromCharCode(65+i);
 export function moveConsequence(p,old,next){
  const m=p.mode,d=p.d,ix=next.findIndex((v,i)=>v!==old[i]),added=next.length>old.length,removed=next.length<old.length,v=added?next.at(-1):removed?old.find(x=>!next.includes(x)):next[ix];
+ if(m===1&&removed)return "途中まで戻った";
  if(m===1&&added)return v===-1?"待機 ＋1日":(v===0?"自席":v===d.n-1?"社長":A(v)+"の席")+"へ移動";
  if([2,9,10,12].includes(m)&&ix>=0){
   const name=m===9?"会議":m===12?"荷物":"社員";
@@ -16,7 +17,7 @@ export function moveConsequence(p,old,next){
  if(m===5&&added)return "製品"+A(v)+"の工程 "+next.filter(x=>x===v).length+"/"+d.k;
  if(m===6&&added)return "訪問先"+A(v)+"へ ＋"+d.cost[old.at(-1)??0][v];
  if(m===7&&next.length)return "社員"+A(next[0])+"を指名";
- if(m===8&&ix>=0){let delta=sum(next)-sum(old);return delta===0?"配送を組み替え":(delta>0?"+":"")+delta+"個 "+(delta>0?"搬入":"返却");}
+ if(m===8&&ix>=0){let delta=sum(next)-sum(old),cost=a=>sum(a.map((x,i)=>x*d.cost[Math.floor(i/d.k)][i%d.k])),change=cost(next)-cost(old);return delta===0?"配送交換 "+(change>0?"+":"")+change:(delta>0?"+":"")+delta+"個 "+(delta>0?"搬入":"返却");}
  if(m===11&&(added||removed)){let mask=a=>a.reduce((x,i)=>x|d.skills[i],0),count=a=>Array.from({length:d.k},(_,i)=>i).filter(i=>mask(a)>>i&1).length,delta=count(next)-count(old);return (added?"加入":"解除")+" · 技能"+(delta>=0?"+":"")+delta;}
  if(m===13&&added)return "工程"+A(v)+"へ ＋"+(d.edges.find(([u,w])=>u===old.at(-1)&&w===v)?.[2]||0)+"h";
  if(m===14&&(added||removed))return (added?"受注 ＋":"取消 −")+d.jobs[v][2];
