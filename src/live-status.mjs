@@ -1,4 +1,5 @@
 import {engine as E} from './engine.mjs';
+import {explainSubmission} from './feedback.mjs';
 export function liveStatus(p,a){
  const d=p.d,m=p.mode,assigned=a.filter(v=>v>=0).length;
  if(m===7)return {kind:"neutral",text:a.length?"指名済み":"容疑者を選ぶ"};
@@ -11,5 +12,5 @@ export function liveStatus(p,a){
  if(m===8){const need=d.demand.reduce((x,y)=>x+y,0),sent=a.reduce((x,y)=>x+y,0);if(sent<need)return {kind:"pending",text:"あと "+(need-sent)+"個"};}
  if(m===1){let pos=0;for(const v of a)if(v>=0)pos=v;if(pos!==d.n-1)return {kind:"pending",text:"社長の席を目指す"};}
  if(!a.length||m===16&&a.every(v=>v===0)||m===8&&a.every(v=>v===0))return {kind:"neutral",text:"まず操作しよう"};
- return E.evaluate(p,a)===null?{kind:"pending",text:"条件を確認"}:{kind:"ready",text:"条件OK · 判定可能"};
+ return E.evaluate(p,a)===null?{kind:"pending",text:explainSubmission(p,a)}:{kind:"ready",text:"条件OK · 判定可能"};
 }
