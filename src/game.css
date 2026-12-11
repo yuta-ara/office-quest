@@ -71,3 +71,19 @@ body[data-screen="play"] main{padding:9px 10px max(10px,env(safe-area-inset-bott
 .flow-path-area{display:grid;gap:5px}.flow-route{font-weight:900;color:#087f68;text-align:center;font-size:16px}.flow-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.flow-actions .tile{min-height:46px;padding:5px}.flow-actions .tile strong{font-size:13px}.flow-precision .stepper{padding:5px;gap:2px}.flow-precision .object-art{display:none}.balance-row{display:flex;flex-wrap:wrap;gap:5px}.imbalance{background:#ffe7da;color:#963f28}
 .result-reward{font-size:14px;font-weight:800;color:#9a6820;background:#fff4da;border-radius:10px;padding:8px}.result-card{gap:9px}.result-card>button:not(.primary){min-height:44px}
 @media(max-width:360px){.compact-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.suspect-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.metric strong{font-size:18px}.mission p{font-size:16px}.flow-actions{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Dedicated phone play viewport; the dock no longer sits on top of controls. */
+body[data-screen="play"] .app{height:100vh;height:100dvh;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+body[data-screen="play"] .topbar{flex:none}
+body[data-screen="play"] main{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;padding:0 10px;overflow:hidden}
+#playScreen:not([hidden]){display:flex;flex:1;min-height:0;flex-direction:column}
+#playScreen .play-nav{flex:none}
+.play-scroll{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;padding:2px 2px 10px;scrollbar-width:thin;scrollbar-color:#a9c9b9 transparent}
+#playScreen .action-dock{position:relative;bottom:auto;flex:none;z-index:1;margin-top:0;padding-bottom:max(7px,env(safe-area-inset-bottom));box-shadow:0 -3px 8px #d3e4db55}
+body[data-screen="play"] #devPanel:not([hidden]){max-height:30%;overflow:auto;flex:none}
+#playScreen .rule-panel{margin-top:8px}
+.metric-changed{color:#087f68}
+#resultSparkles{position:absolute;left:50%;top:64px;width:0;height:0;pointer-events:none;z-index:2}
+.result-spark{position:absolute;left:-3px;top:-3px;width:7px;height:7px;background:var(--spark);border-radius:2px;transform:rotate(var(--angle)) translateX(var(--distance));animation:result-burst .68s ease-out both}
+@keyframes result-burst{0%{opacity:0;transform:rotate(var(--angle)) translateX(12px) scale(.25)}30%{opacity:1}100%{opacity:.85;transform:rotate(var(--angle)) translateX(var(--distance)) rotate(90deg) scale(.85)}}
+@media(prefers-reduced-motion:reduce){.result-spark{display:none}}
