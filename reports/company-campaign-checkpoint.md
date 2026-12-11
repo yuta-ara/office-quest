@@ -1,2 +1,3 @@
 # Company campaign
 Base 97258a4768d1f195b8821df20504aad07c560c88. New primary twelve-month company scenario with two monthly jobs, investment, persistent resources, actual mathematical puzzle outcomes and year-end success. All free-play puzzles retained. Human enjoyment and physical device/audio are not established.
+Initial 180 company simulations using actual generated puzzle grades identified a cash deadlock at 28 and overly lenient cash target. Added emergency affordable audit, investment working-capital reserve, year-end goals 850/80/45, quality-linked revenue, and browser campaign navigation/reload/settlement/cancel checks at all three sizes.
