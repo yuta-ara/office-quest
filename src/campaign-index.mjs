@@ -10,8 +10,9 @@ export function createCampaignIndex(generate){
  function find(bank,mode,rank,solved,start=0){const entries=bank?.modes?.[mode]?.[rank]||[];for(let i=start;i<entries.length;i++){const x=at(bank,mode,rank,i);if(x&&!solved[x.id])return x;}return null;}
  function next(bank,mode,rank,solved,after=-1){
   let order=Array.from({length:10},(_,i)=>(rank-1+i)%10+1);
-  for(const l of order){const hit=find(bank,mode,l,solved,l===rank?after+1:0);if(hit)return hit;}
-  if(after>=0){const hit=find(bank,mode,rank,solved);if(hit)return hit;}return null;
+  const forward=find(bank,mode,rank,solved,after+1);if(forward)return forward;
+  if(after>=0){const earlier=find(bank,mode,rank,solved);if(earlier)return earlier;}
+  for(const l of order.slice(1)){const hit=find(bank,mode,l,solved);if(hit)return hit;}return null;
  }
  function quick(bank,solved){
   const cleared=Array(17).fill(0);
