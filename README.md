@@ -1,4 +1,4 @@
-# Office Quest — α0.8.0 チュートリアル・操作改善版
+# Office Quest — α0.9.0 ミッション攻略版
 日本企業の非合理性を、数学的合理性で攻略する。GitHub Pagesで動作する静的ES Modulesアプリです。。
 
 ## 公開
@@ -85,3 +85,7 @@ Node.js 20以上推奨。外部依存なし。
 
 ## α0.8.0 — 2026-12-11
 User-authorized public alpha, not a commercial-quality certification. All 16 modes now include 48 interactive rule lessons, illustrated explanations, guided practice, persistent training, in-game help, physical object interactions and differentiated sound. Exact pre-release gameplay commit 26f87a6 passed 80 real-browser cases, all 16 practice paths and 48 lesson checks (run 48716374565). Human playtesting and physical audio evaluation remain outstanding.
+
+
+## α0.9.0 — ミッション攻略版
+初回から本番を遊べるようにし、必須チュートリアルを廃止（練習は任意）。数学的制約は維持し、案件の達成と厳密最適解を分離。全16モードで納品目標を明示し、達成すれば進行可能、最適化は任意。既存の最適クリア記録は維持し、案件達成の二重計上を防止。入門48問を実際の選択肢・制約・目的値差から厳選し、既存15,480問を維持。訪問・加工順の入替、配送交換、工程の巻き戻し、回線ループと勤務可能日の視覚化で計画修正を強化。人間による面白さ・初見理解・実機音響は未検証。α版の実質的ゲームプレイ改修であり、商業品質90点の認定ではない。詳細は reports/gameplay-redesign-checkpoint.md。

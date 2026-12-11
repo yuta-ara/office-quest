@@ -73,7 +73,7 @@ function placementScene(parent,config){
 }
 
 // An employee is reusable: the player assigns actual people to day slots.
-function shiftScene(parent,{employees,days,answer,allowed,cost,reason,onPlace}){
+function shiftScene(parent,{employees,days,answer,availability,allowed,cost,reason,onPlace}){
  const make=(tag,cls,text,par)=>{const x=document.createElement(tag);x.className=cls;if(text!=null)x.textContent=text;par.append(x);return x;};
  const root=make("div","shift-scene",null,parent),shelf=make("div","shift-people",null,root);
  const caption=make("div","place-caption","社員を選んで勤務枠へ",root),calendar=make("div","shift-calendar",null,root);
@@ -82,7 +82,7 @@ function shiftScene(parent,{employees,days,answer,allowed,cost,reason,onPlace}){
  const A=i=>String.fromCharCode(65+i);
  function refresh(){caption.textContent=selected<0?"社員を選んで勤務枠へ":"社員 "+A(selected)+" → 空き勤務枠";people.forEach((b,j)=>{b.className="object-token"+(selected===j?" picked":"");b.setAttribute("aria-pressed",String(selected===j));});slots.forEach((b,i)=>{b.className="shift-slot"+(answer[i]>=0?" filled":"")+(selected>=0?(allowed(i,selected)?" available":" blocked"):"");b.setAttribute("aria-disabled",String(selected<0||!allowed(i,selected)));const note=b.querySelector(".shift-cost");if(note)note.textContent=selected<0?(answer[i]>=0?cost(i,answer[i])+"費用":"空き"):allowed(i,selected)?(answer[i]===selected?"勤務解除":cost(i,selected)+"費用"):(reason?.(i,selected)||"不可");});}
  function place(i){if(selected<0)return;if(allowed(i,selected))onPlace(i,answer[i]===selected?-1:selected);else caption.textContent=reason?.(i,selected)||"この勤務枠は配置不可";}
- employees.forEach((_,j)=>{let b=make("button","object-token",null,shelf);b.type="button";b.dataset.employee=String(j);b.setAttribute("aria-label","社員 "+A(j));sceneArt(b,"person",j);make("strong","object-label","社員 "+A(j),b);make("span","object-sub",answer.filter(v=>v===j).length+"枠",b);people.push(b);
+ employees.forEach((_,j)=>{let b=make("button","object-token",null,shelf);b.type="button";b.dataset.employee=String(j);b.setAttribute("aria-label","社員 "+A(j));sceneArt(b,"person",j);make("strong","object-label","社員 "+A(j),b);make("span","object-sub",answer.filter(v=>v===j).length+"枠",b);if(availability){const strip=make("span","shift-availability",null,b);strip.setAttribute("aria-label","勤務可能日 "+availability.flatMap((day,i)=>day[j]?[i+1]:[]).join("・"));availability.forEach((day,i)=>{const mark=make("i",day[j]?"open":"closed",day[j]?String(i+1):"×",strip);mark.setAttribute("aria-hidden","true");});}people.push(b);
  b.onclick=()=>{if(!suppress){selected=selected===j?-1:j;refresh();}suppress=false;};
  b.onpointerdown=e=>{suppress=false;if(e.pointerType==="mouse"||e.isPrimary===false)return;pointer={id:e.pointerId,j,x:e.clientX,y:e.clientY,moved:false,ghost:null};try{b.setPointerCapture(e.pointerId);}catch{}};
  b.onpointermove=e=>{if(!pointer||pointer.id!==e.pointerId)return;if(!pointer.moved&&Math.hypot(e.clientX-pointer.x,e.clientY-pointer.y)<9)return;if(!pointer.moved){pointer.moved=true;selected=j;refresh();pointer.ghost=b.cloneNode(true);pointer.ghost.className="object-token drag-ghost";pointer.ghost.setAttribute("aria-hidden","true");root.append(pointer.ghost);}pointer.ghost.style.left=e.clientX+"px";pointer.ghost.style.top=e.clientY+"px";const target=document.elementFromPoint(e.clientX,e.clientY)?.closest("[data-slot]");slots.forEach((t,i)=>t.classList.toggle("hover-target",t===target&&allowed(i,j)));};
