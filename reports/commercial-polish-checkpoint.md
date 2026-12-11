@@ -1,7 +1,5 @@
 # Commercial polish checkpoint — 2026-12-11
-Base: main 2db9b5ee80b5f47bae613be064649844c93ba610 (α0.6.0). This branch is intentionally not a release.
-- All 16 board adapters reviewed and individually edited: approval labels, conflict checking, shift guidance, budget meter, manufacturing progress, route return cost, deduction without live answer reveal, supplier grouping, meeting counts, assignment status, skills, cargo remaining capacity, critical path goal, contract collisions, network edge access, flow balance.
-- Shared interaction, mission goals, replay, default audio on first gesture with opt-out, original layered soundtrack, haptics, progress meters and mobile layout improved.
-- Engine and problem banks preserved.
-- Browser regression extended to check replay and undo state. Existing full engine audit remains required.
-- Pending: successful CI against exact new commit, physical iOS/Android touch, rendered screenshot review, audio listening, blind first-play testing, per-mode 90/100 and each-axis 80% assessment, deeper gameplay/art redesign if required. Do not bump version or merge on this checkpoint alone.
+Base main: 2db9b5ee80b5f47bae613be064649844c93ba610 (α0.6.0).
+Prior revision dcce4cbd05ddd9575582d09f6abccc2dc6983606: Engine CI and Chromium/WebKit 64/64 browser cases succeeded; artifact 16467315562 reviewed across 16 Chromium screenshots. Long layouts and route guidance identified as weaknesses.
+Second pass: mobile chrome/board compression, no play footer, feedback adjacent to submit, condensed graph actions, collapsible duplicate route matrix, compact clues and suspects, visual manufacturing sequence, continuous shift enforcement, quick-play department rotation, result metrics and themed feedback, residual path operation for maximum flow with forward/reverse moves, 100-seed path tests and browser path regression.
+All 16 modes retained. Mathematical engine and problem banks unchanged. Latest exact-commit CI and screenshot re-review required. Subjective commercial score and actual physical device/audio/first-time user outcomes remain unmeasured; do not claim 90/100 by inference from test counts.

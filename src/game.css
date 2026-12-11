@@ -52,3 +52,22 @@
 .mission h1{font-size:19px}.mission p{font-size:16px}.budget-meter{flex:1 0 100%}
 .clue-meaning{grid-column:2/-1;color:#536476;font-size:12px;font-weight:700}
 @media(max-width:360px){.hero-art{width:120px;height:120px;right:0}.mode-caption{font-size:11px}.mission{padding-right:65px}.mission-art .object-art{width:51px;height:51px}.mission p{font-size:15px}}
+
+/* Mobile interaction pass based on actual browser screenshots. */
+body[data-screen="play"] .topbar{position:relative;padding-block:7px}
+body[data-screen="play"] footer{display:none}
+body[data-screen="play"] main{padding:9px 10px max(10px,env(safe-area-inset-bottom));gap:8px}
+.play-nav{margin:0}.play-nav .back-link{min-height:40px;padding:3px 0}
+.mission{min-height:77px;padding-block:7px;margin-bottom:6px}.mission h1{margin:0;font-size:19px}.mission p{font-size:17px}.mission-goal{font-size:12px}
+.play-board{padding:9px}.hud{margin-bottom:8px;gap:5px}.metric{padding:7px;gap:1px}.metric strong{font-size:20px}.board{gap:8px}.board-group{gap:5px}
+.game-graph{max-height:220px}.compact-actions{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.compact-actions .tile{min-height:49px;padding:5px 7px}.compact-actions .object-art{display:none}.compact-actions .tile:has(.object-art){min-height:56px}.compact-actions .tile-sub{font-size:12px}.compact-actions .tile-icon{display:none}
+.compact-stamps .info-tile{padding:5px;min-height:64px}.compact-stamps .object-art{width:28px;height:28px}.compact-stamps .tile-sub{font-size:11px}
+.play-board[data-mode="2"] .game-graph{max-height:145px}.play-board[data-mode="7"] .testimony{padding:5px;gap:3px;grid-template-columns:45px 1fr}.clue-meaning{font-size:11px;line-height:1.2}.clue-person .object-art{width:24px;height:24px}.clue-sign{font-size:18px}.suspect-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.suspect-grid .tile{min-height:70px;padding:3px}.suspect-grid .object-art{width:36px;height:36px}
+.play-board[data-mode="9"] .time-row{gap:4px}.play-board[data-mode="9"] .time-track{height:24px}
+.action-dock{position:sticky;bottom:0;z-index:8;gap:4px;padding:5px 0 max(5px,env(safe-area-inset-bottom));margin-top:6px;background:#f6f9f7f7;box-shadow:0 -4px 8px #f6f9f7bb}
+.action-dock .utility-row button{min-height:44px;font-size:12px}.action-dock .primary{min-height:49px}.action-dock #feedback{margin:0;padding:7px;max-height:110px;overflow:auto;font-size:13px}
+.board-extra{border-radius:9px;background:#fff9;padding:5px 8px}.board-extra summary{font-weight:750;color:#41665a;cursor:pointer;min-height:32px;display:list-item;padding:6px 0}
+.job-plan{display:grid;gap:4px}.job-plan-row{display:flex;gap:5px;align-items:center}.job-plan-row>b{min-width:20px}.job-op{flex:1;min-width:0;background:#f4f6f8;border-radius:7px;padding:5px 2px;text-align:center;font-size:12px;font-weight:750;color:#39516a}.job-op.ready{outline:2px solid #168a70;background:#d6eee2}.job-op.done{background:#168a70;color:white}
+.flow-path-area{display:grid;gap:5px}.flow-route{font-weight:900;color:#087f68;text-align:center;font-size:16px}.flow-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.flow-actions .tile{min-height:46px;padding:5px}.flow-actions .tile strong{font-size:13px}.flow-precision .stepper{padding:5px;gap:2px}.flow-precision .object-art{display:none}.balance-row{display:flex;flex-wrap:wrap;gap:5px}.imbalance{background:#ffe7da;color:#963f28}
+.result-reward{font-size:14px;font-weight:800;color:#9a6820;background:#fff4da;border-radius:10px;padding:8px}.result-card{gap:9px}.result-card>button:not(.primary){min-height:44px}
+@media(max-width:360px){.compact-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.suspect-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.metric strong{font-size:18px}.mission p{font-size:16px}.flow-actions{grid-template-columns:repeat(2,minmax(0,1fr))}}
